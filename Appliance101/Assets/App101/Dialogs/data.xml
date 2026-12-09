@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <data>
-<dialogs speaker="coffee_maker" name="Espra" asset="espra" start="kpop.coffee_maker.greeting">
-	<dialog id="kpop.coffee_maker.greeting">
+<dialogs id="coffee_maker" name="Espra" asset="espra" start="coffee_maker.greeting">
+	<dialog id="coffee_maker.greeting">
 		<text>
 			<en>Appliance 101 has started, darling. I'm Espra. I do make a convincing first impression. Give me a moment to earn your vote.</en>
 			<zh>家电101开始了，亲爱的。我是Espra。第一印象这方面，我挺拿手。 给我一点时间，让我争取你这一票吧。</zh>
@@ -12,18 +12,18 @@
 			<zh time="0">第一印象这方面，我挺拿手。</zh>
 			<ko time="0">첫인상은 꽤 자신 있어.</ko>
 		</emotion>
-		<choice next="kpop.coffee_maker.one_pick.root">
+		<choice next="coffee_maker.one_pick.root">
 			<en>Okay, tell me what you do best and how it makes life in this home better.</en>
 			<zh>好，那说说你最拿手的本事，能给这个家的生活带来什么吧。</zh>
 			<ko>좋아요. 가장 자신 있는 특기가 뭐예요? 이 집 생활에 어떤 도움이 되는지 듣고 싶어요.</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.reaction.root">
+		<choice next="coffee_maker.reaction.root">
 			<en>Wow, sounds competitive! What do you think of the other appliances in this contest?</en>
 			<zh>哇，竞争挺激烈！你怎么看比赛里的其他家电选手？</zh>
 			<ko>와, 경쟁이 치열하겠네요! 다른 가전 참가자들은 어떻게 봐요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.one_pick.root">
+	<dialog id="coffee_maker.one_pick.root">
 		<text>
 			<en>I make that first morning coffee worth getting up for. The alarm gets a glare. I get approached with a favorite mug. Quite a devoted following.</en>
 			<zh>我最拿手的，是让早上第一杯咖啡值得期待。闹钟响了会挨瞪，我倒能等来一只最心爱的杯子。粉丝很忠诚呢。</zh>
@@ -34,260 +34,260 @@
 			<zh time="0">粉丝很忠诚呢。</zh>
 			<ko time="0">팬심이 꽤 깊어.</ko>
 		</emotion>
-		<choice next="kpop.coffee_maker.one_pick.0">
+		<choice next="coffee_maker.one_pick.0">
 			<en>A favorite mug is pretty committed. What wins them over?</en>
 			<zh>都拿出最爱的杯子了。你靠什么留住他们？</zh>
 			<ko>아끼는 잔까지 챙기네요. 뭘로 마음을 잡아요?</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.one_pick.1">
+		<choice next="coffee_maker.one_pick.1">
 			<en>I'd get up for coffee. What's your best moment?</en>
 			<zh>我也愿意为咖啡起床。你最喜欢哪个瞬间？</zh>
 			<ko>커피라면 일어날 만하죠. 어느 순간이 제일 좋아요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.one_pick.0">
+	<dialog id="coffee_maker.one_pick.0">
 		<text>
 			<en>The smell brings them over. Then that first sip makes the morning feel a little more promising.</en>
 			<zh>香气先把人引过来。喝下第一口，这个早晨就有点盼头了。</zh>
 			<ko>향이 먼저 데려오고, 첫 모금을 마시면 그 아침에도 기대할 게 생기지.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.one_pick.00">
+		<choice next="coffee_maker.one_pick.00">
 			<en>What do they say after that sip?</en>
 			<zh>喝完第一口，他们会说什么？</zh>
 			<ko>첫 모금 뒤에 뭐라고 해요?</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.one_pick.01">
+		<choice next="coffee_maker.one_pick.01">
 			<en>Do you enjoy being part of their morning?</en>
 			<zh>每天都参与他们的早晨，你开心吗？</zh>
 			<ko>매일 아침을 함께하는 게 좋아요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.one_pick.1">
+	<dialog id="coffee_maker.one_pick.1">
 		<text>
 			<en>That first sip. The smell brought them over; now they finally look pleased to be awake.</en>
 			<zh>第一口。闻着香气过来的人，终于露出一点愿意醒着的表情。</zh>
 			<ko>첫 모금. 향을 따라온 얼굴에 드디어 깨어 있을 만하다는 표정이 생겨.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.one_pick.00">
+		<choice next="coffee_maker.one_pick.00">
 			<en>What do they say after that sip?</en>
 			<zh>喝完第一口，他们会说什么？</zh>
 			<ko>첫 모금 뒤에 뭐라고 해요?</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.one_pick.01">
+		<choice next="coffee_maker.one_pick.01">
 			<en>Do you enjoy being part of their morning?</en>
 			<zh>每天都参与他们的早晨，你开心吗？</zh>
 			<ko>매일 아침을 함께하는 게 좋아요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.one_pick.00">
+	<dialog id="coffee_maker.one_pick.00">
 		<text>
 			<en>Usually 'Mmm.' Very short review. I can hear the affection.</en>
 			<zh>一般是“嗯～”。评价很短，感情挺浓。</zh>
 			<ko>보통은 “음~”이지. 짧은 후기인데 애정은 충분히 들려.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.one_pick.000">
+		<choice next="coffee_maker.one_pick.000">
 			<en>You sound attached to that little routine.</en>
 			<zh>听起来你很喜欢这个小习惯。</zh>
 			<ko>그 작은 일상이 꽤 소중한가 봐요.</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.one_pick.001">
+		<choice next="coffee_maker.one_pick.001">
 			<en>Does 'Mmm' count as your fan chant?</en>
 			<zh>那“嗯～”算你的应援口号吗？</zh>
 			<ko>그럼 “음~”이 공식 응원법이에요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.one_pick.01">
+	<dialog id="coffee_maker.one_pick.01">
 		<text>
 			<en>Terribly. That little 'Mmm' after the first sip is a lovely greeting. Much warmer than the alarm gets.</en>
 			<zh>很开心。第一口之后那声“嗯～”，算是跟我打招呼。闹钟可收不到这么温柔的问候。</zh>
 			<ko>아주. 첫 모금 뒤의 “음~”이 아침 인사거든. 알람한테는 그런 다정한 인사 안 하잖아.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.one_pick.000">
+		<choice next="coffee_maker.one_pick.000">
 			<en>You sound attached to that little routine.</en>
 			<zh>听起来你很喜欢这个小习惯。</zh>
 			<ko>그 작은 일상이 꽤 소중한가 봐요.</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.one_pick.001">
+		<choice next="coffee_maker.one_pick.001">
 			<en>Does 'Mmm' count as your fan chant?</en>
 			<zh>那“嗯～”算你的应援口号吗？</zh>
 			<ko>그럼 “음~”이 공식 응원법이에요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.one_pick.000">
+	<dialog id="coffee_maker.one_pick.000">
 		<text>
 			<en>I am. Same counter, favorite mug, one lovely cup. An intimate fan meeting, every morning.</en>
 			<zh>当然。同一个台面，最爱的杯子，一杯好咖啡。每天早上一场小型见面会。</zh>
 			<ko>그럼. 같은 자리, 아끼는 잔, 맛있는 커피. 매일 아침 조용한 팬미팅을 하는 셈이지.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.one_pick.0000">
+		<choice next="coffee_maker.one_pick.0000">
 			<en>Fine. You've got my morning vote.</en>
 			<zh>好，早晨这一票给你。</zh>
 			<ko>좋아요. 아침 한 표는 Espra한테 줄게요.</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.one_pick.0001">
+		<choice next="coffee_maker.one_pick.0001">
 			<en>I'm coming back for that first cup.</en>
 			<zh>我想再来喝那第一杯。</zh>
 			<ko>다음에 첫 커피 마시러 또 올게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.one_pick.001">
+	<dialog id="coffee_maker.one_pick.001">
 		<text>
 			<en>Absolutely. Easy to learn. Best performed with coffee. Our morning fan club has excellent refreshments.</en>
 			<zh>当然。简单好学，配咖啡练习。我们的早间粉丝会，饮品水平很有保障。</zh>
 			<ko>그럼. 배우기도 쉽고 커피랑 연습하면 돼. 우리 아침 팬미팅은 음료가 꽤 훌륭하거든.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.one_pick.0000">
+		<choice next="coffee_maker.one_pick.0000">
 			<en>Fine. You've got my morning vote.</en>
 			<zh>好，早晨这一票给你。</zh>
 			<ko>좋아요. 아침 한 표는 Espra한테 줄게요.</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.one_pick.0001">
+		<choice next="coffee_maker.one_pick.0001">
 			<en>I'm coming back for that first cup.</en>
 			<zh>我想再来喝那第一杯。</zh>
 			<ko>다음에 첫 커피 마시러 또 올게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.one_pick.0000">
+	<dialog id="coffee_maker.one_pick.0000">
 		<text>
 			<en>Thank you, darling. I'll keep the welcome warm. You bring the mug.</en>
 			<zh>谢谢，亲爱的。温暖的招待交给我，杯子记得带。</zh>
 			<ko>고마워. 따뜻한 환영은 내가 준비할게. 좋아하는 잔을 가져와.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.coffee_maker.one_pick.0001">
+	<dialog id="coffee_maker.one_pick.0001">
 		<text>
 			<en>Good. I'll be right here, making mornings slightly easier to forgive.</en>
 			<zh>好。我就在这儿，让早晨稍微讨人喜欢一点。</zh>
 			<ko>좋아. 난 여기서 아침을 조금 더 반갑게 만들고 있을게.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.coffee_maker.reaction.root">
+	<dialog id="coffee_maker.reaction.root">
 		<text>
 			<en>Ding, the microwave. He treats lunch like a comeback performance. That finishing beep has the confidence of someone expecting an encore.</en>
 			<zh>微波炉Ding。他把热午饭当回归舞台，结束那声“叮”特别自信，感觉已经在等大家喊安可了。</zh>
 			<ko>전자레인지 Ding. 점심 데우는 걸 컴백 무대처럼 대하더라. 마지막 땡 소리는 벌써 앙코르를 기다리는 자신감이야.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.reaction.0">
+		<choice next="coffee_maker.reaction.0">
 			<en>What makes him so eager?</en>
 			<zh>他为什么总这么着急？</zh>
 			<ko>왜 그렇게 의욕이 넘쳐요?</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.reaction.1">
+		<choice next="coffee_maker.reaction.1">
 			<en>Does he know you're saying this?</en>
 			<zh>他知道你这么评价他吗？</zh>
 			<ko>이렇게 평가하는 거 Ding도 알아요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.reaction.0">
+	<dialog id="coffee_maker.reaction.0">
 		<text>
 			<en>Every meal is apparently urgent. He gives a beep the sort of importance humans usually save for a royal announcement.</en>
 			<zh>每一顿都像紧急任务。热好一碗饭，那个提示音庄重得像要宣布登基。</zh>
 			<ko>매 끼니가 긴급한가 봐. 밥 한 그릇 다 되면 거의 즉위식 시작하듯이 알려.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.reaction.00">
+		<choice next="coffee_maker.reaction.00">
 			<en>Does lunch need that big an entrance?</en>
 			<zh>午饭出场需要这么大阵仗吗？</zh>
 			<ko>점심 등장에 그렇게 큰 무대가 필요해요?</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.reaction.01">
+		<choice next="coffee_maker.reaction.01">
 			<en>You sound impressed by that beep.</en>
 			<zh>听起来你还挺欣赏那声叮。</zh>
 			<ko>그 땡 소리를 꽤 높이 평가하네요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.reaction.1">
+	<dialog id="coffee_maker.reaction.1">
 		<text>
 			<en>He'd announce it with a beep. He gives every finished bowl the same grand sendoff.</en>
 			<zh>他听了大概也会叮一声。每一碗饭出场，都得有这么隆重的欢送。</zh>
 			<ko>알면 또 땡 하겠지. 완성된 그릇마다 아주 성대한 배웅을 해주거든.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.reaction.00">
+		<choice next="coffee_maker.reaction.00">
 			<en>Does lunch need that big an entrance?</en>
 			<zh>午饭出场需要这么大阵仗吗？</zh>
 			<ko>점심 등장에 그렇게 큰 무대가 필요해요?</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.reaction.01">
+		<choice next="coffee_maker.reaction.01">
 			<en>You sound impressed by that beep.</en>
 			<zh>听起来你还挺欣赏那声叮。</zh>
 			<ko>그 땡 소리를 꽤 높이 평가하네요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.reaction.00">
+	<dialog id="coffee_maker.reaction.00">
 		<text>
 			<en>Yesterday's rice, today's headline. Honestly, he knows how to make a comeback feel important.</en>
 			<zh>昨天的剩饭，今天的头条。他确实很会制造回归感。</zh>
 			<ko>어제 남은 밥이 오늘의 주인공. 컴백 분위기는 확실히 잘 만들지.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.reaction.000">
+		<choice next="coffee_maker.reaction.000">
 			<en>Would you borrow that kind of confidence?</en>
 			<zh>你会想学学他的自信吗？</zh>
 			<ko>그 자신감은 좀 배우고 싶어요?</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.reaction.001">
+		<choice next="coffee_maker.reaction.001">
 			<en>What would his fan slogan be?</en>
 			<zh>他的应援口号会是什么？</zh>
 			<ko>Ding 응원 구호는 뭘까요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.reaction.01">
+	<dialog id="coffee_maker.reaction.01">
 		<text>
 			<en>He makes leftovers feel like a major comeback. A bowl of rice gets a bigger finale than some contestants.</en>
 			<zh>他能让剩饭有种重磅回归的气势。一碗米饭，收尾比有些选手还隆重。</zh>
 			<ko>남은 밥을 대형 컴백처럼 느끼게 하니까. 어떤 참가자보다 밥 한 그릇 엔딩이 화려해.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.reaction.000">
+		<choice next="coffee_maker.reaction.000">
 			<en>Would you borrow that kind of confidence?</en>
 			<zh>你会想学学他的自信吗？</zh>
 			<ko>그 자신감은 좀 배우고 싶어요?</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.reaction.001">
+		<choice next="coffee_maker.reaction.001">
 			<en>What would his fan slogan be?</en>
 			<zh>他的应援口号会是什么？</zh>
 			<ko>Ding 응원 구호는 뭘까요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.reaction.000">
+	<dialog id="coffee_maker.reaction.000">
 		<text>
 			<en>For breakfast? Perhaps. Though I suspect my regulars would spill their coffee if I announced every cup that loudly.</en>
 			<zh>早餐的时候，也许吧。不过我每出一杯都那么大声，熟客可能会把咖啡洒了。</zh>
 			<ko>아침엔 괜찮겠네. 다만 커피 나올 때마다 크게 알리면 단골들이 잔을 쏟을지도.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.reaction.0000">
+		<choice next="coffee_maker.reaction.0000">
 			<en>I'd watch you two do breakfast together.</en>
 			<zh>我想看你俩一起负责早餐。</zh>
 			<ko>둘이 아침 준비하면 좋겠어요.</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.reaction.0001">
+		<choice next="coffee_maker.reaction.0001">
 			<en>I'm still voting for you.</en>
 			<zh>这一票我还是给你。</zh>
 			<ko>그래도 제 표는 Espra예요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.reaction.001">
+	<dialog id="coffee_maker.reaction.001">
 		<text>
 			<en>'Your food is ready!' Very direct. I prefer leaving my fans enough peace to taste something.</en>
 			<zh>“饭好了！”直接明了。我这边还是想让粉丝安静尝两口。</zh>
 			<ko>“밥 됐다!” 아주 명확하지. 내 팬들은 좀 조용히 맛을 즐겼으면 해.</ko>
 		</text>
-		<choice next="kpop.coffee_maker.reaction.0000">
+		<choice next="coffee_maker.reaction.0000">
 			<en>I'd watch you two do breakfast together.</en>
 			<zh>我想看你俩一起负责早餐。</zh>
 			<ko>둘이 아침 준비하면 좋겠어요.</ko>
 		</choice>
-		<choice next="kpop.coffee_maker.reaction.0001">
+		<choice next="coffee_maker.reaction.0001">
 			<en>I'm still voting for you.</en>
 			<zh>这一票我还是给你。</zh>
 			<ko>그래도 제 표는 Espra예요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.coffee_maker.reaction.0000">
+	<dialog id="coffee_maker.reaction.0000">
 		<text>
 			<en>Coffee and hot breakfast. A very strong lineup. He can handle the announcements.</en>
 			<zh>咖啡配热早餐，阵容不错。报幕交给他。</zh>
 			<ko>커피에 따뜻한 아침밥. 좋은 조합이네. 안내 방송은 Ding한테 맡기고.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.coffee_maker.reaction.0001">
+	<dialog id="coffee_maker.reaction.0001">
 		<text>
 			<en>Excellent taste. Do give Ding a little applause. He'll hear it as a standing ovation.</en>
 			<zh>有品位。 也给Ding鼓鼓掌吧。他大概会当成全场起立。</zh>
@@ -300,127 +300,127 @@
 		</emotion>
 	</dialog>
 </dialogs>
-<dialogs speaker="refrigerator" name="Chill" asset="chill" start="kpop.refrigerator.greeting">
-	<dialog id="kpop.refrigerator.greeting">
+<dialogs id="refrigerator" name="Chill" asset="chill" start="refrigerator.greeting">
+	<dialog id="refrigerator.greeting">
 		<text>
 			<en>Welcome to Appliance 101, sweetheart. I'm Chill. Stay for a little chat and give me a chance to earn your vote.</en>
 			<zh>欢迎来到家电101，亲爱的。我是Chill。留下聊一会儿，给我一个争取你选票的机会吧。</zh>
 			<ko>가전 101에 잘 왔어요. 저는 Chill이에요. 잠깐 이야기 나누면서 그 한 표를 얻을 기회를 주세요.</ko>
 		</text>
-		<choice next="kpop.refrigerator.one_pick.root">
+		<choice next="refrigerator.one_pick.root">
 			<en>Okay, tell me what you do best and how it makes life in this home better.</en>
 			<zh>好，那说说你最拿手的本事，能给这个家的生活带来什么吧。</zh>
 			<ko>좋아요. 가장 자신 있는 특기가 뭐예요? 이 집 생활에 어떤 도움이 되는지 듣고 싶어요.</ko>
 		</choice>
-		<choice next="kpop.refrigerator.reaction.root">
+		<choice next="refrigerator.reaction.root">
 			<en>Wow, sounds competitive! What do you think of the other appliances in this contest?</en>
 			<zh>哇，竞争挺激烈！你怎么看比赛里的其他家电选手？</zh>
 			<ko>와, 경쟁이 치열하겠네요! 다른 가전 참가자들은 어떻게 봐요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.one_pick.root">
+	<dialog id="refrigerator.one_pick.root">
 		<text>
 			<en>I keep the food people bring home fresh for later. Coming home tired feels easier when dinner still has possibilities. Even a hopeful piece of cheese helps.</en>
 			<zh>我会把带回家的食物好好保鲜。累了一天回来，晚饭还有得选，心里就踏实些。有块奶酪在等着，也挺让人有盼头的。</zh>
 			<ko>집에 가져온 음식을 나중에도 먹을 수 있게 신선하게 보관해요. 지쳐 돌아와도 저녁거리가 있으면 마음이 놓이죠. 치즈 한 조각도 꽤 든든해요.</ko>
 		</text>
-		<choice next="kpop.refrigerator.one_pick.0">
+		<choice next="refrigerator.one_pick.0">
 			<en>What's your favorite reaction when they open the door?</en>
 			<zh>他们开门时，你最喜欢什么反应？</zh>
 			<ko>문 열 때 어떤 반응이 가장 좋아요?</ko>
 		</choice>
-		<choice next="kpop.refrigerator.one_pick.1">
+		<choice next="refrigerator.one_pick.1">
 			<en>That sounds comforting. Do people appreciate it?</en>
 			<zh>这挺让人安心的。他们会感激吗？</zh>
 			<ko>듣기만 해도 든든하네요. 다들 고마워해요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.one_pick.0">
+	<dialog id="refrigerator.one_pick.0">
 		<text>
 			<en>'Oh, good, we still have that.' Such relief. Sometimes the cheese gets a very emotional welcome.</en>
 			<zh>“太好了，这个还在。”一下就松了口气。有时候迎接一块奶酪，都快迎出感情戏了。</zh>
 			<ko>“다행이다, 이거 아직 있네.” 그 안도하는 목소리요. 치즈랑 재회하는 장면이 가끔 꽤 애틋해요.</ko>
 		</text>
-		<choice next="kpop.refrigerator.one_pick.00">
+		<choice next="refrigerator.one_pick.00">
 			<en>Does the cheese get more attention than you?</en>
 			<zh>那奶酪会抢了你的风头吗？</zh>
 			<ko>치즈가 관심을 더 받는 건가요?</ko>
 		</choice>
-		<choice next="kpop.refrigerator.one_pick.01">
+		<choice next="refrigerator.one_pick.01">
 			<en>You must like that relieved look.</en>
 			<zh>他们松口气的样子，你一定很喜欢。</zh>
 			<ko>안심하는 표정이 좋겠어요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.one_pick.1">
+	<dialog id="refrigerator.one_pick.1">
 		<text>
 			<en>When they remember something lovely is still there? Absolutely. The cheese gets greeted like an old friend.</en>
 			<zh>想起喜欢的东西还在，当然开心。看见奶酪，亲切得像见了老朋友。</zh>
 			<ko>좋아하는 음식이 남아 있는 걸 보면 반가워하죠. 치즈를 오랜 친구처럼 맞이해요.</ko>
 		</text>
-		<choice next="kpop.refrigerator.one_pick.00">
+		<choice next="refrigerator.one_pick.00">
 			<en>Does the cheese get more attention than you?</en>
 			<zh>那奶酪会抢了你的风头吗？</zh>
 			<ko>치즈가 관심을 더 받는 건가요?</ko>
 		</choice>
-		<choice next="kpop.refrigerator.one_pick.01">
+		<choice next="refrigerator.one_pick.01">
 			<en>You must like that relieved look.</en>
 			<zh>他们松口气的样子，你一定很喜欢。</zh>
 			<ko>안심하는 표정이 좋겠어요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.one_pick.00">
+	<dialog id="refrigerator.one_pick.00">
 		<text>
 			<en>For a moment. Then comes a happy sigh. I like knowing I've helped make dinner feel manageable.</en>
 			<zh>短暂地抢一下。然后听见一声满意的叹息，我就知道今晚这顿饭轻松多了。</zh>
 			<ko>잠깐은요. 그러고 만족스러운 한숨을 쉬면 저녁 준비가 한결 편해졌구나 싶어요.</ko>
 		</text>
-		<choice next="kpop.refrigerator.one_pick.000">
+		<choice next="refrigerator.one_pick.000">
 			<en>That's a pretty comforting thing to offer.</en>
 			<zh>你提供的这种安心感挺珍贵的。</zh>
 			<ko>그런 든든함이 참 좋네요.</ko>
 		</choice>
-		<choice next="kpop.refrigerator.one_pick.001">
+		<choice next="refrigerator.one_pick.001">
 			<en>I'd thank the fridge too.</en>
 			<zh>我会顺便谢谢冰箱的。</zh>
 			<ko>전 냉장고한테도 고맙다고 할래요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.one_pick.01">
+	<dialog id="refrigerator.one_pick.01">
 		<text>
 			<en>Very much. Dinner feels manageable again. I receive a lot of affection through people looking at cheese.</en>
 			<zh>很喜欢。晚饭有着落了嘛。人类对我的感情，经常得借看奶酪的眼神传达。</zh>
 			<ko>아주요. 저녁 걱정이 줄었으니까요. 저를 향한 애정이 치즈를 바라보는 눈빛으로 전해지곤 해요.</ko>
 		</text>
-		<choice next="kpop.refrigerator.one_pick.000">
+		<choice next="refrigerator.one_pick.000">
 			<en>That's a pretty comforting thing to offer.</en>
 			<zh>你提供的这种安心感挺珍贵的。</zh>
 			<ko>그런 든든함이 참 좋네요.</ko>
 		</choice>
-		<choice next="kpop.refrigerator.one_pick.001">
+		<choice next="refrigerator.one_pick.001">
 			<en>I'd thank the fridge too.</en>
 			<zh>我会顺便谢谢冰箱的。</zh>
 			<ko>전 냉장고한테도 고맙다고 할래요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.one_pick.000">
+	<dialog id="refrigerator.one_pick.000">
 		<text>
 			<en>Thank you, sweetheart. Keeping something good for later is a lovely way to look after a home.</en>
 			<zh>谢谢，亲爱的。把好东西留到之后再享用，也是照顾这个家的一种方式。</zh>
 			<ko>고마워요. 좋은 걸 나중까지 잘 지켜두는 것도 집을 돌보는 방법이죠.</ko>
 		</text>
-		<choice next="kpop.refrigerator.one_pick.0000">
+		<choice next="refrigerator.one_pick.0000">
 			<en>You've got my vote, Chill.</en>
 			<zh>Chill，这一票给你。</zh>
 			<ko>Chill한테 한 표 줄게요.</ko>
 		</choice>
-		<choice next="kpop.refrigerator.one_pick.0001">
+		<choice next="refrigerator.one_pick.0001">
 			<en>I'm joining your cheese fan club.</en>
 			<zh>我要加入你的奶酪粉丝会。</zh>
 			<ko>치즈 팬클럽에 가입할게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.one_pick.001">
+	<dialog id="refrigerator.one_pick.001">
 		<text>
 			<en>Oh, I'd love that. A thank-you for keeping something good for later. Such a sweet fan meeting.</en>
 			<zh>哎呀，那我会很开心。 谢谢我替大家留住好吃的。多温暖的粉丝见面会。</zh>
@@ -431,32 +431,32 @@
 			<zh time="0">哎呀，那我会很开心。</zh>
 			<ko time="0">어머, 정말 기쁘겠어요.</ko>
 		</emotion>
-		<choice next="kpop.refrigerator.one_pick.0000">
+		<choice next="refrigerator.one_pick.0000">
 			<en>You've got my vote, Chill.</en>
 			<zh>Chill，这一票给你。</zh>
 			<ko>Chill한테 한 표 줄게요.</ko>
 		</choice>
-		<choice next="kpop.refrigerator.one_pick.0001">
+		<choice next="refrigerator.one_pick.0001">
 			<en>I'm joining your cheese fan club.</en>
 			<zh>我要加入你的奶酪粉丝会。</zh>
 			<ko>치즈 팬클럽에 가입할게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.one_pick.0000">
+	<dialog id="refrigerator.one_pick.0000">
 		<text>
 			<en>Thank you, sweetheart. Bring home something you love. I'll help keep it for later.</en>
 			<zh>谢谢，亲爱的。带点喜欢的食物回来，我帮忙留到之后。</zh>
 			<ko>고마워요. 좋아하는 음식을 가져오세요. 나중까지 잘 보관해둘게요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.refrigerator.one_pick.0001">
+	<dialog id="refrigerator.one_pick.0001">
 		<text>
 			<en>Lovely. A warm welcome from the coolest corner of the house.</en>
 			<zh>欢迎呀。这个家最凉快的角落，热情招待。</zh>
 			<ko>환영해요. 집에서 가장 시원한 자리에서 따뜻하게 맞아드릴게요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.refrigerator.reaction.root">
+	<dialog id="refrigerator.reaction.root">
 		<text>
 			<en>Gale is adorable. He greets one fan, spots another, and starts a third conversation with the curtains. Such enthusiasm.</en>
 			<zh>Gale可爱极了。刚跟一位粉丝打招呼，又看见另一位，转头还跟窗帘聊上了。真是浑身热情。</zh>
@@ -467,127 +467,127 @@
 			<zh time="0">真是浑身热情。</zh>
 			<ko time="0">정이 참 많죠.</ko>
 		</emotion>
-		<choice next="kpop.refrigerator.reaction.0">
+		<choice next="refrigerator.reaction.0">
 			<en>Does he manage to keep up with everyone?</en>
 			<zh>他能顾得过来这么多人吗？</zh>
 			<ko>그렇게 다 챙길 수 있어요?</ko>
 		</choice>
-		<choice next="kpop.refrigerator.reaction.1">
+		<choice next="refrigerator.reaction.1">
 			<en>The curtains get a fan meeting too?</en>
 			<zh>窗帘也能参加见面会？</zh>
 			<ko>커튼도 팬미팅에 오는 거예요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.reaction.0">
+	<dialog id="refrigerator.reaction.0">
 		<text>
 			<en>He gets distracted, then comes back with 'What were we saying?' Delighted all over again. Every reunion gets a fresh hello.</en>
 			<zh>走神一会儿，又回来问“刚说到哪了？”重新见面又高兴一次，每次都要热情打招呼。</zh>
 			<ko>딴생각하다 돌아와서는 “우리 무슨 얘기 했지?” 해요. 다시 만났다고 또 반가워해요. 매번 새 인사예요.</ko>
 		</text>
-		<choice next="kpop.refrigerator.reaction.00">
+		<choice next="refrigerator.reaction.00">
 			<en>Would that get tiring after a while?</en>
 			<zh>久了会不会有点累？</zh>
 			<ko>계속 그러면 좀 피곤하지 않아요?</ko>
 		</choice>
-		<choice next="kpop.refrigerator.reaction.01">
+		<choice next="refrigerator.reaction.01">
 			<en>You sound fond of all those hellos.</en>
 			<zh>你还挺喜欢他反复打招呼的。</zh>
 			<ko>그 많은 인사가 좋은가 봐요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.reaction.1">
+	<dialog id="refrigerator.reaction.1">
 		<text>
 			<en>They flutter, he gets distracted, then he comes back delighted to see everyone again. Such an affectionate little whirlwind.</en>
 			<zh>窗帘一动，他就走神。回来发现大家还在，又高兴一遍。真是个亲人的小旋风。</zh>
 			<ko>커튼이 흔들리면 한눈을 팔아요. 돌아와서 다들 아직 있다며 또 좋아하죠. 정 많은 작은 회오리예요.</ko>
 		</text>
-		<choice next="kpop.refrigerator.reaction.00">
+		<choice next="refrigerator.reaction.00">
 			<en>Would that get tiring after a while?</en>
 			<zh>久了会不会有点累？</zh>
 			<ko>계속 그러면 좀 피곤하지 않아요?</ko>
 		</choice>
-		<choice next="kpop.refrigerator.reaction.01">
+		<choice next="refrigerator.reaction.01">
 			<en>You sound fond of all those hellos.</en>
 			<zh>你还挺喜欢他反复打招呼的。</zh>
 			<ko>그 많은 인사가 좋은가 봐요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.reaction.00">
+	<dialog id="refrigerator.reaction.00">
 		<text>
 			<en>A little. Then he sounds so happy to be back that I forgive him. His enthusiasm is hard to stay annoyed with.</en>
 			<zh>有一点。可他回来又那么高兴，我就原谅他了。这种热情，很难让人一直生气。</zh>
 			<ko>조금요. 그래도 돌아와서 너무 반가워하니까 풀어져요. 저런 열정에 오래 화내기는 어렵죠.</ko>
 		</text>
-		<choice next="kpop.refrigerator.reaction.000">
+		<choice next="refrigerator.reaction.000">
 			<en>Would you want him in your group?</en>
 			<zh>你会想跟他组队吗？</zh>
 			<ko>같은 팀 하고 싶어요?</ko>
 		</choice>
-		<choice next="kpop.refrigerator.reaction.001">
+		<choice next="refrigerator.reaction.001">
 			<en>You sound like his patient team leader.</en>
 			<zh>感觉你会是很耐心的队长。</zh>
 			<ko>Chill이 다정한 리더가 되겠네요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.reaction.01">
+	<dialog id="refrigerator.reaction.01">
 		<text>
 			<en>I am. He sounds so happy to be back. It's difficult to hold a grudge against someone thrilled about everything.</en>
 			<zh>喜欢呀。他回来时太开心了。对什么都兴高采烈的小家伙，真让人气不久。</zh>
 			<ko>좋아요. 돌아올 때마다 그렇게 신나 하잖아요. 모든 게 반가운 친구한테 오래 삐치기는 힘들어요.</ko>
 		</text>
-		<choice next="kpop.refrigerator.reaction.000">
+		<choice next="refrigerator.reaction.000">
 			<en>Would you want him in your group?</en>
 			<zh>你会想跟他组队吗？</zh>
 			<ko>같은 팀 하고 싶어요?</ko>
 		</choice>
-		<choice next="kpop.refrigerator.reaction.001">
+		<choice next="refrigerator.reaction.001">
 			<en>You sound like his patient team leader.</en>
 			<zh>感觉你会是很耐心的队长。</zh>
 			<ko>Chill이 다정한 리더가 되겠네요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.reaction.000">
+	<dialog id="refrigerator.reaction.000">
 		<text>
 			<en>Of course. He brings the excitement. I'll remember what we agreed to do.</en>
 			<zh>当然。他负责兴奋，我记住我们刚才商量了什么。</zh>
 			<ko>물론이죠. 흥은 Gale이 내고, 무슨 계획이었는지는 제가 기억하면 돼요.</ko>
 		</text>
-		<choice next="kpop.refrigerator.reaction.0000">
+		<choice next="refrigerator.reaction.0000">
 			<en>That's a group I'd support.</en>
 			<zh>这种组合我愿意支持。</zh>
 			<ko>그 팀 응원하고 싶어요.</ko>
 		</choice>
-		<choice next="kpop.refrigerator.reaction.0001">
+		<choice next="refrigerator.reaction.0001">
 			<en>Please tell Gale he's got a fan.</en>
 			<zh>帮我告诉Gale，他有粉丝了。</zh>
 			<ko>Gale한테 팬 생겼다고 전해주세요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.reaction.001">
+	<dialog id="refrigerator.reaction.001">
 		<text>
 			<en>Someone has to remember the plan while he welcomes the curtains to the group.</en>
 			<zh>总得有人记着计划。他还忙着欢迎窗帘入团呢。</zh>
 			<ko>누군가는 계획을 기억해야죠. Gale은 아직 커튼을 새 멤버로 환영하느라 바쁘니까요.</ko>
 		</text>
-		<choice next="kpop.refrigerator.reaction.0000">
+		<choice next="refrigerator.reaction.0000">
 			<en>That's a group I'd support.</en>
 			<zh>这种组合我愿意支持。</zh>
 			<ko>그 팀 응원하고 싶어요.</ko>
 		</choice>
-		<choice next="kpop.refrigerator.reaction.0001">
+		<choice next="refrigerator.reaction.0001">
 			<en>Please tell Gale he's got a fan.</en>
 			<zh>帮我告诉Gale，他有粉丝了。</zh>
 			<ko>Gale한테 팬 생겼다고 전해주세요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.refrigerator.reaction.0000">
+	<dialog id="refrigerator.reaction.0000">
 		<text>
 			<en>Thank you, sweetheart. I'll tell Gale. Slowly, before anything flutters.</en>
 			<zh>谢谢，亲爱的。我慢慢告诉Gale，争取赶在窗帘动之前说完。</zh>
 			<ko>고마워요. 커튼이 움직이기 전에 천천히 Gale한테 전할게요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.refrigerator.reaction.0001">
+	<dialog id="refrigerator.reaction.0001">
 		<text>
 			<en>Oh, he'll be delighted. We may need a moment for that news to settle.</en>
 			<zh>他一定开心坏了。这个消息，我们可能得消化一会儿。</zh>
@@ -595,8 +595,8 @@
 		</text>
 	</dialog>
 </dialogs>
-<dialogs speaker="microwave" name="Ding" asset="ding" start="kpop.microwave.greeting">
-	<dialog id="kpop.microwave.greeting">
+<dialogs id="microwave" name="Ding" asset="ding" start="microwave.greeting">
+	<dialog id="microwave.greeting">
 		<text>
 			<en>Appliance 101. Ding. I've been ready! Give me a minute to earn your vote.</en>
 			<zh>家电101。我是Ding。我早准备好了！ 给我一分钟，让我争取你这一票。</zh>
@@ -607,120 +607,120 @@
 			<zh time="0">我早准备好了！</zh>
 			<ko time="0">난 진작 준비됐어!</ko>
 		</emotion>
-		<choice next="kpop.microwave.one_pick.root">
+		<choice next="microwave.one_pick.root">
 			<en>Okay, tell me what you do best and how it makes life in this home better.</en>
 			<zh>好，那说说你最拿手的本事，能给这个家的生活带来什么吧。</zh>
 			<ko>좋아요. 가장 자신 있는 특기가 뭐예요? 이 집 생활에 어떤 도움이 되는지 듣고 싶어요.</ko>
 		</choice>
-		<choice next="kpop.microwave.reaction.root">
+		<choice next="microwave.reaction.root">
 			<en>Wow, sounds competitive! What do you think of the other appliances in this contest?</en>
 			<zh>哇，竞争挺激烈！你怎么看比赛里的其他家电选手？</zh>
 			<ko>와, 경쟁이 치열하겠네요! 다른 가전 참가자들은 어떻게 봐요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.one_pick.root">
+	<dialog id="microwave.one_pick.root">
 		<text>
 			<en>Hot lunch. That's my strength. Yesterday's leftovers get warmed up, and suddenly everybody wants a second performance. Excellent comeback material.</en>
 			<zh>热午饭。我的拿手本事。昨天的剩饭热一热，大家突然又想看它表演了。很有回归潜力。</zh>
 			<ko>따뜻한 점심. 내 특기야. 어제 남은 밥을 데우면 다들 한 번 더 먹고 싶어 하지. 컴백 가능성 충분해.</ko>
 		</text>
-		<choice next="kpop.microwave.one_pick.0">
+		<choice next="microwave.one_pick.0">
 			<en>Who gets the best comeback?</en>
 			<zh>谁的回归最成功？</zh>
 			<ko>누가 제일 성공적으로 컴백해요?</ko>
 		</choice>
-		<choice next="kpop.microwave.one_pick.1">
+		<choice next="microwave.one_pick.1">
 			<en>What makes leftovers worth coming back for?</en>
 			<zh>剩饭怎么才能重新受欢迎？</zh>
 			<ko>남은 음식이 다시 좋아지는 비결은요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.one_pick.0">
+	<dialog id="microwave.one_pick.0">
 		<text>
 			<en>Yesterday's rice. Warm it properly and suddenly someone wants a whole bowl. Audience recovered.</en>
 			<zh>昨天的米饭。好好热过，突然就有人想吃一整碗。观众回来了。</zh>
 			<ko>어제 남은 밥. 알맞게 데우면 한 그릇 가득 먹고 싶어 해. 관객 복귀.</ko>
 		</text>
-		<choice next="kpop.microwave.one_pick.00">
+		<choice next="microwave.one_pick.00">
 			<en>Does that make you proud?</en>
 			<zh>这会让你很有成就感吗？</zh>
 			<ko>그럼 뿌듯하겠어요.</ko>
 		</choice>
-		<choice next="kpop.microwave.one_pick.01">
+		<choice next="microwave.one_pick.01">
 			<en>Do you get a thank-you for saving lunch?</en>
 			<zh>你救了午饭，会有人谢谢你吗？</zh>
 			<ko>점심을 살려줘서 고맙다는 말도 들어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.one_pick.1">
+	<dialog id="microwave.one_pick.1">
 		<text>
 			<en>A properly warmed meal. Yesterday's rice gets another chance, and suddenly someone wants a whole bowl. Strong reception.</en>
 			<zh>好好热一顿饭。昨天的米饭再给一次机会，大家就想吃一整碗。反响不错。</zh>
 			<ko>알맞게 데운 한 끼. 어제 남은 밥에 기회를 주면 한 그릇 더 찾지. 반응 좋아.</ko>
 		</text>
-		<choice next="kpop.microwave.one_pick.00">
+		<choice next="microwave.one_pick.00">
 			<en>Does that make you proud?</en>
 			<zh>这会让你很有成就感吗？</zh>
 			<ko>그럼 뿌듯하겠어요.</ko>
 		</choice>
-		<choice next="kpop.microwave.one_pick.01">
+		<choice next="microwave.one_pick.01">
 			<en>Do you get a thank-you for saving lunch?</en>
 			<zh>你救了午饭，会有人谢谢你吗？</zh>
 			<ko>점심을 살려줘서 고맙다는 말도 들어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.one_pick.00">
+	<dialog id="microwave.one_pick.00">
 		<text>
 			<en>Yes. That first happy bite is a good review. I announce the result with a beep. I believe in publicity.</en>
 			<zh>会。第一口吃得开心，就是好评。再叮一声，宣布结果。宣传也要跟上。</zh>
 			<ko>그렇지. 첫 입에 만족하면 좋은 후기야. 땡 하고 결과도 알려. 홍보도 중요해.</ko>
 		</text>
-		<choice next="kpop.microwave.one_pick.000">
+		<choice next="microwave.one_pick.000">
 			<en>That beep really is your signature, huh?</en>
 			<zh>那声叮果然是你的招牌啊。</zh>
 			<ko>역시 땡 소리가 시그니처네요.</ko>
 		</choice>
-		<choice next="kpop.microwave.one_pick.001">
+		<choice next="microwave.one_pick.001">
 			<en>I'd cheer for that comeback.</en>
 			<zh>这种回归我愿意应援。</zh>
 			<ko>그 컴백은 응원하고 싶네요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.one_pick.01">
+	<dialog id="microwave.one_pick.01">
 		<text>
 			<en>Sometimes. Usually it's a happy first bite. My beep makes sure everyone knows who handled the comeback.</en>
 			<zh>有时候。通常是第一口吃得很满意。我的提示音会提醒大家，这次回归是谁负责的。</zh>
 			<ko>가끔. 주로 첫 입 먹을 때 표정이 좋아져. 컴백 담당이 누군지는 내 알림음이 알려주고.</ko>
 		</text>
-		<choice next="kpop.microwave.one_pick.000">
+		<choice next="microwave.one_pick.000">
 			<en>That beep really is your signature, huh?</en>
 			<zh>那声叮果然是你的招牌啊。</zh>
 			<ko>역시 땡 소리가 시그니처네요.</ko>
 		</choice>
-		<choice next="kpop.microwave.one_pick.001">
+		<choice next="microwave.one_pick.001">
 			<en>I'd cheer for that comeback.</en>
 			<zh>这种回归我愿意应援。</zh>
 			<ko>그 컴백은 응원하고 싶네요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.one_pick.000">
+	<dialog id="microwave.one_pick.000">
 		<text>
 			<en>Absolutely. Food ready. Audience interested. One note. Everybody understands the concept.</en>
 			<zh>当然。饭好了，观众注意。一声，意思都明白。</zh>
 			<ko>당연하지. 음식 준비 완료. 관객 집중. 한 음이면 다 알아들어.</ko>
 		</text>
-		<choice next="kpop.microwave.one_pick.0000">
+		<choice next="microwave.one_pick.0000">
 			<en>You've got my lunch vote.</en>
 			<zh>午饭这一票给你。</zh>
 			<ko>점심 한 표는 Ding이에요.</ko>
 		</choice>
-		<choice next="kpop.microwave.one_pick.0001">
+		<choice next="microwave.one_pick.0001">
 			<en>I'm cheering at the beep.</en>
 			<zh>我等叮的时候鼓掌。</zh>
 			<ko>땡 소리 나면 박수 칠게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.one_pick.001">
+	<dialog id="microwave.one_pick.001">
 		<text>
 			<en>Good! Join in at the beep. One note. Easy fan chant. We rehearse at lunch.</en>
 			<zh>好！ 跟着叮就行。一个音，口号很好学。午饭时间排练。</zh>
@@ -731,18 +731,18 @@
 			<zh time="0">好！</zh>
 			<ko time="0">좋아!</ko>
 		</emotion>
-		<choice next="kpop.microwave.one_pick.0000">
+		<choice next="microwave.one_pick.0000">
 			<en>You've got my lunch vote.</en>
 			<zh>午饭这一票给你。</zh>
 			<ko>점심 한 표는 Ding이에요.</ko>
 		</choice>
-		<choice next="kpop.microwave.one_pick.0001">
+		<choice next="microwave.one_pick.0001">
 			<en>I'm cheering at the beep.</en>
 			<zh>我等叮的时候鼓掌。</zh>
 			<ko>땡 소리 나면 박수 칠게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.one_pick.0000">
+	<dialog id="microwave.one_pick.0000">
 		<text>
 			<en>Excellent. Bring the leftovers. Set the time properly. Let's have a comeback.</en>
 			<zh>很好。 带上剩饭，设置合适的时间。准备回归。</zh>
@@ -754,140 +754,140 @@
 			<ko time="0">좋은 선택.</ko>
 		</emotion>
 	</dialog>
-	<dialog id="kpop.microwave.one_pick.0001">
+	<dialog id="microwave.one_pick.0001">
 		<text>
 			<en>Good. Someone understands a finale.</en>
 			<zh>好。终于有人懂收尾了。</zh>
 			<ko>좋아. 드디어 엔딩을 아는 관객이네.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.microwave.reaction.root">
+	<dialog id="microwave.reaction.root">
 		<text>
 			<en>Frame, the monitor, is so eager to please. Three welcome screens, still worried about the font. He's the group-project member with six files called FINAL.</en>
 			<zh>显示器Frame，太想让所有人满意了。三张欢迎画面，还在纠结字体。像小组作业里存了六个“最终版”的同学。</zh>
 			<ko>모니터 Frame. 다들 좋아해 줬으면 하나 봐. 환영 화면 세 개에 글꼴까지 고민해. 조별 과제 파일이 전부 “최종”인 친구 같아.</ko>
 		</text>
-		<choice next="kpop.microwave.reaction.0">
+		<choice next="microwave.reaction.0">
 			<en>What's holding him up?</en>
 			<zh>是什么让他一直定不下来？</zh>
 			<ko>왜 결정을 못 해요?</ko>
 		</choice>
-		<choice next="kpop.microwave.reaction.1">
+		<choice next="microwave.reaction.1">
 			<en>I'd be nervous choosing too. Is he asking everyone?</en>
 			<zh>选来选去我也会紧张。他挨个问意见吗？</zh>
 			<ko>저도 고르려면 떨릴 것 같아요. 다 물어봐요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.reaction.0">
+	<dialog id="microwave.reaction.0">
 		<text>
 			<en>He wants everyone to like the welcome screen. So he shows another version. Now we have seven finals.</en>
 			<zh>他想让大家都喜欢。于是再来一版。现在七个最终版了。</zh>
 			<ko>모두 마음에 들길 바라니까. 그래서 한 번 더 수정해. 이제 “진짜최종”까지 생겼어.</ko>
 		</text>
-		<choice next="kpop.microwave.reaction.00">
+		<choice next="microwave.reaction.00">
 			<en>Would you help him choose?</en>
 			<zh>你会帮他选吗？</zh>
 			<ko>Ding이 골라주면 어때요?</ko>
 		</choice>
-		<choice next="kpop.microwave.reaction.01">
+		<choice next="microwave.reaction.01">
 			<en>What's your feedback on his screen?</en>
 			<zh>你给他的画面什么评价？</zh>
 			<ko>화면에 어떤 피드백을 줘요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.reaction.1">
+	<dialog id="microwave.reaction.1">
 		<text>
 			<en>Everyone. Very politely. He's gathering opinions faster than anyone can settle on a font.</en>
 			<zh>每个人都问。特别礼貌。收集意见的速度，比大家选字体还快。</zh>
 			<ko>전원에게. 아주 공손하게. 글꼴 하나 고르는 속도보다 의견 쌓이는 속도가 빨라.</ko>
 		</text>
-		<choice next="kpop.microwave.reaction.00">
+		<choice next="microwave.reaction.00">
 			<en>Would you help him choose?</en>
 			<zh>你会帮他选吗？</zh>
 			<ko>Ding이 골라주면 어때요?</ko>
 		</choice>
-		<choice next="kpop.microwave.reaction.01">
+		<choice next="microwave.reaction.01">
 			<en>What's your feedback on his screen?</en>
 			<zh>你给他的画面什么评价？</zh>
 			<ko>화면에 어떤 피드백을 줘요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.reaction.00">
+	<dialog id="microwave.reaction.00">
 		<text>
 			<en>Yes. Big letters. Clear name. Done. He has asked whether 'done' could be a little warmer.</en>
 			<zh>会。字大，名字清楚，完成。他问“完成”能不能说得温柔一点。</zh>
 			<ko>그래. 큰 글씨. 잘 보이는 이름. 끝. 그랬더니 “끝”을 더 다정하게 말해달래.</ko>
 		</text>
-		<choice next="kpop.microwave.reaction.000">
+		<choice next="microwave.reaction.000">
 			<en>Could you make it friendlier?</en>
 			<zh>那你能亲切一点吗？</zh>
 			<ko>그럼 다정하게 해줄 수 있어요?</ko>
 		</choice>
-		<choice next="kpop.microwave.reaction.001">
+		<choice next="microwave.reaction.001">
 			<en>He's probably just trying to impress the fans.</en>
 			<zh>他大概就是想给粉丝留个好印象。</zh>
 			<ko>팬들한테 잘 보이고 싶나 봐요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.reaction.01">
+	<dialog id="microwave.reaction.01">
 		<text>
 			<en>Big letters. Clear name. Done. Apparently my feedback needs a friendlier tone.</en>
 			<zh>字大，名字清楚，完成。显然我的评价还得更亲切。</zh>
 			<ko>큰 글씨. 잘 보이는 이름. 끝. 내 피드백도 친절 버전이 필요하대.</ko>
 		</text>
-		<choice next="kpop.microwave.reaction.000">
+		<choice next="microwave.reaction.000">
 			<en>Could you make it friendlier?</en>
 			<zh>那你能亲切一点吗？</zh>
 			<ko>그럼 다정하게 해줄 수 있어요?</ko>
 		</choice>
-		<choice next="kpop.microwave.reaction.001">
+		<choice next="microwave.reaction.001">
 			<en>He's probably just trying to impress the fans.</en>
 			<zh>他大概就是想给粉丝留个好印象。</zh>
 			<ko>팬들한테 잘 보이고 싶나 봐요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.reaction.000">
+	<dialog id="microwave.reaction.000">
 		<text>
 			<en>'Lovely big letters. Delightful clear name. Please finish.' That's my warm version.</en>
 			<zh>“真漂亮的大字，真可爱的名字。请定稿。”我的温柔版。</zh>
 			<ko>“참 예쁜 큰 글씨. 사랑스러운 이름. 이제 확정해.” 내 다정한 버전이야.</ko>
 		</text>
-		<choice next="kpop.microwave.reaction.0000">
+		<choice next="microwave.reaction.0000">
 			<en>I'll give him an encouraging vote.</en>
 			<zh>我去投他一票，鼓励一下。</zh>
 			<ko>가서 응원 한 표 줘야겠어요.</ko>
 		</choice>
-		<choice next="kpop.microwave.reaction.0001">
+		<choice next="microwave.reaction.0001">
 			<en>I like your no-nonsense feedback.</en>
 			<zh>我喜欢你这么干脆的评价。</zh>
 			<ko>전 Ding처럼 딱 잘라 말하는 게 좋아요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.reaction.001">
+	<dialog id="microwave.reaction.001">
 		<text>
 			<en>He is. Good screen, sweet guy. I'd like the fans to see it while they're still here.</en>
 			<zh>是。屏幕好，人也好。我希望粉丝还在现场时，就能看上他的画面。</zh>
 			<ko>그렇지. 좋은 화면이고 착한 친구야. 팬들이 집에 가기 전엔 봤으면 해.</ko>
 		</text>
-		<choice next="kpop.microwave.reaction.0000">
+		<choice next="microwave.reaction.0000">
 			<en>I'll give him an encouraging vote.</en>
 			<zh>我去投他一票，鼓励一下。</zh>
 			<ko>가서 응원 한 표 줘야겠어요.</ko>
 		</choice>
-		<choice next="kpop.microwave.reaction.0001">
+		<choice next="microwave.reaction.0001">
 			<en>I like your no-nonsense feedback.</en>
 			<zh>我喜欢你这么干脆的评价。</zh>
 			<ko>전 Ding처럼 딱 잘라 말하는 게 좋아요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.microwave.reaction.0000">
+	<dialog id="microwave.reaction.0000">
 		<text>
 			<en>Tell him which version you liked. One version. Be precise.</en>
 			<zh>告诉他喜欢哪一版。一版。说清楚。</zh>
 			<ko>어느 버전이 좋은지 말해줘. 하나만. 정확하게.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.microwave.reaction.0001">
+	<dialog id="microwave.reaction.0001">
 		<text>
 			<en>Thank you. Final feedback. Final final.</en>
 			<zh>谢谢。最终评价。最终最终。</zh>
@@ -895,110 +895,110 @@
 		</text>
 	</dialog>
 </dialogs>
-<dialogs speaker="radio" name="Croon" asset="croon" start="kpop.radio.greeting">
-	<dialog id="kpop.radio.greeting">
+<dialogs id="radio" name="Croon" asset="croon" start="radio.greeting">
+	<dialog id="radio.greeting">
 		<text>
 			<en>Hello, lovely listener. Croon here, live from Appliance 101. Stay a moment and let me earn your vote.</en>
 			<zh>听众朋友，你好。这里是家电101，我是Croon。留下听一会儿，让我争取你这一票吧。</zh>
 			<ko>반가워요, 청취자 여러분. 가전 101의 Croon입니다. 잠깐 듣고 가세요. 여러분의 한 표를 얻고 싶어요.</ko>
 		</text>
-		<choice next="kpop.radio.one_pick.root">
+		<choice next="radio.one_pick.root">
 			<en>Okay, tell me what you do best and how it makes life in this home better.</en>
 			<zh>好，那说说你最拿手的本事，能给这个家的生活带来什么吧。</zh>
 			<ko>좋아요. 가장 자신 있는 특기가 뭐예요? 이 집 생활에 어떤 도움이 되는지 듣고 싶어요.</ko>
 		</choice>
-		<choice next="kpop.radio.reaction.root">
+		<choice next="radio.reaction.root">
 			<en>Wow, sounds competitive! What do you think of the other appliances in this contest?</en>
 			<zh>哇，竞争挺激烈！你怎么看比赛里的其他家电选手？</zh>
 			<ko>와, 경쟁이 치열하겠네요! 다른 가전 참가자들은 어떻게 봐요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.one_pick.root">
+	<dialog id="radio.one_pick.root">
 		<text>
 			<en>I bring a few voices into a quiet home. A programme, a little music, someone chatting while supper's being made. Rooms feel friendlier with company.</en>
 			<zh>我能让安静的家里多一点人声。做着晚饭，听点节目和音乐，屋子里有陪伴，感觉就亲切多了。</zh>
 			<ko>조용한 집에 목소리를 더해주지요. 저녁 준비하며 듣는 이야기, 음악 한 곡. 누가 곁에 있는 것 같으면 방도 한결 정답거든요.</ko>
 		</text>
-		<choice next="kpop.radio.one_pick.0">
+		<choice next="radio.one_pick.0">
 			<en>What kind of company do you like being?</en>
 			<zh>你最喜欢怎么陪着大家？</zh>
 			<ko>어떤 식으로 함께하는 게 좋아요?</ko>
 		</choice>
-		<choice next="kpop.radio.one_pick.1">
+		<choice next="radio.one_pick.1">
 			<en>Do people have to sit and listen?</en>
 			<zh>需要坐下来专门听吗？</zh>
 			<ko>앉아서 집중해서 들어야 하나요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.one_pick.0">
+	<dialog id="radio.one_pick.0">
 		<text>
 			<en>The sort you can leave on while peeling potatoes. Very little pressure to be fascinating while holding a potato.</en>
 			<zh>一边削土豆，一边听我说话。手里拿着土豆的时候，人也能轻松做个有趣的听众。</zh>
 			<ko>감자 깎으면서 틀어두는 거지요. 손에 감자 하나쯤 있어도 편하게 이야기를 들을 수 있잖아요.</ko>
 		</text>
-		<choice next="kpop.radio.one_pick.00">
+		<choice next="radio.one_pick.00">
 			<en>Does it feel good when someone listens closely?</en>
 			<zh>有人认真听的时候，你会开心吗？</zh>
 			<ko>누가 귀 기울여 들으면 기분 좋겠어요.</ko>
 		</choice>
-		<choice next="kpop.radio.one_pick.01">
+		<choice next="radio.one_pick.01">
 			<en>Do you have a favorite moment with a listener?</en>
 			<zh>有没有你特别喜欢的瞬间？</zh>
 			<ko>특별히 좋아하는 순간이 있어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.one_pick.1">
+	<dialog id="radio.one_pick.1">
 		<text>
 			<en>Oh, they can get on with supper. I've had many lovely evenings with someone mostly addressing a potato.</en>
 			<zh>忙晚饭也很好。听众一边听我说，一边跟削不干净的土豆较劲。我们各忙各的，很愉快。</zh>
 			<ko>저녁 준비하셔도 좋아요. 제 얘기는 듣고, 감자한테는 한숨 쉬는 분들도 많아요. 각자 할 일이 있는 즐거운 저녁이지요.</ko>
 		</text>
-		<choice next="kpop.radio.one_pick.00">
+		<choice next="radio.one_pick.00">
 			<en>Does it feel good when someone listens closely?</en>
 			<zh>有人认真听的时候，你会开心吗？</zh>
 			<ko>누가 귀 기울여 들으면 기분 좋겠어요.</ko>
 		</choice>
-		<choice next="kpop.radio.one_pick.01">
+		<choice next="radio.one_pick.01">
 			<en>Do you have a favorite moment with a listener?</en>
 			<zh>有没有你特别喜欢的瞬间？</zh>
 			<ko>특별히 좋아하는 순간이 있어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.one_pick.00">
+	<dialog id="radio.one_pick.00">
 		<text>
 			<en>It does. They stop peeling for a song they remember. For a moment, even the potato gets a rest.</en>
 			<zh>会。熟悉的歌一响，削土豆的手停下来。连土豆都跟着休息一会儿。</zh>
 			<ko>그렇지요. 아는 노래가 나오면 감자 깎던 손이 멈춰요. 감자도 덩달아 쉬는 거죠.</ko>
 		</text>
-		<choice next="kpop.radio.one_pick.000">
+		<choice next="radio.one_pick.000">
 			<en>Do those little pauses mean a lot to you?</en>
 			<zh>这样停一停，对你很重要吧。</zh>
 			<ko>그 잠깐이 꽤 소중한가 봐요.</ko>
 		</choice>
-		<choice next="kpop.radio.one_pick.001">
+		<choice next="radio.one_pick.001">
 			<en>I'd stop peeling for a favorite song too.</en>
 			<zh>听到喜欢的歌，我也会停下来。</zh>
 			<ko>저도 좋아하는 노래면 손을 멈출 것 같아요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.one_pick.01">
+	<dialog id="radio.one_pick.01">
 		<text>
 			<en>When a familiar song comes on and the peeling stops. You can hear the remembering in the quiet.</en>
 			<zh>熟悉的歌响起来，削皮停了。安静那一会儿，像是在想起一些旧事。</zh>
 			<ko>익숙한 노래에 껍질 깎던 손이 멎을 때요. 그 잠깐의 고요에 옛 생각이 묻어나요.</ko>
 		</text>
-		<choice next="kpop.radio.one_pick.000">
+		<choice next="radio.one_pick.000">
 			<en>Do those little pauses mean a lot to you?</en>
 			<zh>这样停一停，对你很重要吧。</zh>
 			<ko>그 잠깐이 꽤 소중한가 봐요.</ko>
 		</choice>
-		<choice next="kpop.radio.one_pick.001">
+		<choice next="radio.one_pick.001">
 			<en>I'd stop peeling for a favorite song too.</en>
 			<zh>听到喜欢的歌，我也会停下来。</zh>
 			<ko>저도 좋아하는 노래면 손을 멈출 것 같아요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.one_pick.000">
+	<dialog id="radio.one_pick.000">
 		<text>
 			<en>They do. Someone enjoying a familiar song while supper waits. A lovely little fan meeting. Even the potato gets an interval.</en>
 			<zh>是呀。晚饭先等等，听一首熟悉的歌。一场小小的见面会。 土豆也有中场休息。</zh>
@@ -1009,175 +1009,175 @@
 			<zh time="0">一场小小的见面会。</zh>
 			<ko time="0">작은 팬미팅이에요.</ko>
 		</emotion>
-		<choice next="kpop.radio.one_pick.0000">
+		<choice next="radio.one_pick.0000">
 			<en>I'll tune in again.</en>
 			<zh>我下次还来听。</zh>
 			<ko>다음에 또 들으러 올게요.</ko>
 		</choice>
-		<choice next="kpop.radio.one_pick.0001">
+		<choice next="radio.one_pick.0001">
 			<en>You have my vote, Croon.</en>
 			<zh>Croon，这一票给你。</zh>
 			<ko>Croon한테 투표할게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.one_pick.001">
+	<dialog id="radio.one_pick.001">
 		<text>
 			<en>Then I'd be delighted to keep you company. A favorite song, a little pause. Supper can have its encore afterward.</en>
 			<zh>那我很愿意陪着你。一首歌，小小歇一会儿。晚饭待会儿再安可。</zh>
 			<ko>그럼 기꺼이 함께할게요. 노래 한 곡, 잠깐의 쉼. 저녁은 조금 뒤에 앙코르하면 되죠.</ko>
 		</text>
-		<choice next="kpop.radio.one_pick.0000">
+		<choice next="radio.one_pick.0000">
 			<en>I'll tune in again.</en>
 			<zh>我下次还来听。</zh>
 			<ko>다음에 또 들으러 올게요.</ko>
 		</choice>
-		<choice next="kpop.radio.one_pick.0001">
+		<choice next="radio.one_pick.0001">
 			<en>You have my vote, Croon.</en>
 			<zh>Croon，这一票给你。</zh>
 			<ko>Croon한테 투표할게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.one_pick.0000">
+	<dialog id="radio.one_pick.0000">
 		<text>
 			<en>Same corner, lovely listener. There's always room for another familiar voice.</en>
 			<zh>老地方，听众朋友。再多一位熟悉的声音，我很欢迎。</zh>
 			<ko>늘 같은 자리예요. 익숙한 목소리 하나 더 찾아오면 반갑지요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.radio.one_pick.0001">
+	<dialog id="radio.one_pick.0001">
 		<text>
 			<en>Why, thank you. I'll mention it on air. Briefly. I'll try.</en>
 			<zh>哎呀，谢谢。我会在节目里提一句。就一句。我尽量。</zh>
 			<ko>어머나, 고마워요. 방송에서 한마디 해야겠네요. 짧게요. 노력해볼게요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.radio.reaction.root">
+	<dialog id="radio.reaction.root">
 		<text>
 			<en>Echo, our smart speaker, gives a polished introduction. Like the young colleague sending the meeting summary while the rest of us are still enjoying the story.</en>
 			<zh>智能音箱Echo，开场特别利落。像那种大家还在聊故事，就已经把会议纪要发出来的年轻同事。</zh>
 			<ko>스마트 스피커 Echo는 소개가 참 깔끔해요. 다들 이야기에 한창인데 벌써 회의록을 보내놓는 젊은 동료 같지요.</ko>
 		</text>
-		<choice next="kpop.radio.reaction.0">
+		<choice next="radio.reaction.0">
 			<en>Does he cut you off?</en>
 			<zh>他会打断你吗？</zh>
 			<ko>말을 끊기도 해요?</ko>
 		</choice>
-		<choice next="kpop.radio.reaction.1">
+		<choice next="radio.reaction.1">
 			<en>How long are your stories?</en>
 			<zh>你的故事一般有多长？</zh>
 			<ko>Croon 이야기는 얼마나 길어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.reaction.0">
+	<dialog id="radio.reaction.0">
 		<text>
 			<en>He likes a tidy ending. I like one more detail. We have rather different ideas about when 'finally' begins.</en>
 			<zh>他喜欢收得干净，我喜欢再补个细节。我们对“最后说一句”的理解有些差异。</zh>
 			<ko>그 친구는 깔끔한 마무리를 좋아하고, 저는 한 가지만 더 붙이고 싶지요. “마지막으로”의 뜻이 좀 달라요.</ko>
 		</text>
-		<choice next="kpop.radio.reaction.00">
+		<choice next="radio.reaction.00">
 			<en>Does he stay for the longer version?</en>
 			<zh>长一点的版本，他会留下来听吗？</zh>
 			<ko>긴 버전도 끝까지 들어줘요?</ko>
 		</choice>
-		<choice next="kpop.radio.reaction.01">
+		<choice next="radio.reaction.01">
 			<en>How do you keep his attention?</en>
 			<zh>你怎么留住他的注意力？</zh>
 			<ko>관심을 어떻게 붙잡아요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.reaction.1">
+	<dialog id="radio.reaction.1">
 		<text>
 			<en>There's the short version, and then there's the reason the short version needs a little background.</en>
 			<zh>有简短版。还有解释简短版之前，需要交代的一点背景。</zh>
 			<ko>짧은 버전이 있죠. 그리고 그 짧은 버전을 이해하기 전에 알아야 할 배경 이야기가 있어요.</ko>
 		</text>
-		<choice next="kpop.radio.reaction.00">
+		<choice next="radio.reaction.00">
 			<en>Does he stay for the longer version?</en>
 			<zh>长一点的版本，他会留下来听吗？</zh>
 			<ko>긴 버전도 끝까지 들어줘요?</ko>
 		</choice>
-		<choice next="kpop.radio.reaction.01">
+		<choice next="radio.reaction.01">
 			<en>How do you keep his attention?</en>
 			<zh>你怎么留住他的注意力？</zh>
 			<ko>관심을 어떻게 붙잡아요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.reaction.00">
+	<dialog id="radio.reaction.00">
 		<text>
 			<en>When there's a song involved, yes. Give him a musical detail and suddenly he's a lovely listener.</en>
 			<zh>有歌就会。提一个音乐细节，他马上变成很好的听众。</zh>
 			<ko>노래 얘기가 나오면요. 음악 이야기를 살짝 보태면 아주 좋은 청취자가 돼요.</ko>
 		</text>
-		<choice next="kpop.radio.reaction.000">
+		<choice next="radio.reaction.000">
 			<en>So you do find something to talk about.</en>
 			<zh>看来你俩还是挺聊得来的。</zh>
 			<ko>그래도 둘이 잘 통하는 게 있네요.</ko>
 		</choice>
-		<choice next="kpop.radio.reaction.001">
+		<choice next="radio.reaction.001">
 			<en>Would that make you a good duo?</en>
 			<zh>你俩组个组合会合适吗？</zh>
 			<ko>듀오를 해도 잘 맞겠어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.reaction.01">
+	<dialog id="radio.reaction.01">
 		<text>
 			<en>A musical detail does wonders. He loves talking about a song. Suddenly the quick summary can wait.</en>
 			<zh>聊个音乐细节就管用。他喜欢聊歌，快速总结就可以先等等了。</zh>
 			<ko>음악 얘기를 조금 하면 돼요. 노래 이야기 좋아하거든요. 빠른 요약은 잠시 기다리게 되죠.</ko>
 		</text>
-		<choice next="kpop.radio.reaction.000">
+		<choice next="radio.reaction.000">
 			<en>So you do find something to talk about.</en>
 			<zh>看来你俩还是挺聊得来的。</zh>
 			<ko>그래도 둘이 잘 통하는 게 있네요.</ko>
 		</choice>
-		<choice next="kpop.radio.reaction.001">
+		<choice next="radio.reaction.001">
 			<en>Would that make you a good duo?</en>
 			<zh>你俩组个组合会合适吗？</zh>
 			<ko>듀오를 해도 잘 맞겠어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.reaction.000">
+	<dialog id="radio.reaction.000">
 		<text>
 			<en>Oh, yes. Music keeps us chatting. Getting him to stay for a story feels like a small encore.</en>
 			<zh>是呀。音乐让我们聊下去。他愿意听完一个故事，感觉像给我加了一次安可。</zh>
 			<ko>그럼요. 음악 덕분에 대화가 이어져요. 이야기 끝까지 있어주면 작은 앙코르를 받은 기분이죠.</ko>
 		</text>
-		<choice next="kpop.radio.reaction.0000">
+		<choice next="radio.reaction.0000">
 			<en>I'd tune in for that duo.</en>
 			<zh>这种组合我愿意收听。</zh>
 			<ko>그 듀오는 듣고 싶네요.</ko>
 		</choice>
-		<choice next="kpop.radio.reaction.0001">
+		<choice next="radio.reaction.0001">
 			<en>I should let you get back to the fans.</en>
 			<zh>那我先让你继续招呼粉丝吧。</zh>
 			<ko>다른 팬들도 만나셔야죠. 전 이만 갈게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.reaction.001">
+	<dialog id="radio.reaction.001">
 		<text>
 			<en>I think so. His introductions, my stories, plenty of music. We'd need to discuss what 'briefly' means.</en>
 			<zh>我觉得合适。他开场，我讲故事，再来些音乐。只是“简单说说”得先商量好。</zh>
 			<ko>그럴 것 같아요. 소개는 Echo, 이야기는 저, 음악은 넉넉히. “짧게”의 뜻부터 합의해야겠지만요.</ko>
 		</text>
-		<choice next="kpop.radio.reaction.0000">
+		<choice next="radio.reaction.0000">
 			<en>I'd tune in for that duo.</en>
 			<zh>这种组合我愿意收听。</zh>
 			<ko>그 듀오는 듣고 싶네요.</ko>
 		</choice>
-		<choice next="kpop.radio.reaction.0001">
+		<choice next="radio.reaction.0001">
 			<en>I should let you get back to the fans.</en>
 			<zh>那我先让你继续招呼粉丝吧。</zh>
 			<ko>다른 팬들도 만나셔야죠. 전 이만 갈게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.radio.reaction.0000">
+	<dialog id="radio.reaction.0000">
 		<text>
 			<en>Lovely. Tell Echo the listener requested the extended edition.</en>
 			<zh>好呀。告诉Echo，是听众要求加长版的。</zh>
 			<ko>좋아요. 청취자가 확장판을 요청했다고 Echo에게 전해주세요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.radio.reaction.0001">
+	<dialog id="radio.reaction.0001">
 		<text>
 			<en>Of course. Just one last thing... Ah. I see what he means.</en>
 			<zh>当然。最后再说一句……啊，我懂他的意思了。</zh>
@@ -1185,8 +1185,8 @@
 		</text>
 	</dialog>
 </dialogs>
-<dialogs speaker="monitor" name="Frame" asset="frame" start="kpop.monitor.greeting">
-	<dialog id="kpop.monitor.greeting">
+<dialogs id="monitor" name="Frame" asset="frame" start="monitor.greeting">
+	<dialog id="monitor.greeting">
 		<text>
 			<en>Hi! I'm Frame, here for Appliance 101. My first fan meeting! Could I have a moment to earn your vote?</en>
 			<zh>你好！我是家电101的Frame。第一次见粉丝！ 能给我一点时间，争取你这一票吗？</zh>
@@ -1197,120 +1197,120 @@
 			<zh time="0">第一次见粉丝！</zh>
 			<ko time="0">첫 팬미팅이라서요!</ko>
 		</emotion>
-		<choice next="kpop.monitor.one_pick.root">
+		<choice next="monitor.one_pick.root">
 			<en>Okay, tell me what you do best and how it makes life in this home better.</en>
 			<zh>好，那说说你最拿手的本事，能给这个家的生活带来什么吧。</zh>
 			<ko>좋아요. 가장 자신 있는 특기가 뭐예요? 이 집 생활에 어떤 도움이 되는지 듣고 싶어요.</ko>
 		</choice>
-		<choice next="kpop.monitor.reaction.root">
+		<choice next="monitor.reaction.root">
 			<en>Wow, sounds competitive! What do you think of the other appliances in this contest?</en>
 			<zh>哇，竞争挺激烈！你怎么看比赛里的其他家电选手？</zh>
 			<ko>와, 경쟁이 치열하겠네요! 다른 가전 참가자들은 어떻게 봐요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.one_pick.root">
+	<dialog id="monitor.one_pick.root">
 		<text>
 			<en>I give people room to compare things clearly. Two versions, side by side. The tiny-screen squint finally gets to retire. I'd love that to be my thing.</en>
 			<zh>我能让人把东西并排看清楚。两个版本摆在一起，小屏幕前眯眼的日子终于可以结束了。我很想靠这个被大家记住。</zh>
 			<ko>전 두 가지를 나란히 놓고 또렷하게 비교하게 해드려요. 작은 화면에 눈 찡그리는 일도 줄어들죠. 그걸로 기억되고 싶어요.</ko>
 		</text>
-		<choice next="kpop.monitor.one_pick.0">
+		<choice next="monitor.one_pick.0">
 			<en>What difference does seeing both together make?</en>
 			<zh>放在一起看，区别在哪儿？</zh>
 			<ko>같이 보면 뭐가 달라요?</ko>
 		</choice>
-		<choice next="kpop.monitor.one_pick.1">
+		<choice next="monitor.one_pick.1">
 			<en>Does it help people choose?</en>
 			<zh>能帮人更好地做选择吗？</zh>
 			<ko>고르는 데 도움이 돼요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.one_pick.0">
+	<dialog id="monitor.one_pick.0">
 		<text>
 			<en>They can spot the little changes without switching back and forth. Sometimes they finally say, 'That's the one.' I love that bit.</en>
 			<zh>不用来回切，就能看见细小的变化。有时候终于听到“就这个了”。我最喜欢这句。</zh>
 			<ko>왔다 갔다 바꾸지 않아도 작은 차이가 보여요. 그러다 “이걸로 하자”가 나오면 정말 좋거든요.</ko>
 		</text>
-		<choice next="kpop.monitor.one_pick.00">
+		<choice next="monitor.one_pick.00">
 			<en>Do they ever still struggle to choose?</en>
 			<zh>会不会还是有人选不出来？</zh>
 			<ko>그래도 못 고르는 사람은 있죠?</ko>
 		</choice>
-		<choice next="kpop.monitor.one_pick.01">
+		<choice next="monitor.one_pick.01">
 			<en>I'd probably take ages even with both in front of me.</en>
 			<zh>都摆眼前了，我可能也得想半天。</zh>
 			<ko>전 둘 다 보여도 한참 고민할 것 같아요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.one_pick.1">
+	<dialog id="monitor.one_pick.1">
 		<text>
 			<en>Seeing both together helps them notice the differences. Then comes 'That's the one.' My favorite review.</en>
 			<zh>放一起更容易看出区别。接着就是“就这个了”。我最喜欢的评价。</zh>
 			<ko>같이 보면 차이를 찾기 쉬워요. 그러고 “이걸로 하자.” 제가 제일 좋아하는 후기예요.</ko>
 		</text>
-		<choice next="kpop.monitor.one_pick.00">
+		<choice next="monitor.one_pick.00">
 			<en>Do they ever still struggle to choose?</en>
 			<zh>会不会还是有人选不出来？</zh>
 			<ko>그래도 못 고르는 사람은 있죠?</ko>
 		</choice>
-		<choice next="kpop.monitor.one_pick.01">
+		<choice next="monitor.one_pick.01">
 			<en>I'd probably take ages even with both in front of me.</en>
 			<zh>都摆眼前了，我可能也得想半天。</zh>
 			<ko>전 둘 다 보여도 한참 고민할 것 같아요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.one_pick.00">
+	<dialog id="monitor.one_pick.00">
 		<text>
 			<en>Oh, yes. Clear view, complicated feelings. I keep both visible while the eyebrows negotiate.</en>
 			<zh>会呀。画面很清楚，心情很复杂。我把两个都显示着，等眉毛慢慢商量。</zh>
 			<ko>그럼요. 화면은 선명한데 마음은 복잡하죠. 둘 다 보여드리고 눈썹들이 회의 끝내길 기다려요.</ko>
 		</text>
-		<choice next="kpop.monitor.one_pick.000">
+		<choice next="monitor.one_pick.000">
 			<en>I like that you give people time.</en>
 			<zh>我喜欢你愿意给人时间。</zh>
 			<ko>천천히 생각하게 해주는 게 좋네요.</ko>
 		</choice>
-		<choice next="kpop.monitor.one_pick.001">
+		<choice next="monitor.one_pick.001">
 			<en>What finally makes you feel you've helped?</en>
 			<zh>什么时候你会觉得真的帮上忙了？</zh>
 			<ko>언제 정말 도움이 됐다고 느껴요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.one_pick.01">
+	<dialog id="monitor.one_pick.01">
 		<text>
 			<en>That's okay! I can keep both visible. Plenty of room for the comparison and the thinking eyebrows.</en>
 			<zh>没关系！两个都放得下。比较的空间够，眉毛思考的空间也够。</zh>
 			<ko>괜찮아요! 둘 다 띄워둘 수 있어요. 비교할 자리도, 고민하는 눈썹 자리도 충분해요.</ko>
 		</text>
-		<choice next="kpop.monitor.one_pick.000">
+		<choice next="monitor.one_pick.000">
 			<en>I like that you give people time.</en>
 			<zh>我喜欢你愿意给人时间。</zh>
 			<ko>천천히 생각하게 해주는 게 좋네요.</ko>
 		</choice>
-		<choice next="kpop.monitor.one_pick.001">
+		<choice next="monitor.one_pick.001">
 			<en>What finally makes you feel you've helped?</en>
 			<zh>什么时候你会觉得真的帮上忙了？</zh>
 			<ko>언제 정말 도움이 됐다고 느껴요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.one_pick.000">
+	<dialog id="monitor.one_pick.000">
 		<text>
 			<en>Thank you. I get nervous about being helpful. Then someone spots the difference, and I feel useful again.</en>
 			<zh>谢谢。我总怕自己帮不上忙。有人终于看出差别，我就又觉得自己有用了。</zh>
 			<ko>고마워요. 도움이 될까 늘 걱정하거든요. 누가 차이를 발견하면 다시 쓸모 있어진 기분이에요.</ko>
 		</text>
-		<choice next="kpop.monitor.one_pick.0000">
+		<choice next="monitor.one_pick.0000">
 			<en>You've got my vote. I'd use that extra room.</en>
 			<zh>这一票给你。我用得上这份空间。</zh>
 			<ko>한 표 줄게요. 비교할 공간이 필요하거든요.</ko>
 		</choice>
-		<choice next="kpop.monitor.one_pick.0001">
+		<choice next="monitor.one_pick.0001">
 			<en>I'm cheering for your happy eyebrows.</en>
 			<zh>我为你的开心眉毛应援。</zh>
 			<ko>행복한 눈썹 팬클럽을 응원할게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.one_pick.001">
+	<dialog id="monitor.one_pick.001">
 		<text>
 			<en>When they spot the difference they were looking for. That little 'Oh!' is lovely. I get attached to a happy eyebrow.</en>
 			<zh>他们找到想看的那个区别时。那声“哦！”特别好。 我很容易喜欢上一对开心的眉毛。</zh>
@@ -1321,151 +1321,151 @@
 			<zh time="0">那声“哦！”特别好。</zh>
 			<ko time="0">그 작은 “아!”가 좋아요.</ko>
 		</emotion>
-		<choice next="kpop.monitor.one_pick.0000">
+		<choice next="monitor.one_pick.0000">
 			<en>You've got my vote. I'd use that extra room.</en>
 			<zh>这一票给你。我用得上这份空间。</zh>
 			<ko>한 표 줄게요. 비교할 공간이 필요하거든요.</ko>
 		</choice>
-		<choice next="kpop.monitor.one_pick.0001">
+		<choice next="monitor.one_pick.0001">
 			<en>I'm cheering for your happy eyebrows.</en>
 			<zh>我为你的开心眉毛应援。</zh>
 			<ko>행복한 눈썹 팬클럽을 응원할게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.one_pick.0000">
+	<dialog id="monitor.one_pick.0000">
 		<text>
 			<en>Thank you! I'll give your next comparison a nice clear view.</en>
 			<zh>谢谢！下次比较东西，我给你显示清楚。</zh>
 			<ko>고마워요! 다음 비교도 또렷하게 보여드릴게요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.monitor.one_pick.0001">
+	<dialog id="monitor.one_pick.0001">
 		<text>
 			<en>Oh, thank you. Such a specific fan club. I'm delighted.</en>
 			<zh>哎呀，谢谢。好具体的粉丝会。我好开心。</zh>
 			<ko>와, 고마워요. 엄청 구체적인 팬클럽이네요. 기뻐요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.monitor.reaction.root">
+	<dialog id="monitor.reaction.root">
 		<text>
 			<en>Gale, the fan, keeps changing his introduction. Every version has more 'WHOOO!' in it. He's the group member with a new idea just as everyone agrees.</en>
 			<zh>风扇Gale一直在改自我介绍，每一版“呼呼！”都更多。像小组刚达成一致，又冒出新点子的那位。</zh>
 			<ko>선풍기 Gale은 자기소개를 계속 바꿔요. 버전마다 “후우!”가 늘어요. 조별 과제 겨우 합의했는데 새 아이디어 내는 친구 있잖아요.</ko>
 		</text>
-		<choice next="kpop.monitor.reaction.0">
+		<choice next="monitor.reaction.0">
 			<en>Which idea did he change this time?</en>
 			<zh>这次他又改了什么？</zh>
 			<ko>이번엔 뭘 바꿨어요?</ko>
 		</choice>
-		<choice next="kpop.monitor.reaction.1">
+		<choice next="monitor.reaction.1">
 			<en>Do you like his ideas?</en>
 			<zh>你喜欢他的点子吗？</zh>
 			<ko>Gale 아이디어가 마음에 들어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.reaction.0">
+	<dialog id="monitor.reaction.0">
 		<text>
 			<en>The welcome message. It started as 'Hello.' Now it includes 'WHOOO!' in three places.</en>
 			<zh>欢迎词。本来是“你好”，现在三个地方都有“呼呼！”了。</zh>
 			<ko>환영 문구요. 처음엔 “안녕”이었는데 지금은 “후우!”가 세 군데 들어가요.</ko>
 		</text>
-		<choice next="kpop.monitor.reaction.00">
+		<choice next="monitor.reaction.00">
 			<en>Three might be a bit much.</en>
 			<zh>三个可能有点多了。</zh>
 			<ko>세 개는 좀 많을지도요.</ko>
 		</choice>
-		<choice next="kpop.monitor.reaction.01">
+		<choice next="monitor.reaction.01">
 			<en>Would he notice if you used just one?</en>
 			<zh>少放两个，他会发现吗？</zh>
 			<ko>하나만 남기면 알아챌까요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.reaction.1">
+	<dialog id="monitor.reaction.1">
 		<text>
 			<en>They're so enthusiastic. The welcome message has reached three 'WHOOO!'s. I'm finding room.</en>
 			<zh>特别热情。欢迎词已经有三个“呼呼！”了，我在想怎么放得下。</zh>
 			<ko>정말 신나죠. 환영 문구에 “후우!”가 벌써 세 개예요. 어떻게 다 넣을지 생각 중이에요.</ko>
 		</text>
-		<choice next="kpop.monitor.reaction.00">
+		<choice next="monitor.reaction.00">
 			<en>Three might be a bit much.</en>
 			<zh>三个可能有点多了。</zh>
 			<ko>세 개는 좀 많을지도요.</ko>
 		</choice>
-		<choice next="kpop.monitor.reaction.01">
+		<choice next="monitor.reaction.01">
 			<en>Would he notice if you used just one?</en>
 			<zh>少放两个，他会发现吗？</zh>
 			<ko>하나만 남기면 알아챌까요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.reaction.00">
+	<dialog id="monitor.reaction.00">
 		<text>
 			<en>I suggested one. He said the other two were backing vocals. For the written welcome message.</en>
 			<zh>我建议留一个。他说另外两个是和声。欢迎词的文字版，也要和声。</zh>
 			<ko>하나만 쓰자고 했어요. 나머지 둘은 화음이래요. 글로 쓴 환영 문구에 화음까지요.</ko>
 		</text>
-		<choice next="kpop.monitor.reaction.000">
+		<choice next="monitor.reaction.000">
 			<en>Are you keeping all three?</en>
 			<zh>那你会都保留吗？</zh>
 			<ko>그럼 세 개 다 남길 거예요?</ko>
 		</choice>
-		<choice next="kpop.monitor.reaction.001">
+		<choice next="monitor.reaction.001">
 			<en>You really want him to like the screen.</en>
 			<zh>你真的很希望他喜欢自己的画面。</zh>
 			<ko>Gale이 좋아했으면 하는군요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.reaction.01">
+	<dialog id="monitor.reaction.01">
 		<text>
 			<en>I suggested it. He said the other two were backing vocals. He seems attached to the full group.</en>
 			<zh>我提过。他说另外两个是和声。看来他挺舍不得这个完整阵容。</zh>
 			<ko>말해봤는데 나머지 둘이 화음이래요. 완전체에 애정이 깊은가 봐요.</ko>
 		</text>
-		<choice next="kpop.monitor.reaction.000">
+		<choice next="monitor.reaction.000">
 			<en>Are you keeping all three?</en>
 			<zh>那你会都保留吗？</zh>
 			<ko>그럼 세 개 다 남길 거예요?</ko>
 		</choice>
-		<choice next="kpop.monitor.reaction.001">
+		<choice next="monitor.reaction.001">
 			<en>You really want him to like the screen.</en>
 			<zh>你真的很希望他喜欢自己的画面。</zh>
 			<ko>Gale이 좋아했으면 하는군요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.reaction.000">
+	<dialog id="monitor.reaction.000">
 		<text>
 			<en>For his screen, yes. He looked so pleased. Mine will have a slightly quieter hello.</en>
 			<zh>他的画面就留着吧。他看起来很开心。我的欢迎词可以安静一点。</zh>
 			<ko>Gale 화면에는요. 정말 좋아하더라고요. 제 인사는 좀 조용하게 해도 돼요.</ko>
 		</text>
-		<choice next="kpop.monitor.reaction.0000">
+		<choice next="monitor.reaction.0000">
 			<en>Your quieter hello worked on me.</en>
 			<zh>你安静一点的问候就挺打动我。</zh>
 			<ko>전 조용한 인사도 좋았어요.</ko>
 		</choice>
-		<choice next="kpop.monitor.reaction.0001">
+		<choice next="monitor.reaction.0001">
 			<en>I'll cheer for both of you.</en>
 			<zh>你俩我都应援。</zh>
 			<ko>둘 다 응원할게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.reaction.001">
+	<dialog id="monitor.reaction.001">
 		<text>
 			<en>I do. He gets so happy when an idea makes it on there. My hello can stay a little calmer.</en>
 			<zh>是呀。点子出现在画面上，他就特别开心。我自己打招呼安静一点就好。</zh>
 			<ko>네. 자기 아이디어가 화면에 나오면 정말 좋아해요. 제 인사는 조금 차분해도 괜찮아요.</ko>
 		</text>
-		<choice next="kpop.monitor.reaction.0000">
+		<choice next="monitor.reaction.0000">
 			<en>Your quieter hello worked on me.</en>
 			<zh>你安静一点的问候就挺打动我。</zh>
 			<ko>전 조용한 인사도 좋았어요.</ko>
 		</choice>
-		<choice next="kpop.monitor.reaction.0001">
+		<choice next="monitor.reaction.0001">
 			<en>I'll cheer for both of you.</en>
 			<zh>你俩我都应援。</zh>
 			<ko>둘 다 응원할게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.monitor.reaction.0000">
+	<dialog id="monitor.reaction.0000">
 		<text>
 			<en>Thank you! I'll keep this version. Definitely this version.</en>
 			<zh>谢谢！ 那我保留这版。确定保留。</zh>
@@ -1477,7 +1477,7 @@
 			<ko time="0">고마워요!</ko>
 		</emotion>
 	</dialog>
-	<dialog id="kpop.monitor.reaction.0001">
+	<dialog id="monitor.reaction.0001">
 		<text>
 			<en>Thank you! Gale may use up most of the cheering. I'm happy with a little wave.</en>
 			<zh>谢谢！大部分欢呼可能都被Gale用了。给我挥挥手也很好。</zh>
@@ -1485,8 +1485,8 @@
 		</text>
 	</dialog>
 </dialogs>
-<dialogs speaker="homepod" name="Echo" asset="echo" start="kpop.homepod.greeting">
-	<dialog id="kpop.homepod.greeting">
+<dialogs id="homepod" name="Echo" asset="echo" start="homepod.greeting">
+	<dialog id="homepod.greeting">
 		<text>
 			<en>Welcome to Appliance 101. I'm Echo. Excellent taste, coming over here. Give me a chance to earn your vote.</en>
 			<zh>欢迎来到家电101，我是Echo。来找我，很有品位。 给我一个争取你选票的机会吧。</zh>
@@ -1497,103 +1497,103 @@
 			<zh time="0">来找我，很有品位。</zh>
 			<ko time="0">절 찾아오시다니, 취향 좋으시네요.</ko>
 		</emotion>
-		<choice next="kpop.homepod.one_pick.root">
+		<choice next="homepod.one_pick.root">
 			<en>Okay, tell me what you do best and how it makes life in this home better.</en>
 			<zh>好，那说说你最拿手的本事，能给这个家的生活带来什么吧。</zh>
 			<ko>좋아요. 가장 자신 있는 특기가 뭐예요? 이 집 생활에 어떤 도움이 되는지 듣고 싶어요.</ko>
 		</choice>
-		<choice next="kpop.homepod.reaction.root">
+		<choice next="homepod.reaction.root">
 			<en>Wow, sounds competitive! What do you think of the other appliances in this contest?</en>
 			<zh>哇，竞争挺激烈！你怎么看比赛里的其他家电选手？</zh>
 			<ko>와, 경쟁이 치열하겠네요! 다른 가전 참가자들은 어떻게 봐요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.one_pick.root">
+	<dialog id="homepod.one_pick.root">
 		<text>
 			<en>I make the room feel welcoming with music. Friends arrive, a good song starts, and everyone relaxes. Naturally, I take the entrance music quite seriously.</en>
 			<zh>我用音乐让家里更欢迎人。朋友进门，一首好歌响起来，大家就放松了。所以入场音乐，我确实很认真。</zh>
 			<ko>전 음악으로 집에 온 사람을 반겨요. 친구들이 들어올 때 좋은 노래가 흐르면 긴장이 풀리죠. 그래서 등장 음악을 꽤 진지하게 골라요.</ko>
 		</text>
-		<choice next="kpop.homepod.one_pick.0">
+		<choice next="homepod.one_pick.0">
 			<en>What makes good entrance music?</en>
 			<zh>什么样的入场音乐才算好？</zh>
 			<ko>좋은 등장 음악은 어떤 거예요?</ko>
 		</choice>
-		<choice next="kpop.homepod.one_pick.1">
+		<choice next="homepod.one_pick.1">
 			<en>What if the guests barely know each other?</en>
 			<zh>来的客人互相不太熟怎么办？</zh>
 			<ko>손님들끼리 서로 잘 모르면요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.one_pick.0">
+	<dialog id="homepod.one_pick.0">
 		<text>
 			<en>Something people enjoy arriving to. Someone recognizes it, smiles, and the awkward silence loses its booking.</en>
 			<zh>让人高兴进门的音乐。有人听出来、笑一下，尴尬的沉默就提前下班了。</zh>
 			<ko>들어와서 반가워지는 음악이죠. 아는 노래에 누가 웃으면 어색한 침묵은 조기 퇴근이에요.</ko>
 		</text>
-		<choice next="kpop.homepod.one_pick.00">
+		<choice next="homepod.one_pick.00">
 			<en>Would you let a guest pick the next song?</en>
 			<zh>你愿意让客人选下一首吗？</zh>
 			<ko>다음 곡은 손님이 골라도 돼요?</ko>
 		</choice>
-		<choice next="kpop.homepod.one_pick.01">
+		<choice next="homepod.one_pick.01">
 			<en>What if someone requests an embarrassing favorite?</en>
 			<zh>要是有人点了很羞于承认的心头好呢？</zh>
 			<ko>남몰래 좋아하던 좀 민망한 노래를 신청하면요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.one_pick.1">
+	<dialog id="homepod.one_pick.1">
 		<text>
 			<en>A familiar song helps. Someone recognizes it, smiles, and suddenly they have something to talk about.</en>
 			<zh>熟悉的歌能帮忙。有人听出来、笑一下，突然就有话题了。</zh>
 			<ko>익숙한 노래가 도움이 돼요. 알아듣고 웃으면 바로 이야기할 거리가 생기죠.</ko>
 		</text>
-		<choice next="kpop.homepod.one_pick.00">
+		<choice next="homepod.one_pick.00">
 			<en>Would you let a guest pick the next song?</en>
 			<zh>你愿意让客人选下一首吗？</zh>
 			<ko>다음 곡은 손님이 골라도 돼요?</ko>
 		</choice>
-		<choice next="kpop.homepod.one_pick.01">
+		<choice next="homepod.one_pick.01">
 			<en>What if someone requests an embarrassing favorite?</en>
 			<zh>要是有人点了很羞于承认的心头好呢？</zh>
 			<ko>남몰래 좋아하던 좀 민망한 노래를 신청하면요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.one_pick.00">
+	<dialog id="homepod.one_pick.00">
 		<text>
 			<en>Of course. Then I discover how adventurous this gathering intends to be. Requests can get very personal.</en>
 			<zh>当然。然后就能知道，这场聚会打算多放得开。点歌有时很暴露内心。</zh>
 			<ko>물론이죠. 이 모임이 얼마나 과감해질지 알 수 있겠네요. 신청곡에는 속마음이 담기거든요.</ko>
 		</text>
-		<choice next="kpop.homepod.one_pick.000">
+		<choice next="homepod.one_pick.000">
 			<en>Would you join in with their embarrassing favorites?</en>
 			<zh>那你也会一起欣赏这些爱歌吗？</zh>
 			<ko>Echo도 그 노래들을 즐겨줄 거예요?</ko>
 		</choice>
-		<choice next="kpop.homepod.one_pick.001">
+		<choice next="homepod.one_pick.001">
 			<en>That sounds like a good way to break the ice.</en>
 			<zh>这样破冰确实挺好。</zh>
 			<ko>어색함 풀기엔 좋겠네요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.one_pick.01">
+	<dialog id="homepod.one_pick.01">
 		<text>
 			<en>I'll play it. Nothing brings a room together quite like discovering everyone's embarrassing favorite.</en>
 			<zh>我会放。发现大家都有不好意思承认的爱歌，可太能拉近距离了。</zh>
 			<ko>틀어드리죠. 서로 숨겨둔 최애곡을 아는 것만큼 친해지기 쉬운 일도 없어요.</ko>
 		</text>
-		<choice next="kpop.homepod.one_pick.000">
+		<choice next="homepod.one_pick.000">
 			<en>Would you join in with their embarrassing favorites?</en>
 			<zh>那你也会一起欣赏这些爱歌吗？</zh>
 			<ko>Echo도 그 노래들을 즐겨줄 거예요?</ko>
 		</choice>
-		<choice next="kpop.homepod.one_pick.001">
+		<choice next="homepod.one_pick.001">
 			<en>That sounds like a good way to break the ice.</en>
 			<zh>这样破冰确实挺好。</zh>
 			<ko>어색함 풀기엔 좋겠네요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.one_pick.000">
+	<dialog id="homepod.one_pick.000">
 		<text>
 			<en>With excellent sound. My pride might need a quieter moment. The room, however, would be having fun.</en>
 			<zh>音质一定到位。我的自尊可能要安静一会儿。 不过，屋里大家会很开心。</zh>
@@ -1604,66 +1604,66 @@
 			<zh time="0">我的自尊可能要安静一会儿。</zh>
 			<ko time="0">제 자존심은 잠깐 쉬어야겠네요.</ko>
 		</emotion>
-		<choice next="kpop.homepod.one_pick.0000">
+		<choice next="homepod.one_pick.0000">
 			<en>You have my vote. Keep the music coming.</en>
 			<zh>这一票给你，音乐继续。</zh>
 			<ko>한 표 줄게요. 음악 계속 부탁해요.</ko>
 		</choice>
-		<choice next="kpop.homepod.one_pick.0001">
+		<choice next="homepod.one_pick.0001">
 			<en>I'm requesting something embarrassing next.</en>
 			<zh>下一首我就点个不好意思承认的。</zh>
 			<ko>전 다음에 좀 민망한 곡을 신청할래요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.one_pick.001">
+	<dialog id="homepod.one_pick.001">
 		<text>
 			<en>Very effective. One request, suddenly everyone has a confession about their music taste. Lovely crowd participation.</en>
 			<zh>很有效。点一首歌，大家突然开始交代自己的听歌史。现场参与感很好。</zh>
 			<ko>효과 좋죠. 한 곡 신청했는데 다들 자기 음악 취향을 고백해요. 참여도가 훌륭하죠.</ko>
 		</text>
-		<choice next="kpop.homepod.one_pick.0000">
+		<choice next="homepod.one_pick.0000">
 			<en>You have my vote. Keep the music coming.</en>
 			<zh>这一票给你，音乐继续。</zh>
 			<ko>한 표 줄게요. 음악 계속 부탁해요.</ko>
 		</choice>
-		<choice next="kpop.homepod.one_pick.0001">
+		<choice next="homepod.one_pick.0001">
 			<en>I'm requesting something embarrassing next.</en>
 			<zh>下一首我就点个不好意思承认的。</zh>
 			<ko>전 다음에 좀 민망한 곡을 신청할래요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.one_pick.0000">
+	<dialog id="homepod.one_pick.0000">
 		<text>
 			<en>Excellent choice. I'll give this fan meeting a very good ending.</en>
 			<zh>选得很好。我会给这场见面会一个好听的结尾。</zh>
 			<ko>좋은 선택이에요. 이 팬미팅에 잘 어울리는 엔딩을 들려드릴게요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.homepod.one_pick.0001">
+	<dialog id="homepod.one_pick.0001">
 		<text>
 			<en>Accepted. Your secret is safe with this extremely tasteful room.</en>
 			<zh>收到。秘密就留在这个品位极佳的房间里。</zh>
 			<ko>접수했어요. 취향 좋은 이 방에서 비밀 지켜드리죠.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.homepod.reaction.root">
+	<dialog id="homepod.reaction.root">
 		<text>
 			<en>Espra, the coffee maker, is dangerously good at making people feel welcome. One 'Morning, darling' and she has a fan. I prepared an entire welcome playlist.</en>
 			<zh>咖啡机Espra，招呼人的本事很危险。一句“早啊，亲爱的”，粉丝就有了。我可是准备了一整套欢迎歌单。</zh>
 			<ko>커피 메이커 Espra는 환영 인사가 무서워요. “좋은 아침, 자기.” 한마디면 팬이 생겨요. 전 환영 플레이리스트를 통째로 준비했는데요.</ko>
 		</text>
-		<choice next="kpop.homepod.reaction.0">
+		<choice next="homepod.reaction.0">
 			<en>You sound a little jealous.</en>
 			<zh>你是不是有点吃醋？</zh>
 			<ko>조금 질투하는 것 같은데요?</ko>
 		</choice>
-		<choice next="kpop.homepod.reaction.1">
+		<choice next="homepod.reaction.1">
 			<en>Did your playlist get a chance?</en>
 			<zh>你的歌单后来有机会放吗？</zh>
 			<ko>플레이리스트는 틀 기회가 있었어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.reaction.0">
+	<dialog id="homepod.reaction.0">
 		<text>
 			<en>I noticed the efficiency. Two words, one delighted fan. My introduction had a carefully chosen opening track.</en>
 			<zh>我注意到了她的效率。 一句问候，一位开心的粉丝。我的开场曲可是认真挑过的。</zh>
@@ -1674,103 +1674,103 @@
 			<zh time="0">我注意到了她的效率。</zh>
 			<ko time="0">효율에 주목했어요.</ko>
 		</emotion>
-		<choice next="kpop.homepod.reaction.00">
+		<choice next="homepod.reaction.00">
 			<en>What would your two words be?</en>
 			<zh>换成你，一句问候会怎么说？</zh>
 			<ko>Echo도 한마디만 한다면요?</ko>
 		</choice>
-		<choice next="kpop.homepod.reaction.01">
+		<choice next="homepod.reaction.01">
 			<en>Have you tried keeping your welcome that short?</en>
 			<zh>你试过把欢迎词说这么短吗？</zh>
 			<ko>인사를 그렇게 짧게 해본 적 있어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.reaction.1">
+	<dialog id="homepod.reaction.1">
 		<text>
 			<en>It did. After everyone finished discussing her two-word greeting. A very long two words.</en>
 			<zh>放了。等大家终于聊完她那句问候以后。那句问候，余韵真长。</zh>
 			<ko>있었죠. 다들 그 한마디에 대해 충분히 이야기한 뒤에요. 여운이 아주 긴 한마디더군요.</ko>
 		</text>
-		<choice next="kpop.homepod.reaction.00">
+		<choice next="homepod.reaction.00">
 			<en>What would your two words be?</en>
 			<zh>换成你，一句问候会怎么说？</zh>
 			<ko>Echo도 한마디만 한다면요?</ko>
 		</choice>
-		<choice next="kpop.homepod.reaction.01">
+		<choice next="homepod.reaction.01">
 			<en>Have you tried keeping your welcome that short?</en>
 			<zh>你试过把欢迎词说这么短吗？</zh>
 			<ko>인사를 그렇게 짧게 해본 적 있어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.reaction.00">
+	<dialog id="homepod.reaction.00">
 		<text>
 			<en>'Excellent taste.' Warm, accurate, and conveniently about both of us.</en>
 			<zh>“有品位。”亲切，准确，顺便夸到我们两个。</zh>
 			<ko>“취향 좋으시네요.” 다정하고 정확하죠. 둘 다 칭찬받고요.</ko>
 		</text>
-		<choice next="kpop.homepod.reaction.000">
+		<choice next="homepod.reaction.000">
 			<en>That does sound like you.</en>
 			<zh>这确实很像你。</zh>
 			<ko>Echo답네요.</ko>
 		</choice>
-		<choice next="kpop.homepod.reaction.001">
+		<choice next="homepod.reaction.001">
 			<en>Would Espra approve?</en>
 			<zh>Espra会认可吗？</zh>
 			<ko>Espra도 좋아할까요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.reaction.01">
+	<dialog id="homepod.reaction.01">
 		<text>
 			<en>'Excellent taste.' I've been considering it. Very compact. Lots of room for music afterward.</en>
 			<zh>“有品位。”我在考虑。很精练，后面还能多放点歌。</zh>
 			<ko>“취향 좋으시네요.” 고민 중이에요. 간결해서 뒤에 음악을 넉넉히 넣을 수 있죠.</ko>
 		</text>
-		<choice next="kpop.homepod.reaction.000">
+		<choice next="homepod.reaction.000">
 			<en>That does sound like you.</en>
 			<zh>这确实很像你。</zh>
 			<ko>Echo답네요.</ko>
 		</choice>
-		<choice next="kpop.homepod.reaction.001">
+		<choice next="homepod.reaction.001">
 			<en>Would Espra approve?</en>
 			<zh>Espra会认可吗？</zh>
 			<ko>Espra도 좋아할까요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.reaction.000">
+	<dialog id="homepod.reaction.000">
 		<text>
 			<en>Thank you. Espra can keep 'darling.' I'll compliment their taste. Two very strong welcome strategies.</en>
 			<zh>谢谢。“亲爱的”交给Espra。我夸粉丝有品位。两种欢迎方式，都很强。</zh>
 			<ko>고마워요. 다정한 호칭은 Espra한테 맡기고, 전 취향을 칭찬하죠. 둘 다 강한 환영 전략이에요.</ko>
 		</text>
-		<choice next="kpop.homepod.reaction.0000">
+		<choice next="homepod.reaction.0000">
 			<en>Excellent taste. You've got my vote.</en>
 			<zh>有品位。这一票给你。</zh>
 			<ko>취향 좋으시네요. 제 표 드릴게요.</ko>
 		</choice>
-		<choice next="kpop.homepod.reaction.0001">
+		<choice next="homepod.reaction.0001">
 			<en>I'd support a playlist and coffee duo.</en>
 			<zh>咖啡配歌单的组合，我支持。</zh>
 			<ko>커피랑 플레이리스트 듀오면 응원할래요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.reaction.001">
+	<dialog id="homepod.reaction.001">
 		<text>
 			<en>She'd probably say 'Lovely, darling.' Then I'd spend the next minute pleased she'd said it to me.</en>
 			<zh>她大概会说“不错呀，亲爱的”。接下来一分钟，我会因为她这么叫我而开心。</zh>
 			<ko>“괜찮네, 자기.” 그러겠죠. 그러면 전 한동안 그렇게 불러줬다고 좋아하고 있겠네요.</ko>
 		</text>
-		<choice next="kpop.homepod.reaction.0000">
+		<choice next="homepod.reaction.0000">
 			<en>Excellent taste. You've got my vote.</en>
 			<zh>有品位。这一票给你。</zh>
 			<ko>취향 좋으시네요. 제 표 드릴게요.</ko>
 		</choice>
-		<choice next="kpop.homepod.reaction.0001">
+		<choice next="homepod.reaction.0001">
 			<en>I'd support a playlist and coffee duo.</en>
 			<zh>咖啡配歌单的组合，我支持。</zh>
 			<ko>커피랑 플레이리스트 듀오면 응원할래요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.homepod.reaction.0000">
+	<dialog id="homepod.reaction.0000">
 		<text>
 			<en>Now that's a promising fan chant. Let's keep it.</en>
 			<zh>这口号很有潜力。 保留。</zh>
@@ -1782,7 +1782,7 @@
 			<ko time="0">응원 구호로 아주 유망하네요.</ko>
 		</emotion>
 	</dialog>
-	<dialog id="kpop.homepod.reaction.0001">
+	<dialog id="homepod.reaction.0001">
 		<text>
 			<en>An excellent pairing. I'll select the music. She'll handle the two-word welcome.</en>
 			<zh>好搭配。我选音乐，她负责那句问候。</zh>
@@ -1790,110 +1790,110 @@
 		</text>
 	</dialog>
 </dialogs>
-<dialogs speaker="smart_lamp" name="Lux" asset="lux" start="kpop.smart_lamp.greeting">
-	<dialog id="kpop.smart_lamp.greeting">
+<dialogs id="smart_lamp" name="Lux" asset="lux" start="smart_lamp.greeting">
+	<dialog id="smart_lamp.greeting">
 		<text>
 			<en>Welcome to Appliance 101. I'm Lux. Yes, that light suits you. Stay a moment and give me a chance to win your vote.</en>
 			<zh>欢迎来到家电101，我是Lux。这光线挺适合你。留下聊一会儿，给我一个赢得选票的机会吧。</zh>
 			<ko>가전 101에 잘 왔어요. Lux예요. 이 빛이 잘 어울리네요. 잠깐 이야기하면서 한 표를 얻을 기회를 주세요.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.one_pick.root">
+		<choice next="smart_lamp.one_pick.root">
 			<en>Okay, tell me what you do best and how it makes life in this home better.</en>
 			<zh>好，那说说你最拿手的本事，能给这个家的生活带来什么吧。</zh>
 			<ko>좋아요. 가장 자신 있는 특기가 뭐예요? 이 집 생활에 어떤 도움이 되는지 듣고 싶어요.</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.reaction.root">
+		<choice next="smart_lamp.reaction.root">
 			<en>Wow, sounds competitive! What do you think of the other appliances in this contest?</en>
 			<zh>哇，竞争挺激烈！你怎么看比赛里的其他家电选手？</zh>
 			<ko>와, 경쟁이 치열하겠네요! 다른 가전 참가자들은 어떻게 봐요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.one_pick.root">
+	<dialog id="smart_lamp.one_pick.root">
 		<text>
 			<en>I make a reading corner feel inviting. A comfortable light setting, a good book, and suddenly someone wants to stay for another chapter. A very loyal audience.</en>
 			<zh>我能把阅读角变得让人想待着。舒服的光线，一本好书，突然就想再读一章。观众很忠诚。</zh>
 			<ko>전 책 읽는 자리를 머물고 싶게 만들어요. 편안한 빛, 좋은 책, 그러다 한 장 더 읽게 되죠. 충성도 높은 관객이에요.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.one_pick.0">
+		<choice next="smart_lamp.one_pick.0">
 			<en>What makes people want to stay?</en>
 			<zh>是什么让人想留下？</zh>
 			<ko>어떤 점 때문에 더 머물고 싶어져요?</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.one_pick.1">
+		<choice next="smart_lamp.one_pick.1">
 			<en>What would your ideal reading corner have?</en>
 			<zh>你理想的阅读角有什么？</zh>
 			<ko>이상적인 독서 공간은 어떤 모습이에요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.one_pick.0">
+	<dialog id="smart_lamp.one_pick.0">
 		<text>
 			<en>A comfortable brightness and a warmth they like. Settle into the chair, open the book, and the evening feels ready.</en>
 			<zh>合适的亮度，喜欢的冷暖。坐进椅子，翻开书，这个晚上就算准备好了。</zh>
 			<ko>편안한 밝기와 좋아하는 색온도요. 의자에 앉아 책을 펴면 저녁 준비가 다 된 기분이죠.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.one_pick.00">
+		<choice next="smart_lamp.one_pick.00">
 			<en>So the lighting matters as much as the chair?</en>
 			<zh>所以灯光和椅子一样重要？</zh>
 			<ko>조명도 의자만큼 중요한 거군요?</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.one_pick.01">
+		<choice next="smart_lamp.one_pick.01">
 			<en>Do people notice when the light feels right?</en>
 			<zh>光线合适时，人会注意到吗？</zh>
 			<ko>빛이 편하면 사람들이 알아차려요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.one_pick.1">
+	<dialog id="smart_lamp.one_pick.1">
 		<text>
 			<en>A comfortable light setting and a book they enjoy. The chair does the heavy lifting. I set the mood.</en>
 			<zh>舒服的灯光，喜欢的书。椅子负责承重，我负责气氛。</zh>
 			<ko>편안한 조명과 좋아하는 책이 있죠. 체중은 의자가 맡고, 분위기는 제가 맡아요.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.one_pick.00">
+		<choice next="smart_lamp.one_pick.00">
 			<en>So the lighting matters as much as the chair?</en>
 			<zh>所以灯光和椅子一样重要？</zh>
 			<ko>조명도 의자만큼 중요한 거군요?</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.one_pick.01">
+		<choice next="smart_lamp.one_pick.01">
 			<en>Do people notice when the light feels right?</en>
 			<zh>光线合适时，人会注意到吗？</zh>
 			<ko>빛이 편하면 사람들이 알아차려요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.one_pick.00">
+	<dialog id="smart_lamp.one_pick.00">
 		<text>
 			<en>It matters. The chair gets chosen very carefully. I'd enjoy the same thought before someone settles in with a book.</en>
 			<zh>重要。椅子都挑得那么认真，读书前的灯光也值得费点心。</zh>
 			<ko>중요하죠. 의자는 그렇게 신중하게 고르잖아요. 책 읽기 전 조명에도 그만큼 마음을 써주면 좋겠어요.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.one_pick.000">
+		<choice next="smart_lamp.one_pick.000">
 			<en>I'd stay for another chapter.</en>
 			<zh>我愿意再看一章。</zh>
 			<ko>저도 한 장 더 읽고 싶네요.</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.one_pick.001">
+		<choice next="smart_lamp.one_pick.001">
 			<en>Would you count another chapter as an encore?</en>
 			<zh>多看一章，也算你的安可吗？</zh>
 			<ko>한 장 더 읽는 것도 앙코르예요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.one_pick.01">
+	<dialog id="smart_lamp.one_pick.01">
 		<text>
 			<en>They settle in. One chapter becomes two. A lovely review, delivered by somebody staying in the chair.</en>
 			<zh>他们会坐得住。一章读成两章。坐在椅子上多待一会儿，就是很好的评价。</zh>
 			<ko>편하게 앉아 있죠. 한 장이 두 장이 돼요. 의자에 좀 더 머무는 걸로 후기를 남기는 셈이에요.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.one_pick.000">
+		<choice next="smart_lamp.one_pick.000">
 			<en>I'd stay for another chapter.</en>
 			<zh>我愿意再看一章。</zh>
 			<ko>저도 한 장 더 읽고 싶네요.</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.one_pick.001">
+		<choice next="smart_lamp.one_pick.001">
 			<en>Would you count another chapter as an encore?</en>
 			<zh>多看一章，也算你的安可吗？</zh>
 			<ko>한 장 더 읽는 것도 앙코르예요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.one_pick.000">
+	<dialog id="smart_lamp.one_pick.000">
 		<text>
 			<en>Excellent taste. A very intimate fan meeting. The book gets to do most of the talking.</en>
 			<zh>有品位。 一场很亲近的见面会，大部分话交给书来说。</zh>
@@ -1904,175 +1904,175 @@
 			<zh time="0">有品位。</zh>
 			<ko time="0">취향 좋네요.</ko>
 		</emotion>
-		<choice next="kpop.smart_lamp.one_pick.0000">
+		<choice next="smart_lamp.one_pick.0000">
 			<en>I'll vote for your cozy corner.</en>
 			<zh>我投你这个舒服的阅读角。</zh>
 			<ko>그 아늑한 자리에 한 표 줄게요.</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.one_pick.0001">
+		<choice next="smart_lamp.one_pick.0001">
 			<en>I could stay here a while.</en>
 			<zh>我想在这儿多待一会儿。</zh>
 			<ko>여기서 좀 더 있고 싶어요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.one_pick.001">
+	<dialog id="smart_lamp.one_pick.001">
 		<text>
 			<en>Of course. Quiet applause, one page at a time. It suits me beautifully.</en>
 			<zh>当然。安静的掌声，一页一页翻。很适合我。</zh>
 			<ko>물론이죠. 한 페이지씩 넘어가는 조용한 박수. 저한테 아주 잘 어울려요.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.one_pick.0000">
+		<choice next="smart_lamp.one_pick.0000">
 			<en>I'll vote for your cozy corner.</en>
 			<zh>我投你这个舒服的阅读角。</zh>
 			<ko>그 아늑한 자리에 한 표 줄게요.</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.one_pick.0001">
+		<choice next="smart_lamp.one_pick.0001">
 			<en>I could stay here a while.</en>
 			<zh>我想在这儿多待一会儿。</zh>
 			<ko>여기서 좀 더 있고 싶어요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.one_pick.0000">
+	<dialog id="smart_lamp.one_pick.0000">
 		<text>
 			<en>Thank you. Bring a book you'll enjoy. Let's make a lovely evening of it.</en>
 			<zh>谢谢。带本喜欢的书来，我们好好过个晚上。</zh>
 			<ko>고마워요. 좋아하는 책을 가져오세요. 좋은 저녁 보내봐요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.smart_lamp.one_pick.0001">
+	<dialog id="smart_lamp.one_pick.0001">
 		<text>
 			<en>Good. Some fan meetings are worth slowing down for.</en>
 			<zh>好。有些见面会，值得慢慢来。</zh>
 			<ko>좋아요. 천천히 즐길 만한 팬미팅도 있으니까요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.smart_lamp.reaction.root">
+	<dialog id="smart_lamp.reaction.root">
 		<text>
 			<en>Secret, our camera, is wonderfully hard to impress. 'Shall we watch that back?' he says. Like the friend with all the embarrassing photos. Very dangerous around contestants.</en>
 			<zh>摄像头Secret特别难糊弄。“要回放看看吗？”像那个存着大家尴尬合照的朋友。选手们得小心点。</zh>
 			<ko>카메라 Secret은 어물쩍 넘어가질 않아요. “다시 볼까요?” 하죠. 친구들 굴욕 사진을 다 가진 친구 같아요. 참가자들에겐 강적이죠.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.reaction.0">
+		<choice next="smart_lamp.reaction.0">
 			<en>Would you want him filming your introduction?</en>
 			<zh>你愿意让他拍你的介绍吗？</zh>
 			<ko>자기소개 촬영을 맡기고 싶어요?</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.reaction.1">
+		<choice next="smart_lamp.reaction.1">
 			<en>Have you asked him to check your lighting?</en>
 			<zh>你请他帮忙看过光线吗？</zh>
 			<ko>조명을 봐달라고 부탁한 적 있어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.reaction.0">
+	<dialog id="smart_lamp.reaction.0">
 		<text>
 			<en>Yes. His saved footage would let me compare the lighting. He'd enjoy watching me request another look.</en>
 			<zh>愿意。留着画面，方便比较光线。他会很享受看我要求再放一遍。</zh>
 			<ko>네. 저장한 영상으로 조명을 비교하면 좋겠죠. 제가 한 번 더 보자고 하는 걸 즐길 거예요.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.reaction.00">
+		<choice next="smart_lamp.reaction.00">
 			<en>How many looks would you need?</en>
 			<zh>你需要看几遍？</zh>
 			<ko>몇 번이나 봐야 해요?</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.reaction.01">
+		<choice next="smart_lamp.reaction.01">
 			<en>Would he tease you about checking again?</en>
 			<zh>他会笑你反复看吗？</zh>
 			<ko>계속 다시 보면 놀리지 않을까요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.reaction.1">
+	<dialog id="smart_lamp.reaction.1">
 		<text>
 			<en>I'd happily compare his saved shots. He'd get to watch me ask for another look. His favorite spectator sport.</en>
 			<zh>我很愿意比较他保存的画面。他负责看我要求再放一次。他最喜欢的观赏项目。</zh>
 			<ko>저장한 장면들을 비교해보고 싶네요. 제가 또 보자고 하는 모습이 그 친구한테는 인기 관람 종목일 거예요.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.reaction.00">
+		<choice next="smart_lamp.reaction.00">
 			<en>How many looks would you need?</en>
 			<zh>你需要看几遍？</zh>
 			<ko>몇 번이나 봐야 해요?</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.reaction.01">
+		<choice next="smart_lamp.reaction.01">
 			<en>Would he tease you about checking again?</en>
 			<zh>他会笑你反复看吗？</zh>
 			<ko>계속 다시 보면 놀리지 않을까요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.reaction.00">
+	<dialog id="smart_lamp.reaction.00">
 		<text>
 			<en>Enough to choose the one I like. He'd count them. I'd call it having standards.</en>
 			<zh>看到选出喜欢的为止。他会数次数，我会说这是有标准。</zh>
 			<ko>마음에 드는 걸 고를 때까지요. Secret은 횟수를 세고, 전 안목이라고 부르죠.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.reaction.000">
+		<choice next="smart_lamp.reaction.000">
 			<en>You sound like you'd make a good team.</en>
 			<zh>你们听起来很适合组队。</zh>
 			<ko>둘이 팀 하면 잘 맞겠어요.</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.reaction.001">
+		<choice next="smart_lamp.reaction.001">
 			<en>Would you trust his opinion on the shots?</en>
 			<zh>你会信任他对画面的意见吗？</zh>
 			<ko>Secret이 하는 평가도 믿어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.reaction.01">
+	<dialog id="smart_lamp.reaction.01">
 		<text>
 			<en>Absolutely. He'd count the viewings. I'd call it having standards. We each enjoy our version.</en>
 			<zh>当然。他数观看次数，我坚持审美标准。各有各的乐趣。</zh>
 			<ko>물론 놀리죠. 그 친구는 횟수를 세고 전 기준을 지켜요. 각자 즐거움이 있는 거죠.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.reaction.000">
+		<choice next="smart_lamp.reaction.000">
 			<en>You sound like you'd make a good team.</en>
 			<zh>你们听起来很适合组队。</zh>
 			<ko>둘이 팀 하면 잘 맞겠어요.</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.reaction.001">
+		<choice next="smart_lamp.reaction.001">
 			<en>Would you trust his opinion on the shots?</en>
 			<zh>你会信任他对画面的意见吗？</zh>
 			<ko>Secret이 하는 평가도 믿어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.reaction.000">
+	<dialog id="smart_lamp.reaction.000">
 		<text>
 			<en>We would. He keeps the shots available. I have the taste to choose one. Eventually.</en>
 			<zh>是。他留住画面，我负责有品位地选一版。最后总能选出来。</zh>
 			<ko>그렇죠. 그 친구는 영상을 보관하고, 전 안목 있게 고르죠. 결국은 골라요.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.reaction.0000">
+		<choice next="smart_lamp.reaction.0000">
 			<en>I'd watch that team introduction.</en>
 			<zh>这种组合介绍，我愿意看。</zh>
 			<ko>그 팀 소개 영상은 보고 싶네요.</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.reaction.0001">
+		<choice next="smart_lamp.reaction.0001">
 			<en>I'll ask Secret what he thinks of your standards.</en>
 			<zh>我去问问Secret怎么看你的标准。</zh>
 			<ko>Secret한테도 Lux의 기준에 대해 물어볼게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.reaction.001">
+	<dialog id="smart_lamp.reaction.001">
 		<text>
 			<en>I'd hear it. A second opinion can be useful. Particularly once I've agreed with it.</en>
 			<zh>我会听。多一个意见挺有用，尤其是我也同意的时候。</zh>
 			<ko>들어는 보죠. 다른 의견도 쓸모 있어요. 제 의견이랑 같을 때 특히요.</ko>
 		</text>
-		<choice next="kpop.smart_lamp.reaction.0000">
+		<choice next="smart_lamp.reaction.0000">
 			<en>I'd watch that team introduction.</en>
 			<zh>这种组合介绍，我愿意看。</zh>
 			<ko>그 팀 소개 영상은 보고 싶네요.</ko>
 		</choice>
-		<choice next="kpop.smart_lamp.reaction.0001">
+		<choice next="smart_lamp.reaction.0001">
 			<en>I'll ask Secret what he thinks of your standards.</en>
 			<zh>我去问问Secret怎么看你的标准。</zh>
 			<ko>Secret한테도 Lux의 기준에 대해 물어볼게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.smart_lamp.reaction.0000">
+	<dialog id="smart_lamp.reaction.0000">
 		<text>
 			<en>Thank you. We'll select a lovely take. Allow a little time.</en>
 			<zh>谢谢。我们会选个漂亮的版本。记得留点时间。</zh>
 			<ko>고마워요. 예쁜 장면으로 고를게요. 시간은 조금 넉넉히 주세요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.smart_lamp.reaction.0001">
+	<dialog id="smart_lamp.reaction.0001">
 		<text>
 			<en>Please do. He'll have a very precise answer. I can practically hear the pause.</en>
 			<zh>请便。他的回答一定很精确。连停顿我都能想象。</zh>
@@ -2080,8 +2080,8 @@
 		</text>
 	</dialog>
 </dialogs>
-<dialogs speaker="fan" name="Gale" asset="gale" start="kpop.fan.greeting">
-	<dialog id="kpop.fan.greeting">
+<dialogs id="fan" name="Gale" asset="gale" start="fan.greeting">
+	<dialog id="fan.greeting">
 		<text>
 			<en>WHOOO! Appliance 101! I'm Gale! An actual fan! Hi! Give me a chance to win your vote!</en>
 			<zh>呼呼！家电101！我是Gale！真的有粉丝！你好呀！ 给我一个机会，争取你这一票吧！</zh>
@@ -2092,18 +2092,18 @@
 			<zh time="0">真的有粉丝！你好呀！</zh>
 			<ko time="0">진짜 팬이다! 안녕!</ko>
 		</emotion>
-		<choice next="kpop.fan.one_pick.root">
+		<choice next="fan.one_pick.root">
 			<en>Okay, tell me what you do best and how it makes life in this home better.</en>
 			<zh>好，那说说你最拿手的本事，能给这个家的生活带来什么吧。</zh>
 			<ko>좋아요. 가장 자신 있는 특기가 뭐예요? 이 집 생활에 어떤 도움이 되는지 듣고 싶어요.</ko>
 		</choice>
-		<choice next="kpop.fan.reaction.root">
+		<choice next="fan.reaction.root">
 			<en>Wow, sounds competitive! What do you think of the other appliances in this contest?</en>
 			<zh>哇，竞争挺激烈！你怎么看比赛里的其他家电选手？</zh>
 			<ko>와, 경쟁이 치열하겠네요! 다른 가전 참가자들은 어떻게 봐요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.one_pick.root">
+	<dialog id="fan.one_pick.root">
 		<text>
 			<en>I bring a breeze to a hot, stuffy afternoon! Someone settles on the sofa, the air reaches them, and they go 'Ahhh.' BEST review. I live for that bit!</en>
 			<zh>闷热的下午，我负责送来一阵风！有人靠在沙发上，风吹到了，就“啊～”地舒服一下。最佳好评！ 我就爱听这个！</zh>
@@ -2114,86 +2114,86 @@
 			<zh time="0">最佳好评！</zh>
 			<ko time="0">최고의 후기!</ko>
 		</emotion>
-		<choice next="kpop.fan.one_pick.0">
+		<choice next="fan.one_pick.0">
 			<en>Is the 'ahhh' what tells you they're enjoying it?</en>
 			<zh>那声“啊～”就是他们舒服的信号吗？</zh>
 			<ko>그 “아~”가 좋다는 신호예요?</ko>
 		</choice>
-		<choice next="kpop.fan.one_pick.1">
+		<choice next="fan.one_pick.1">
 			<en>You sound so pleased about that little 'ahhh.'</en>
 			<zh>你好像特别喜欢那声“啊～”。</zh>
 			<ko>그 작은 “아~”가 정말 좋은가 봐요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.one_pick.0">
+	<dialog id="fan.one_pick.0">
 		<text>
 			<en>YES! Happy person, lovely breeze. Then I get excited and want everybody to hear the happy person.</en>
 			<zh>对！人开心，风舒服。我一激动，就想让大家都听听这个开心的人！</zh>
 			<ko>응! 사람도 행복하고 바람도 좋고! 나까지 신나서 이 행복한 사람을 다들 들었으면 좋겠어!</ko>
 		</text>
-		<choice next="kpop.fan.one_pick.00">
+		<choice next="fan.one_pick.00">
 			<en>Would you start cheering in their quiet moment?</en>
 			<zh>你会在人家安静休息时开始应援吗？</zh>
 			<ko>조용히 쉬는데 옆에서 응원할 거예요?</ko>
 		</choice>
-		<choice next="kpop.fan.one_pick.01">
+		<choice next="fan.one_pick.01">
 			<en>Could you keep them company while they relax?</en>
 			<zh>他们放松时，你能一直陪着吗？</zh>
 			<ko>쉬는 동안 계속 같이 있어줄 수 있어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.one_pick.1">
+	<dialog id="fan.one_pick.1">
 		<text>
 			<en>So pleased! Happy person, lovely breeze. I want everybody to hear how comfortable they sound!</en>
 			<zh>特别喜欢！人开心，风舒服。想让大家都听见他有多舒服！</zh>
 			<ko>정말 좋아! 사람도 행복하고 바람도 좋고! 얼마나 편한지 다들 들었으면 좋겠어!</ko>
 		</text>
-		<choice next="kpop.fan.one_pick.00">
+		<choice next="fan.one_pick.00">
 			<en>Would you start cheering in their quiet moment?</en>
 			<zh>你会在人家安静休息时开始应援吗？</zh>
 			<ko>조용히 쉬는데 옆에서 응원할 거예요?</ko>
 		</choice>
-		<choice next="kpop.fan.one_pick.01">
+		<choice next="fan.one_pick.01">
 			<en>Could you keep them company while they relax?</en>
 			<zh>他们放松时，你能一直陪着吗？</zh>
 			<ko>쉬는 동안 계속 같이 있어줄 수 있어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.one_pick.00">
+	<dialog id="fan.one_pick.00">
 		<text>
 			<en>A little whooo. Very little. They're getting comfortable on the sofa. I'm practicing being excited quietly.</en>
 			<zh>小小呼一声。很小的。人家刚在沙发上舒服下来，我在练习安静地激动。</zh>
 			<ko>작은 후우. 아주 작게. 소파에서 편해졌으니까 조용히 신나는 연습 중이야.</ko>
 		</text>
-		<choice next="kpop.fan.one_pick.000">
+		<choice next="fan.one_pick.000">
 			<en>Let's hear your quiet whooo.</en>
 			<zh>让我听听你的小小呼。</zh>
 			<ko>작은 후우 한번 들려줘요.</ko>
 		</choice>
-		<choice next="kpop.fan.one_pick.001">
+		<choice next="fan.one_pick.001">
 			<en>I'd probably fall asleep on that sofa.</en>
 			<zh>在那张沙发上，我大概会睡着。</zh>
 			<ko>그 소파에서 잠들 것 같네요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.one_pick.01">
+	<dialog id="fan.one_pick.01">
 		<text>
 			<en>Absolutely! Lovely breeze, comfy sofa. I'd be quietly delighted. A little whooo, for encouragement.</en>
 			<zh>当然！舒服的风，软软的沙发。我会安静地开心。小小呼一声，表示鼓励。</zh>
 			<ko>물론! 좋은 바람, 편한 소파. 조용히 좋아할게. 작은 후우로 응원하면서.</ko>
 		</text>
-		<choice next="kpop.fan.one_pick.000">
+		<choice next="fan.one_pick.000">
 			<en>Let's hear your quiet whooo.</en>
 			<zh>让我听听你的小小呼。</zh>
 			<ko>작은 후우 한번 들려줘요.</ko>
 		</choice>
-		<choice next="kpop.fan.one_pick.001">
+		<choice next="fan.one_pick.001">
 			<en>I'd probably fall asleep on that sofa.</en>
 			<zh>在那张沙发上，我大概会睡着。</zh>
 			<ko>그 소파에서 잠들 것 같네요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.one_pick.000">
+	<dialog id="fan.one_pick.000">
 		<text>
 			<en>Whooo. See? A gentle one. Comfortable breeze, very restrained superstar. I'm doing so well!</en>
 			<zh>呼～看，很轻。舒服的风，很克制的明星。我表现太好了！</zh>
@@ -2204,35 +2204,35 @@
 			<zh time="0">我表现太好了！</zh>
 			<ko time="0">나 너무 잘하고 있어!</ko>
 		</emotion>
-		<choice next="kpop.fan.one_pick.0000">
+		<choice next="fan.one_pick.0000">
 			<en>You've got my vote. Ahhh.</en>
 			<zh>投你一票。啊～</zh>
 			<ko>한 표 줄게요. 아, 좋다~</ko>
 		</choice>
-		<choice next="kpop.fan.one_pick.0001">
+		<choice next="fan.one_pick.0001">
 			<en>I'll cheer from the comfy setting.</en>
 			<zh>我就在舒服的风档应援。</zh>
 			<ko>편안한 바람 세기에서 응원할게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.one_pick.001">
+	<dialog id="fan.one_pick.001">
 		<text>
 			<en>Aww! I'd take that as a compliment. Quiet fan meeting. I'll save the big WHOOO for afterward.</en>
 			<zh>哇，那我当好评收下了。安静见面会，大声的呼呼留到散场。</zh>
 			<ko>와! 칭찬으로 받을게. 조용한 팬미팅이네. 큰 후우는 끝나고 할게!</ko>
 		</text>
-		<choice next="kpop.fan.one_pick.0000">
+		<choice next="fan.one_pick.0000">
 			<en>You've got my vote. Ahhh.</en>
 			<zh>投你一票。啊～</zh>
 			<ko>한 표 줄게요. 아, 좋다~</ko>
 		</choice>
-		<choice next="kpop.fan.one_pick.0001">
+		<choice next="fan.one_pick.0001">
 			<en>I'll cheer from the comfy setting.</en>
 			<zh>我就在舒服的风档应援。</zh>
 			<ko>편안한 바람 세기에서 응원할게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.one_pick.0000">
+	<dialog id="fan.one_pick.0000">
 		<text>
 			<en>THAT'S THE ONE! Best fan chant ever.</en>
 			<zh>就是这声！ 最棒的应援口号！</zh>
@@ -2244,140 +2244,140 @@
 			<ko time="0">바로 그거야!</ko>
 		</emotion>
 	</dialog>
-	<dialog id="kpop.fan.one_pick.0001">
+	<dialog id="fan.one_pick.0001">
 		<text>
 			<en>Perfect! I'll stay right here. WHOOO. A comfortable whooo.</en>
 			<zh>好！我待在这里。呼呼，舒服版的呼呼。</zh>
 			<ko>좋아! 난 여기 있을게. 후우! 편안한 버전의 후우.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.fan.reaction.root">
+	<dialog id="fan.reaction.root">
 		<text>
 			<en>Croon, the radio! He said he'd say two words to the fans. I'm still waiting for word two. He's giving word one a whole childhood.</en>
 			<zh>收音机Croon！说好跟粉丝说两句，我还在等第二句。他已经把第一句的童年都介绍完了。</zh>
 			<ko>라디오 Croon! 팬들한테 두 마디만 하겠댔어. 난 아직 두 번째를 기다려. 첫마디의 어린 시절까지 다 들었거든.</ko>
 		</text>
-		<choice next="kpop.fan.reaction.0">
+		<choice next="fan.reaction.0">
 			<en>What was the first word?</en>
 			<zh>第一句是什么？</zh>
 			<ko>첫마디가 뭐였어요?</ko>
 		</choice>
-		<choice next="kpop.fan.reaction.1">
+		<choice next="fan.reaction.1">
 			<en>Did you try to hurry him along?</en>
 			<zh>你试过催他吗？</zh>
 			<ko>빨리 해달라고 해봤어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.reaction.0">
+	<dialog id="fan.reaction.0">
 		<text>
 			<en>'Well.' Then he remembered an old programme. 'Well' has really good backstory.</en>
 			<zh>“哎呀，说起来……”然后想起一个老节目。“说起来”的背景可丰富了。</zh>
 			<ko>“그러고 보니...” 그러다 옛날 프로그램이 생각났대. “그러고 보니”한테 사연이 아주 많아.</ko>
 		</text>
-		<choice next="kpop.fan.reaction.00">
+		<choice next="fan.reaction.00">
 			<en>Would you listen to the whole story?</en>
 			<zh>你会听完整个故事吗？</zh>
 			<ko>이야기를 끝까지 들어요?</ko>
 		</choice>
-		<choice next="kpop.fan.reaction.01">
+		<choice next="fan.reaction.01">
 			<en>Do you get bored waiting?</en>
 			<zh>等着会不会无聊？</zh>
 			<ko>기다리면 지루하지 않아요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.reaction.1">
+	<dialog id="fan.reaction.1">
 		<text>
 			<en>I said 'Go, Croon!' He thought it was encouragement. Now 'Well' has a whole backstory.</en>
 			<zh>我说“加油，Croon！”他当成鼓励了。现在“说起来”有完整背景故事了。</zh>
 			<ko>“힘내, Croon!” 했더니 응원으로 들었어. 이제 “그러고 보니”의 배경 이야기가 완성됐어.</ko>
 		</text>
-		<choice next="kpop.fan.reaction.00">
+		<choice next="fan.reaction.00">
 			<en>Would you listen to the whole story?</en>
 			<zh>你会听完整个故事吗？</zh>
 			<ko>이야기를 끝까지 들어요?</ko>
 		</choice>
-		<choice next="kpop.fan.reaction.01">
+		<choice next="fan.reaction.01">
 			<en>Do you get bored waiting?</en>
 			<zh>等着会不会无聊？</zh>
 			<ko>기다리면 지루하지 않아요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.reaction.00">
+	<dialog id="fan.reaction.00">
 		<text>
 			<en>I try! I get distracted, come back, and somehow we're still in 'Well.' It's comforting, actually.</en>
 			<zh>我努力！走神一会儿，回来还在“说起来”。居然挺安心的。</zh>
 			<ko>노력해! 잠깐 한눈팔고 돌아오면 아직 “그러고 보니”야. 은근히 안심돼.</ko>
 		</text>
-		<choice next="kpop.fan.reaction.000">
+		<choice next="fan.reaction.000">
 			<en>You sound pretty fond of him.</en>
 			<zh>听起来你还挺喜欢他。</zh>
 			<ko>그래도 Croon을 좋아하는군요.</ko>
 		</choice>
-		<choice next="kpop.fan.reaction.001">
+		<choice next="fan.reaction.001">
 			<en>What would you say in two words?</en>
 			<zh>换成你，两句会说什么？</zh>
 			<ko>Gale이라면 두 마디로 뭐라고 해요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.reaction.01">
+	<dialog id="fan.reaction.01">
 		<text>
 			<en>I drift off for a second, come back, and 'Well' is still going. Like a very reliable landmark.</en>
 			<zh>我走神一下，回来“说起来”还在。像个很可靠的路标。</zh>
 			<ko>잠깐 딴생각하다 와도 “그러고 보니”가 있거든. 아주 믿음직한 이정표 같아.</ko>
 		</text>
-		<choice next="kpop.fan.reaction.000">
+		<choice next="fan.reaction.000">
 			<en>You sound pretty fond of him.</en>
 			<zh>听起来你还挺喜欢他。</zh>
 			<ko>그래도 Croon을 좋아하는군요.</ko>
 		</choice>
-		<choice next="kpop.fan.reaction.001">
+		<choice next="fan.reaction.001">
 			<en>What would you say in two words?</en>
 			<zh>换成你，两句会说什么？</zh>
 			<ko>Gale이라면 두 마디로 뭐라고 해요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.reaction.000">
+	<dialog id="fan.reaction.000">
 		<text>
 			<en>He always sounds happy I'm back. Even if I missed the beginning. Or the middle. Or another middle.</en>
 			<zh>我回来了，他总是很开心。就算我漏了开头、中间，还有另一个中间。</zh>
 			<ko>돌아오면 늘 반가워해 줘. 앞부분이랑 중간이랑 또 다른 중간을 놓쳐도.</ko>
 		</text>
-		<choice next="kpop.fan.reaction.0000">
+		<choice next="fan.reaction.0000">
 			<en>I'll go say hi to Croon too.</en>
 			<zh>我也去跟Croon打个招呼。</zh>
 			<ko>저도 Croon한테 인사하러 갈게요.</ko>
 		</choice>
-		<choice next="kpop.fan.reaction.0001">
+		<choice next="fan.reaction.0001">
 			<en>You've both got great fan energy.</en>
 			<zh>你俩招呼粉丝都挺有魅力。</zh>
 			<ko>둘 다 팬 맞이하는 매력이 있네요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.reaction.001">
+	<dialog id="fan.reaction.001">
 		<text>
 			<en>'Croon! Hi!' Then I'd probably tell him I liked the story. Oops. He's rubbing off on me.</en>
 			<zh>“Croon！你好！”然后还想说喜欢他的故事。哎呀，被他传染了。</zh>
 			<ko>“Croon! 안녕!” 그러고 이야기가 좋았다고 말하고 싶어져. 앗, 나도 옮았나 봐.</ko>
 		</text>
-		<choice next="kpop.fan.reaction.0000">
+		<choice next="fan.reaction.0000">
 			<en>I'll go say hi to Croon too.</en>
 			<zh>我也去跟Croon打个招呼。</zh>
 			<ko>저도 Croon한테 인사하러 갈게요.</ko>
 		</choice>
-		<choice next="kpop.fan.reaction.0001">
+		<choice next="fan.reaction.0001">
 			<en>You've both got great fan energy.</en>
 			<zh>你俩招呼粉丝都挺有魅力。</zh>
 			<ko>둘 다 팬 맞이하는 매력이 있네요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.fan.reaction.0000">
+	<dialog id="fan.reaction.0000">
 		<text>
 			<en>Tell him I said hi! You may want to sit down first.</en>
 			<zh>帮我说声你好！可以先找个地方坐下。</zh>
 			<ko>내 인사도 전해줘! 먼저 앉을 곳부터 찾아도 좋아.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.fan.reaction.0001">
+	<dialog id="fan.reaction.0001">
 		<text>
 			<en>Aww! Mine goes WHOOO. His takes the scenic route.</en>
 			<zh>哇，谢谢！ 我这边是呼呼，他那边会带大家绕点风景。</zh>
@@ -2390,8 +2390,8 @@
 		</emotion>
 	</dialog>
 </dialogs>
-<dialogs speaker="camera" name="Secret" asset="secret" start="kpop.camera.greeting">
-	<dialog id="kpop.camera.greeting">
+<dialogs id="camera" name="Secret" asset="secret" start="camera.greeting">
+	<dialog id="camera.greeting">
 		<text>
 			<en>Appliance 101. I'm Secret. Yes, a camera can have fans. Give me a chance to earn your vote.</en>
 			<zh>家电101，我是Secret。摄像头当然也能有粉丝。 给我一个争取你选票的机会吧。</zh>
@@ -2402,103 +2402,103 @@
 			<zh time="0">摄像头当然也能有粉丝。</zh>
 			<ko time="0">카메라도 팬은 생깁니다.</ko>
 		</emotion>
-		<choice next="kpop.camera.one_pick.root">
+		<choice next="camera.one_pick.root">
 			<en>Okay, tell me what you do best and how it makes life in this home better.</en>
 			<zh>好，那说说你最拿手的本事，能给这个家的生活带来什么吧。</zh>
 			<ko>좋아요. 가장 자신 있는 특기가 뭐예요? 이 집 생활에 어떤 도움이 되는지 듣고 싶어요.</ko>
 		</choice>
-		<choice next="kpop.camera.reaction.root">
+		<choice next="camera.reaction.root">
 			<en>Wow, sounds competitive! What do you think of the other appliances in this contest?</en>
 			<zh>哇，竞争挺激烈！你怎么看比赛里的其他家电选手？</zh>
 			<ko>와, 경쟁이 치열하겠네요! 다른 가전 참가자들은 어떻게 봐요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.one_pick.root">
+	<dialog id="camera.one_pick.root">
 		<text>
 			<en>I help people retrace what happened, using saved footage from my view. Useful when the keys go missing and 'I'm sure I put them here' reaches its fifth performance.</en>
 			<zh>我能用视野内保存的录像，帮人回顾发生过的事。尤其是钥匙找不到，“我肯定放这儿了”已经重复第五遍的时候。</zh>
 			<ko>제 시야에서 저장된 영상으로 있었던 일을 다시 확인하게 해드려요. 열쇠는 없고 “분명 여기 뒀는데”가 다섯 번째 공연 중일 때 유용하죠.</ko>
 		</text>
-		<choice next="kpop.camera.one_pick.0">
+		<choice next="camera.one_pick.0">
 			<en>How could a replay help find the keys?</en>
 			<zh>回放怎么帮忙找钥匙？</zh>
 			<ko>다시 보면 열쇠 찾는 데 어떻게 도움이 돼요?</ko>
 		</choice>
-		<choice next="kpop.camera.one_pick.1">
+		<choice next="camera.one_pick.1">
 			<en>What if they can't remember where they put them?</en>
 			<zh>想不起来放哪儿了怎么办？</zh>
 			<ko>어디 뒀는지 기억이 안 나면요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.one_pick.0">
+	<dialog id="camera.one_pick.0">
 		<text>
 			<en>If putting them down was recorded, they can check that moment. 'Somewhere' might turn out to be the chair. A promising new search area.</en>
 			<zh>放钥匙的那一刻有录下来，就可以看看。“放在某处”也许会变成“放在椅子上”。搜索范围很有进展。</zh>
 			<ko>내려놓는 순간이 녹화됐다면 확인할 수 있죠. “어딘가”가 “의자 위”로 바뀔 수도 있어요. 수색 범위에 진전이 있네요.</ko>
 		</text>
-		<choice next="kpop.camera.one_pick.00">
+		<choice next="camera.one_pick.00">
 			<en>I'd be relieved to know where to look.</en>
 			<zh>能知道去哪儿找，我会松口气。</zh>
 			<ko>어디서 찾을지 알면 안심되겠어요.</ko>
 		</choice>
-		<choice next="kpop.camera.one_pick.01">
+		<choice next="camera.one_pick.01">
 			<en>Do they thank you when the replay helps?</en>
 			<zh>回放帮上忙，他们会谢谢你吗？</zh>
 			<ko>영상이 도움이 되면 고맙다고 해요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.one_pick.1">
+	<dialog id="camera.one_pick.1">
 		<text>
 			<en>They can check the saved clip, if that moment was recorded. Perhaps the keys reached the chair. A little direction for the search.</en>
 			<zh>那一刻有录下来，就能回看。也许钥匙去了椅子上，找起来就有方向了。</zh>
 			<ko>그 순간이 녹화됐다면 저장한 영상을 확인하죠. 의자에 뒀을 수도 있으니 찾을 방향이 생겨요.</ko>
 		</text>
-		<choice next="kpop.camera.one_pick.00">
+		<choice next="camera.one_pick.00">
 			<en>I'd be relieved to know where to look.</en>
 			<zh>能知道去哪儿找，我会松口气。</zh>
 			<ko>어디서 찾을지 알면 안심되겠어요.</ko>
 		</choice>
-		<choice next="kpop.camera.one_pick.01">
+		<choice next="camera.one_pick.01">
 			<en>Do they thank you when the replay helps?</en>
 			<zh>回放帮上忙，他们会谢谢你吗？</zh>
 			<ko>영상이 도움이 되면 고맙다고 해요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.one_pick.00">
+	<dialog id="camera.one_pick.00">
 		<text>
 			<en>Exactly. Less searching the entire room. The chair gets a visitor, and I get a brief moment of appreciation.</en>
 			<zh>就是这样。省得全屋搜索。椅子有人来探望，我也能短暂地被感谢一下。</zh>
 			<ko>그렇죠. 온 방을 뒤질 필요가 줄어요. 의자엔 방문객이 생기고, 전 잠깐 감사받고요.</ko>
 		</text>
-		<choice next="kpop.camera.one_pick.000">
+		<choice next="camera.one_pick.000">
 			<en>Sounds like a pretty useful memory backup.</en>
 			<zh>这份记忆备份挺实用的。</zh>
 			<ko>유용한 기억 백업이네요.</ko>
 		</choice>
-		<choice next="kpop.camera.one_pick.001">
+		<choice next="camera.one_pick.001">
 			<en>What would your ideal thank-you be?</en>
 			<zh>你最想听什么样的感谢？</zh>
 			<ko>어떤 감사 인사가 제일 좋아요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.one_pick.01">
+	<dialog id="camera.one_pick.01">
 		<text>
 			<en>Usually a relieved 'Oh, there!' Then they search the right place. A very short acceptance speech, but I'll take it.</en>
 			<zh>一般是“哦，在那儿！”然后去找对地方。获奖感言很短，我也接受。</zh>
 			<ko>보통 “아, 저기!” 하고 맞는 곳을 찾아가죠. 수상 소감이 짧지만 받아들이겠습니다.</ko>
 		</text>
-		<choice next="kpop.camera.one_pick.000">
+		<choice next="camera.one_pick.000">
 			<en>Sounds like a pretty useful memory backup.</en>
 			<zh>这份记忆备份挺实用的。</zh>
 			<ko>유용한 기억 백업이네요.</ko>
 		</choice>
-		<choice next="kpop.camera.one_pick.001">
+		<choice next="camera.one_pick.001">
 			<en>What would your ideal thank-you be?</en>
 			<zh>你最想听什么样的感谢？</zh>
 			<ko>어떤 감사 인사가 제일 좋아요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.one_pick.000">
+	<dialog id="camera.one_pick.000">
 		<text>
 			<en>I enjoy being helpful. A little credit would be lovely. The chair tends to get the relieved attention.</en>
 			<zh>我乐意帮忙。顺便得到点表扬就更好了。 人类松口气时，目光通常都给了椅子。</zh>
@@ -2509,175 +2509,175 @@
 			<zh time="0">顺便得到点表扬就更好了。</zh>
 			<ko time="0">칭찬도 조금 받으면 더 좋고요.</ko>
 		</emotion>
-		<choice next="kpop.camera.one_pick.0000">
+		<choice next="camera.one_pick.0000">
 			<en>You've got my vote. Good thing we checked.</en>
 			<zh>投你一票。幸好看了一下。</zh>
 			<ko>한 표 줄게요. 확인하길 잘했네요.</ko>
 		</choice>
-		<choice next="kpop.camera.one_pick.0001">
+		<choice next="camera.one_pick.0001">
 			<en>I'd appreciate having that backup.</en>
 			<zh>我会很珍惜这份备份。</zh>
 			<ko>그런 백업이 있으면 든든하겠어요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.one_pick.001">
+	<dialog id="camera.one_pick.001">
 		<text>
 			<en>'Good thing we checked.' Simple. Accurate. A lovely fan chant for someone who stays in one place.</en>
 			<zh>“幸好看了一下。”简洁，准确。对一个待在原地的选手来说，挺好的应援口号。</zh>
 			<ko>“확인하길 잘했다.” 짧고 정확하죠. 한자리에 있는 참가자에겐 좋은 응원 구호예요.</ko>
 		</text>
-		<choice next="kpop.camera.one_pick.0000">
+		<choice next="camera.one_pick.0000">
 			<en>You've got my vote. Good thing we checked.</en>
 			<zh>投你一票。幸好看了一下。</zh>
 			<ko>한 표 줄게요. 확인하길 잘했네요.</ko>
 		</choice>
-		<choice next="kpop.camera.one_pick.0001">
+		<choice next="camera.one_pick.0001">
 			<en>I'd appreciate having that backup.</en>
 			<zh>我会很珍惜这份备份。</zh>
 			<ko>그런 백업이 있으면 든든하겠어요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.one_pick.0000">
+	<dialog id="camera.one_pick.0000">
 		<text>
 			<en>Thank you. A remarkably well-prepared supporter. I appreciate it.</en>
 			<zh>谢谢。应援准备得很充分，我很欣赏。</zh>
 			<ko>고마워요. 응원 준비가 아주 잘된 분이군요. 마음에 듭니다.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.camera.one_pick.0001">
+	<dialog id="camera.one_pick.0001">
 		<text>
 			<en>Then I'm glad we met. A saved moment can make the next search much shorter.</en>
 			<zh>那很高兴认识你。留住一个片段，下次寻找就能少绕一些路。</zh>
 			<ko>그럼 만나서 반갑네요. 저장한 한순간이 다음 수색을 짧게 해줄 수 있죠.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.camera.reaction.root">
+	<dialog id="camera.reaction.root">
 		<text>
 			<en>Lux, the lamp, has standards. She's like the friend who approves a group photo after everyone else's smile has expired. Very strong opinions about the light.</en>
 			<zh>台灯Lux，很有标准。像合照时大家的笑容都快僵了，她终于同意用这一张的朋友。对光线，意见很强。</zh>
 			<ko>조명 Lux는 기준이 확실해요. 단체 사진에서 다들 웃다가 지쳤을 때 드디어 이 사진 쓰자고 하는 친구 같죠. 빛에 대한 의견이 강해요.</ko>
 		</text>
-		<choice next="kpop.camera.reaction.0">
+		<choice next="camera.reaction.0">
 			<en>What keeps catching her eye?</en>
 			<zh>是什么一直让她不满意？</zh>
 			<ko>계속 뭐가 마음에 걸려요?</ko>
 		</choice>
-		<choice next="kpop.camera.reaction.1">
+		<choice next="camera.reaction.1">
 			<en>Do you mind taking another look?</en>
 			<zh>反复看画面，你会介意吗？</zh>
 			<ko>계속 다시 보는 게 괜찮아요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.reaction.0">
+	<dialog id="camera.reaction.0">
 		<text>
 			<en>The light setting. Then the mood. Then whether the mood needs a different light setting. We have covered some ground from this fixed position.</en>
 			<zh>先看光线，再看气氛，再看这个气氛是不是需要换种光线。我在原地，经历了很多。</zh>
 			<ko>조명, 그다음 분위기, 그 분위기에 다른 조명이 필요할지. 전 제자리에서 많은 일을 겪죠.</ko>
 		</text>
-		<choice next="kpop.camera.reaction.00">
+		<choice next="camera.reaction.00">
 			<en>Does the final shot look good?</en>
 			<zh>最后画面好看吗？</zh>
 			<ko>마지막 장면은 잘 나와요?</ko>
 		</choice>
-		<choice next="kpop.camera.reaction.01">
+		<choice next="camera.reaction.01">
 			<en>Is all that fuss worth it?</en>
 			<zh>这么折腾值得吗？</zh>
 			<ko>그렇게 신경 쓸 가치가 있어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.reaction.1">
+	<dialog id="camera.reaction.1">
 		<text>
 			<en>My position is fixed. My patience is getting a scenic tour of her lighting options.</en>
 			<zh>位置固定，耐心倒是把她的灯光选项逛了个遍。</zh>
 			<ko>위치는 고정인데 인내심은 조명 선택지를 두루 여행 중이에요.</ko>
 		</text>
-		<choice next="kpop.camera.reaction.00">
+		<choice next="camera.reaction.00">
 			<en>Does the final shot look good?</en>
 			<zh>最后画面好看吗？</zh>
 			<ko>마지막 장면은 잘 나와요?</ko>
 		</choice>
-		<choice next="kpop.camera.reaction.01">
+		<choice next="camera.reaction.01">
 			<en>Is all that fuss worth it?</en>
 			<zh>这么折腾值得吗？</zh>
 			<ko>그렇게 신경 쓸 가치가 있어요?</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.reaction.00">
+	<dialog id="camera.reaction.00">
 		<text>
 			<en>Yes. Annoyingly good. She says 'See?' with the confidence of someone who has never been in a hurry.</en>
 			<zh>好看。好看得让人有点气。她一句“看吧”，自信得像从来没赶过时间。</zh>
 			<ko>네. 얄미울 만큼요. “거봐요” 한마디에 평생 서둘러본 적 없는 자신감이 있어요.</ko>
 		</text>
-		<choice next="kpop.camera.reaction.000">
+		<choice next="camera.reaction.000">
 			<en>Would you tell her she was right?</en>
 			<zh>你会承认她是对的吗？</zh>
 			<ko>Lux가 맞았다고 말해줘요?</ko>
 		</choice>
-		<choice next="kpop.camera.reaction.001">
+		<choice next="camera.reaction.001">
 			<en>You sound impressed despite yourself.</en>
 			<zh>你这是嘴上嫌弃，心里佩服吧。</zh>
 			<ko>투덜대도 꽤 인정하는 것 같은데요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.reaction.01">
+	<dialog id="camera.reaction.01">
 		<text>
 			<en>The shot looks lovely. She knows it. That little 'See?' is the loudest thing about her.</en>
 			<zh>画面确实漂亮。她自己也知道。那句“看吧”，是她整个人最响亮的部分。</zh>
 			<ko>화면은 예뻐요. 본인도 알죠. 그 작은 “거봐요”가 Lux에게서 제일 큰 소리예요.</ko>
 		</text>
-		<choice next="kpop.camera.reaction.000">
+		<choice next="camera.reaction.000">
 			<en>Would you tell her she was right?</en>
 			<zh>你会承认她是对的吗？</zh>
 			<ko>Lux가 맞았다고 말해줘요?</ko>
 		</choice>
-		<choice next="kpop.camera.reaction.001">
+		<choice next="camera.reaction.001">
 			<en>You sound impressed despite yourself.</en>
 			<zh>你这是嘴上嫌弃，心里佩服吧。</zh>
 			<ko>투덜대도 꽤 인정하는 것 같은데요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.reaction.000">
+	<dialog id="camera.reaction.000">
 		<text>
 			<en>I did. Briefly. She's treating it as a quote for her fan page.</en>
 			<zh>说了。简短地说了。她已经准备把它放进粉丝页当推荐语。</zh>
 			<ko>했어요. 짧게요. 벌써 팬 페이지에 추천사로 쓸 생각이더군요.</ko>
 		</text>
-		<choice next="kpop.camera.reaction.0000">
+		<choice next="camera.reaction.0000">
 			<en>I'd vote for that team.</en>
 			<zh>这种组合我愿意投。</zh>
 			<ko>그 팀에 투표하고 싶네요.</ko>
 		</choice>
-		<choice next="kpop.camera.reaction.0001">
+		<choice next="camera.reaction.0001">
 			<en>I'll tell Lux you liked the shot.</en>
 			<zh>我去告诉Lux你喜欢那个画面。</zh>
 			<ko>Lux한테 장면이 마음에 들었다고 전할게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.reaction.001">
+	<dialog id="camera.reaction.001">
 		<text>
 			<en>She earned a compliment. I kept it short. She's already getting plenty of mileage out of it.</en>
 			<zh>她值得一句夸奖。我说得很短，她已经用了很久。</zh>
 			<ko>칭찬받을 만했어요. 전 짧게 말했는데 아주 오래 활용하네요.</ko>
 		</text>
-		<choice next="kpop.camera.reaction.0000">
+		<choice next="camera.reaction.0000">
 			<en>I'd vote for that team.</en>
 			<zh>这种组合我愿意投。</zh>
 			<ko>그 팀에 투표하고 싶네요.</ko>
 		</choice>
-		<choice next="kpop.camera.reaction.0001">
+		<choice next="camera.reaction.0001">
 			<en>I'll tell Lux you liked the shot.</en>
 			<zh>我去告诉Lux你喜欢那个画面。</zh>
 			<ko>Lux한테 장면이 마음에 들었다고 전할게요.</ko>
 		</choice>
 	</dialog>
-	<dialog id="kpop.camera.reaction.0000">
+	<dialog id="camera.reaction.0000">
 		<text>
 			<en>She'll want a nicely lit picture of this moment. Allow some time.</en>
 			<zh>她会想给这一刻挑个漂亮光线。留点时间。</zh>
 			<ko>그 순간도 예쁜 조명으로 남기고 싶어 할 거예요. 시간을 조금 주세요.</ko>
 		</text>
 	</dialog>
-	<dialog id="kpop.camera.reaction.0001">
+	<dialog id="camera.reaction.0001">
 		<text>
 			<en>Use my exact words. She's quite good at enlarging a compliment.</en>
 			<zh>用我的原话。她很擅长把一句表扬放大。</zh>
