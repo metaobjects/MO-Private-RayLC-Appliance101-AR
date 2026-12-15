@@ -1,0 +1,7 @@
+D:\ArtistProjects\RayLC\Appliance101-AR\Dev\Scripts\bin\Debug\Scripts.exe.config
+D:\ArtistProjects\RayLC\Appliance101-AR\Dev\Scripts\bin\Debug\Scripts.exe
+D:\ArtistProjects\RayLC\Appliance101-AR\Dev\Scripts\bin\Debug\Scripts.pdb
+D:\ArtistProjects\RayLC\Appliance101-AR\Dev\Scripts\obj\Debug\Scripts.csproj.AssemblyReference.cache
+D:\ArtistProjects\RayLC\Appliance101-AR\Dev\Scripts\obj\Debug\Scripts.csproj.CoreCompileInputs.cache
+D:\ArtistProjects\RayLC\Appliance101-AR\Dev\Scripts\obj\Debug\Scripts.exe
+D:\ArtistProjects\RayLC\Appliance101-AR\Dev\Scripts\obj\Debug\Scripts.pdb
