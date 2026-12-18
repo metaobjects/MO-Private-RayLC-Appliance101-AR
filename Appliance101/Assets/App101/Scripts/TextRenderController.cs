@@ -34,6 +34,7 @@ public class TextRenderController : MonoBehaviour
 
     public void SetText(string text)
     {
+        Restart();
         TextMeshPro.text = text;
     }
 
@@ -42,12 +43,48 @@ public class TextRenderController : MonoBehaviour
         StartCoroutine(DoAnimateInText(timePerCharacter));
     }
 
+    public void AnimateInText(int midpointCharacter, float midpointTime, float endTime)
+    {
+        StartCoroutine(DoAnimateInText(midpointCharacter, midpointTime, endTime));
+    }
+
     public IEnumerator DoAnimateInText(float timePerCharacter)
     {
+        yield return null;
         for (var i = 0; i < TextMeshPro.textInfo.characterCount; i++)
         {
             TextMeshPro.maxVisibleCharacters = i + 1;
             yield return new WaitForSeconds(timePerCharacter);
         }
+        TextMeshPro.maxVisibleCharacters = int.MaxValue;
+    }
+
+    public IEnumerator DoAnimateInText(int midpointCharacter, float midpointTime, float endTime)
+    {
+        yield return null;
+        var chr = 0;
+        var time = 0f;
+        var timePerCharacter = 0f;
+
+        if (midpointCharacter > 0 && midpointTime > 0)
+        {
+            timePerCharacter = midpointTime / midpointCharacter;
+            while (chr < midpointCharacter) 
+            { 
+                TextMeshPro.maxVisibleCharacters = chr + 1;
+                yield return new WaitForSeconds(timePerCharacter);
+                chr++;
+            }
+            time = midpointTime;
+        }
+
+        timePerCharacter = (endTime - time) / (TextMeshPro.textInfo.characterCount - chr);
+        while (chr < TextMeshPro.textInfo.characterCount)
+        {
+            TextMeshPro.maxVisibleCharacters = chr + 1;
+            yield return new WaitForSeconds(timePerCharacter);
+            chr++;
+        }
+        TextMeshPro.maxVisibleCharacters = int.MaxValue;
     }
 }

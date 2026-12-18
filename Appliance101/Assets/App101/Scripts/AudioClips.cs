@@ -7,7 +7,7 @@ public class AudioClips : MonoBehaviour
 
     private Dictionary<string, AudioClip> AudioClipIndex;
 
-    public AudioClip GetAudioByName(string name)
+    public AudioClip GetAudioByName(string name, string language)
     {
         if (AudioClipIndex == null)
         {

@@ -10,6 +10,12 @@ public class CharacterGraphics : MonoBehaviour
     private Dictionary<string, Texture> StillGraphicIndex;
     private Dictionary<string, VideoClip> MotionGraphicIndex;
 
+    public struct StillAndVideo
+    {
+        public Texture Still;
+        public VideoClip Video;
+    }
+
     public Texture GetStill(string name)
     {
         if (StillGraphicIndex == null)
@@ -35,5 +41,14 @@ public class CharacterGraphics : MonoBehaviour
         }
 
         return MotionGraphicIndex[name];
+    }
+
+    public StillAndVideo GetBoth(string name)
+    {
+        return new StillAndVideo
+        {
+            Still = GetStill(name),
+            Video = GetVideo(name)
+        };
     }
 }

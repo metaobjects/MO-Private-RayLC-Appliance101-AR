@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <data>
-	<dialogs id="coffee_maker" name="Espra" asset="espra" idle="kpop_espra_layered_idle" start="coffee_maker.greeting">
+	<dialogs id="coffee_maker" name="Espra" asset="espra" idle="kpop_espra_minimax_idle" start="coffee_maker.greeting">
 		<dialog id="coffee_maker.greeting">
 			<text>
 				<en>Appliance 101 has started, darling. I'm Espra. I do make a convincing first impression. Give me a moment to earn your vote.</en>
@@ -8,7 +8,7 @@
 				<ko>가전 101이 시작됐네. 난 Espra야. 첫인상은 꽤 자신 있어. 잠깐만 시간을 줘. 네 한 표를 얻고 싶거든.</ko>
 			</text>
 			<emotion name="smug" asset="kpop_espra_smug">
-				<en time="3.4">I do make a convincing first impression.</en>
+				<en time="3.6">I do make a convincing first impression.</en>
 				<zh time="0">第一印象这方面，我挺拿手。</zh>
 				<ko time="0">첫인상은 꽤 자신 있어.</ko>
 			</emotion>
@@ -168,6 +168,11 @@
 				<zh time="0">温暖的招待交给我，杯子记得带。</zh>
 				<ko time="0">따뜻한 환영은 내가 준비할게. 좋아하는 잔을 가져와.</ko>
 			</emotion>
+			<choice next="">
+				<en>Goodbye</en>
+				<zh></zh>
+				<ko></ko>
+			</choice>
 		</dialog>
 		<dialog id="coffee_maker.one_pick.0001">
 			<text>
@@ -180,6 +185,11 @@
 				<zh time="0">让早晨稍微讨人喜欢一点。</zh>
 				<ko time="0">아침을 조금 더 반갑게 만들고 있을게.</ko>
 			</emotion>
+			<choice next="">
+				<en>Goodbye</en>
+				<zh></zh>
+				<ko></ko>
+			</choice>
 		</dialog>
 		<dialog id="coffee_maker.reaction.root">
 			<text>
@@ -331,6 +341,11 @@
 				<zh time="0">报幕交给他。</zh>
 				<ko time="0">안내 방송은 Ding한테 맡기고.</ko>
 			</emotion>
+			<choice next="">
+				<en>Goodbye</en>
+				<zh></zh>
+				<ko></ko>
+			</choice>
 		</dialog>
 		<dialog id="coffee_maker.reaction.0001">
 			<text>
@@ -343,6 +358,11 @@
 				<zh time="0">有品位。</zh>
 				<ko time="0">취향 좋네.</ko>
 			</emotion>
+			<choice next="">
+				<en>Goodbye</en>
+				<zh></zh>
+				<ko></ko>
+			</choice>
 		</dialog>
 	</dialogs>
 	<dialogs id="refrigerator" name="Chill" asset="chill" idle="" start="refrigerator.greeting">
