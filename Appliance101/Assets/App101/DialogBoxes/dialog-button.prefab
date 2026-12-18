@@ -117,7 +117,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 1fe7e3dcc7ce20047a9800d564cf3c2f, type: 3}
       propertyPath: m_Name
-      value: button1
+      value: dialog-button
       objectReference: {fileID: 0}
     - target: {fileID: 1768048678227308943, guid: 1fe7e3dcc7ce20047a9800d564cf3c2f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -176,6 +176,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1fe7e3dcc7ce20047a9800d564cf3c2f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6538921753335508761}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1fe7e3dcc7ce20047a9800d564cf3c2f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6264651458516888710}
   m_SourcePrefab: {fileID: 100100000, guid: 1fe7e3dcc7ce20047a9800d564cf3c2f, type: 3}
 --- !u!4 &1581591682764398645 stripped
 Transform:
@@ -215,7 +218,22 @@ MonoBehaviour:
   _Width: 0.23
   _Height: 0.045
   _Depth: 2
-  _AlwaysUpdate: 1
+  _AlwaysUpdate: 0
+--- !u!114 &6264651458516888710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3881868883060313095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc68e3c9d4c75df4d85d2a0344c61219, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextRenderController
+  TextAnchor: {fileID: 1658523246840785796}
+  HoverDistance: 0.002
+  TextMeshPro: {fileID: 7239752660318697546}
 --- !u!4 &4167026830571875805 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -9166511701699535733, guid: 1fe7e3dcc7ce20047a9800d564cf3c2f, type: 3}
@@ -346,3 +364,14 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 2636149946567454826, guid: 519ec9056e7cbe64b941ba736a7ce028, type: 3}
   m_PrefabInstance: {fileID: 7691212320729609132}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &7239752660318697546 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1064090262995602406, guid: 519ec9056e7cbe64b941ba736a7ce028, type: 3}
+  m_PrefabInstance: {fileID: 7691212320729609132}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9541d86e2fd84c1d9990edf0852d74ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshPro
