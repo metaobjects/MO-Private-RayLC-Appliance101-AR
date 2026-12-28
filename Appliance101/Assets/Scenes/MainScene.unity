@@ -1056,7 +1056,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GlobalSettings
   AudioLanguage: en
-  TextLanguage: en
+  TextLanguage: ko
+  EnFont: {fileID: 11400000, guid: 93336360c078d6f4dbb3a6c6689fb405, type: 2}
+  KoFont: {fileID: 11400000, guid: 7c416553d33a94244ac57cfb5301b77c, type: 2}
+  ZhFont: {fileID: 11400000, guid: 23b9cb4110edd414a987276c9ec0bce3, type: 2}
 --- !u!1 &554055980
 GameObject:
   m_ObjectHideFlags: 0
