@@ -19,10 +19,14 @@ public class CharacterController : MonoBehaviour
     public BoxSize Button1;
     public BoxSize Button2;
 
-    public TextRenderController MainText;
-    public TextRenderController ButtonStartText;
-    public TextRenderController Button1Text;
-    public TextRenderController Button2Text;
+    public TextRenderController MainTextEn;
+    public TextRenderController MainTextKo;
+    public TextRenderController ButtonStartTextEn;
+    public TextRenderController ButtonStartTextKo;
+    public TextRenderController Button1TextEn;
+    public TextRenderController Button1TextKo;
+    public TextRenderController Button2TextEn;
+    public TextRenderController Button2TextKo;
 
 
     private States State = States.Waiting;
@@ -71,8 +75,10 @@ public class CharacterController : MonoBehaviour
         ButtonStart.gameObject.SetActive(false);
         Button1.gameObject.SetActive(false);
         Button2.gameObject.SetActive(false);
-        Button1Text.HideText();
-        Button2Text.HideText();
+        Button1TextEn.HideText();
+        Button1TextKo.HideText();
+        Button2TextEn.HideText();
+        Button2TextKo.HideText();
 
         SpriteSize = CharacterSprite.transform.localScale;
         DialogWidth = MainDialog.Width;
@@ -148,8 +154,13 @@ public class CharacterController : MonoBehaviour
             yield return null;
         }
         ButtonStart.Width = ButtonStartWidth;
-        ButtonStartText.SetText($"Talk to {CharacterData.CharacterName}");
-        ButtonStartText.AnimateInText(DefaultTextSpeed);
+
+        var startDialog = CharacterData.DialogData[CharacterData.StartDialogID];
+
+        ButtonStartTextEn.SetText(startDialog.Start[Languages.En]);
+        ButtonStartTextKo.SetText(startDialog.Start[Languages.Ko]);
+        ButtonStartTextEn.AnimateInText(DefaultTextSpeed);
+        ButtonStartTextKo.AnimateInText(DefaultTextSpeed);
 
         State = States.Start;
     }
@@ -159,7 +170,8 @@ public class CharacterController : MonoBehaviour
         State = States.OpeningDialog;
 
         var t = 1f;
-        ButtonStartText.HideText();
+        ButtonStartTextEn.HideText();
+        ButtonStartTextKo.HideText();
         while (t > 0)
         {
             ButtonStart.Width = ButtonStartWidth * t;
@@ -202,13 +214,8 @@ public class CharacterController : MonoBehaviour
         var dialog = CharacterData.DialogData[CurrentDialogID];
         CurrentDialog = dialog;
 
-        if (dialog == null || !dialog.Text.ContainsKey(GlobalSettings.TextLanguage))
-        {
-            // TODO: Add error message
-            yield break;
-        }
-
-        MainText.SetText(dialog.Text[GlobalSettings.TextLanguage]);
+        MainTextEn.SetText(dialog.Text[Languages.En]);
+        MainTextKo.SetText(dialog.Text[Languages.Ko]);
 
         var audio = AudioClips.GetAudioByName(CurrentDialogID, GlobalSettings.AudioLanguage);
         if (audio != null)
@@ -218,7 +225,8 @@ public class CharacterController : MonoBehaviour
             if (dialog.Emotions.Count == 1)
             {
                 var emotion = dialog.Emotions[0];
-                var textTrigger = emotion.Triggers[GlobalSettings.TextLanguage];
+                var textTriggerEn = emotion.Triggers[Languages.En];
+                var textTriggerKo = emotion.Triggers[Languages.Ko];
                 var audioTrigger = emotion.Triggers[GlobalSettings.AudioLanguage];
 
                 if(audioTrigger.Time > 0)
@@ -226,7 +234,8 @@ public class CharacterController : MonoBehaviour
                     CharacterSprite.Play(CharacterGraphics.GetStill(CharacterData.CharacterIdleAsset));
                 }
 
-                MainText.AnimateInText(textTrigger.Index, audioTrigger.Time, audio.length);
+                MainTextEn.AnimateInText(textTriggerEn.Index, audioTrigger.Time, audio.length);
+                MainTextKo.AnimateInText(textTriggerKo.Index, audioTrigger.Time, audio.length);
                 CharacterSprite.Play(audioTrigger.Time, CharacterGraphics.GetVideo(emotion.EmotionAsset));
             }
             else if (dialog.Emotions.Count == 2)
@@ -236,20 +245,24 @@ public class CharacterController : MonoBehaviour
             else
             {
                 CharacterSprite.Play(CharacterGraphics.GetStill(CharacterData.CharacterIdleAsset));
-                MainText.AnimateInText(0, 0, audio.length);
+                MainTextEn.AnimateInText(0, 0, audio.length);
+                MainTextKo.AnimateInText(0, 0, audio.length);
             }
 
             yield return new WaitForSeconds(audio.length);
 
             var buttons = new[] { Button1, Button2 };
-            var buttonTexts = new[] { Button1Text, Button2Text };
+            var buttonTextsEn = new[] { Button1TextEn, Button2TextEn };
+            var buttonTextsKo = new[] { Button1TextKo, Button2TextKo };
 
             for (var c = 0; c < dialog.Choices.Count && c < buttons.Length; c++)
             {
                 var button = buttons[c];
-                var text = buttonTexts[c];
+                var textEn = buttonTextsEn[c];
+                var textKo = buttonTextsKo[c];
                 var choice = dialog.Choices[c];
-                text.SetText(choice.Text[GlobalSettings.TextLanguage]);
+                textEn.SetText(choice.Text[Languages.En]);
+                textKo.SetText(choice.Text[Languages.Ko]);
 
                 var t = 0f;
                 button.gameObject.SetActive(true);
@@ -261,7 +274,8 @@ public class CharacterController : MonoBehaviour
                     yield return null;
                 }
 
-                text.AnimateInText(DefaultTextSpeed);
+                textEn.AnimateInText(DefaultTextSpeed);
+                textKo.AnimateInText(DefaultTextSpeed);
             }
         }
         else
@@ -278,7 +292,7 @@ public class CharacterController : MonoBehaviour
     {
         State = States.OpeningDialog;
         var buttons = new[] { Button1, Button2 };
-        var buttonTexts = new[] { Button1Text, Button2Text };
+        var buttonTexts = new[] { Button1TextEn, Button2TextEn, Button1TextKo, Button2TextKo };
 
         foreach (var text in buttonTexts)
         {
@@ -286,7 +300,8 @@ public class CharacterController : MonoBehaviour
         }
 
         var t = 1f;
-        ButtonStartText.HideText();
+        ButtonStartTextEn.HideText();
+        ButtonStartTextKo.HideText();
         while (t > 0)
         {
             foreach (var button in buttons)

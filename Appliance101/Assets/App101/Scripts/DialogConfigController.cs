@@ -1,7 +1,9 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Xml;
 using UnityEngine;
+using static DialogConfigController;
 
 public class DialogConfigController : MonoBehaviour
 {
@@ -28,6 +30,8 @@ public class DialogConfigController : MonoBehaviour
     public class Dialog
     {
         public string DialogID;
+
+        public Dictionary<string, string> Start;
 
         public Dictionary<string, string> Text;
 
@@ -98,6 +102,7 @@ public class DialogConfigController : MonoBehaviour
                 var dialog = new Dialog
                 {
                     DialogID = dialogNode.Attributes["id"].Value,
+                    Start = new Dictionary<string, string>(),
                     Text = new Dictionary<string, string>(),
                     Emotions = new List<Emotion>(),
                     Choices = new List<Choice>()
@@ -105,15 +110,8 @@ public class DialogConfigController : MonoBehaviour
 
                 dialogs.DialogData.Add(dialog.DialogID, dialog);
 
-                var textNodes = dialogNode.SelectNodes("text");
-                foreach (XmlNode textNode in textNodes)
-                {
-                    foreach (var lang in Languages)
-                    {
-                        var langNode = textNode.SelectSingleNode(lang);
-                        dialog.Text.Add(lang, langNode.InnerText);
-                    }
-                }
+                ReadLanguageNodes(dialog.Text, dialogNode, "text");
+                ReadLanguageNodes(dialog.Start, dialogNode, "start");
 
                 var emotionNodes = dialogNode.SelectNodes("emotion");
                 foreach (XmlNode emotionNode in emotionNodes)
@@ -159,13 +157,27 @@ public class DialogConfigController : MonoBehaviour
                     };
                     dialog.Choices.Add(choice);
 
-                    foreach (var lang in Languages)
-                    {
-                        var langNode = choiceNode.SelectSingleNode(lang);
-                        choice.Text.Add(lang, langNode.InnerText);
-                    }
+                    ReadLanguageNodes(choice.Text, choiceNode);
                 }
             }
+        }
+    }
+
+    private void ReadLanguageNodes(IDictionary<string, string> dictionary, XmlNode containingNode, string tagName)
+    {
+        var textNodes = containingNode.SelectNodes(tagName);
+        foreach (XmlNode textNode in textNodes)
+        {
+            ReadLanguageNodes(dictionary, textNode);
+        }
+    }
+
+    private void ReadLanguageNodes(IDictionary<string, string> dictionary, XmlNode parentNode)
+    {
+        foreach (var lang in Languages)
+        {
+            var langNode = parentNode.SelectSingleNode(lang);
+            dictionary.Add(lang, langNode.InnerText);
         }
     }
 

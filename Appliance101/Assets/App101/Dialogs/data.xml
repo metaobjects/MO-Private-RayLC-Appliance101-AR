@@ -2,15 +2,19 @@
 <data>
 	<dialogs id="coffee_maker" name="Espra" asset="espra" idle="kpop_espra_minimax_idle" start="coffee_maker.greeting">
 		<dialog id="coffee_maker.greeting">
+			<start>
+				<en>Talk to Espra</en>
+				<ko>에스프라와 대화하기</ko>
+			</start>
 			<text>
 				<en>Appliance 101 has started, darling. I'm Espra. I do make a convincing first impression. Give me a moment to earn your vote.</en>
 				<zh>家电101开始了，亲爱的。我是Espra。第一印象这方面，我挺拿手。 给我一点时间，让我争取你这一票吧。</zh>
-				<ko>가전 101이 시작됐네. 난 Espra야. 첫인상은 꽤 자신 있어. 잠깐만 시간을 줘. 네 한 표를 얻고 싶거든.</ko>
+				<ko>가전 101이 시작됐네요. 전 Espra예요. 첫인상은 꽤 자신 있거든요. 잠깐만 시간 내 주세요. 그 한 표, 받고 싶어요.</ko>
 			</text>
 			<emotion name="smug" asset="kpop_espra_smug">
 				<en time="3.6">I do make a convincing first impression.</en>
 				<zh time="0">第一印象这方面，我挺拿手。</zh>
-				<ko time="0">첫인상은 꽤 자신 있어.</ko>
+				<ko time="0">첫인상은 꽤 자신 있거든요.</ko>
 			</emotion>
 			<choice next="coffee_maker.one_pick.root">
 				<en>Okay, tell me what you do best and how it makes life in this home better.</en>
@@ -27,12 +31,12 @@
 			<text>
 				<en>I make that first morning coffee worth getting up for. The alarm gets a glare. I get approached with a favorite mug. Quite a devoted following.</en>
 				<zh>我最拿手的，是让早上第一杯咖啡值得期待。闹钟响了会挨瞪，我倒能等来一只最心爱的杯子。粉丝很忠诚呢。</zh>
-				<ko>난 아침 첫 커피를 기다리게 해. 알람은 째려보면서, 내 앞에는 아끼는 머그잔을 들고 오지. 팬심이 꽤 깊어.</ko>
+				<ko>전 아침 첫 커피를 기다리게 해요. 알람은 째려보면서 제 앞에는 아끼는 머그잔을 들고 오시죠. 팬심이 꽤 깊어요.</ko>
 			</text>
 			<emotion name="smug" asset="kpop_espra_smug">
 				<en time="6.3">Quite a devoted following.</en>
 				<zh time="0">粉丝很忠诚呢。</zh>
-				<ko time="0">팬심이 꽤 깊어.</ko>
+				<ko time="0">팬심이 꽤 깊어요.</ko>
 			</emotion>
 			<choice next="coffee_maker.one_pick.0">
 				<en>A favorite mug is pretty committed. What wins them over?</en>
@@ -49,7 +53,7 @@
 			<text>
 				<en>The smell brings them over. Then that first sip makes the morning feel a little more promising.</en>
 				<zh>香气先把人引过来。喝下第一口，这个早晨就有点盼头了。</zh>
-				<ko>향이 먼저 데려오고, 첫 모금을 마시면 그 아침에도 기대할 게 생기지.</ko>
+				<ko>향이 먼저 데려오고, 첫 모금을 마시면 그 아침에도 기대할 게 생기죠.</ko>
 			</text>
 			<choice next="coffee_maker.one_pick.00">
 				<en>What do they say after that sip?</en>
@@ -66,7 +70,7 @@
 			<text>
 				<en>That first sip. The smell brought them over; now they finally look pleased to be awake.</en>
 				<zh>第一口。闻着香气过来的人，终于露出一点愿意醒着的表情。</zh>
-				<ko>첫 모금. 향을 따라온 얼굴에 드디어 깨어 있을 만하다는 표정이 생겨.</ko>
+				<ko>첫 모금이요. 향을 따라온 얼굴에 드디어 일어나길 잘했다는 표정이 떠요.</ko>
 			</text>
 			<choice next="coffee_maker.one_pick.00">
 				<en>What do they say after that sip?</en>
@@ -83,12 +87,12 @@
 			<text>
 				<en>Usually 'Mmm.' Very short review. I can hear the affection.</en>
 				<zh>一般是“嗯～”。评价很短，感情挺浓。</zh>
-				<ko>보통은 “음~”이지. 짧은 후기인데 애정은 충분히 들려.</ko>
+				<ko>보통 “음~”이죠. 짧은 후기인데 애정은 충분히 들려요.</ko>
 			</text>
 			<emotion name="warm_smile" asset="kpop_espra_warm_smile">
 				<en time="3.8">I can hear the affection.</en>
 				<zh time="0">评价很短，感情挺浓。</zh>
-				<ko time="0">짧은 후기인데 애정은 충분히 들려.</ko>
+				<ko time="0">짧은 후기인데 애정은 충분히 들려요.</ko>
 			</emotion>
 			<choice next="coffee_maker.one_pick.000">
 				<en>You sound attached to that little routine.</en>
@@ -105,7 +109,7 @@
 			<text>
 				<en>Terribly. That little 'Mmm' after the first sip is a lovely greeting. Much warmer than the alarm gets.</en>
 				<zh>很开心。第一口之后那声“嗯～”，算是跟我打招呼。闹钟可收不到这么温柔的问候。</zh>
-				<ko>아주. 첫 모금 뒤의 “음~”이 아침 인사거든. 알람한테는 그런 다정한 인사 안 하잖아.</ko>
+				<ko>아주요. 첫 모금 뒤의 “음~”이 아침 인사거든요. 알람한테는 그런 다정한 인사 안 하잖아요.</ko>
 			</text>
 			<choice next="coffee_maker.one_pick.000">
 				<en>You sound attached to that little routine.</en>
@@ -122,7 +126,7 @@
 			<text>
 				<en>I am. Same counter, favorite mug, one lovely cup. An intimate fan meeting, every morning.</en>
 				<zh>当然。同一个台面，最爱的杯子，一杯好咖啡。每天早上一场小型见面会。</zh>
-				<ko>그럼. 같은 자리, 아끼는 잔, 맛있는 커피. 매일 아침 조용한 팬미팅을 하는 셈이지.</ko>
+				<ko>그럼요. 같은 자리, 아끼는 잔, 맛있는 커피. 매일 아침 조용한 팬미팅을 하는 셈이죠.</ko>
 			</text>
 			<choice next="coffee_maker.one_pick.0000">
 				<en>Fine. You've got my morning vote.</en>
@@ -139,12 +143,12 @@
 			<text>
 				<en>Absolutely. Easy to learn. Best performed with coffee. Our morning fan club has excellent refreshments.</en>
 				<zh>当然。简单好学，配咖啡练习。我们的早间粉丝会，饮品水平很有保障。</zh>
-				<ko>그럼. 배우기도 쉽고 커피랑 연습하면 돼. 우리 아침 팬미팅은 음료가 꽤 훌륭하거든.</ko>
+				<ko>그럼요. 배우기도 쉽고 커피 마시면서 연습하면 돼요. 우리 아침 팬미팅은 음료가 꽤 훌륭하거든요.</ko>
 			</text>
 			<emotion name="smug" asset="kpop_espra_smug">
 				<en time="5.0">has excellent refreshments.</en>
 				<zh time="0">饮品水平很有保障。</zh>
-				<ko time="0">음료가 꽤 훌륭하거든.</ko>
+				<ko time="0">음료가 꽤 훌륭하거든요.</ko>
 			</emotion>
 			<choice next="coffee_maker.one_pick.0000">
 				<en>Fine. You've got my morning vote.</en>
@@ -161,41 +165,31 @@
 			<text>
 				<en>Thank you, darling. I'll keep the welcome warm. You bring the mug.</en>
 				<zh>谢谢，亲爱的。温暖的招待交给我，杯子记得带。</zh>
-				<ko>고마워. 따뜻한 환영은 내가 준비할게. 좋아하는 잔을 가져와.</ko>
+				<ko>고마워요. 따뜻한 환영은 제가 준비할게요. 좋아하는 잔은 챙겨 오세요.</ko>
 			</text>
 			<emotion name="warm_smile" asset="kpop_espra_warm_smile">
 				<en time="1.5">I'll keep the welcome warm. You bring the mug.</en>
 				<zh time="0">温暖的招待交给我，杯子记得带。</zh>
-				<ko time="0">따뜻한 환영은 내가 준비할게. 좋아하는 잔을 가져와.</ko>
+				<ko time="0">따뜻한 환영은 제가 준비할게요. 좋아하는 잔은 챙겨 오세요.</ko>
 			</emotion>
-			<choice next="">
-				<en>Goodbye</en>
-				<zh></zh>
-				<ko></ko>
-			</choice>
 		</dialog>
 		<dialog id="coffee_maker.one_pick.0001">
 			<text>
 				<en>Good. I'll be right here, making mornings slightly easier to forgive.</en>
 				<zh>好。我就在这儿，让早晨稍微讨人喜欢一点。</zh>
-				<ko>좋아. 난 여기서 아침을 조금 더 반갑게 만들고 있을게.</ko>
+				<ko>좋아요. 전 여기서 아침을 조금 더 반갑게 만들어 드릴게요.</ko>
 			</text>
 			<emotion name="exhale" asset="kpop_espra_exhale">
 				<en time="2.0">making mornings slightly easier to forgive.</en>
 				<zh time="0">让早晨稍微讨人喜欢一点。</zh>
-				<ko time="0">아침을 조금 더 반갑게 만들고 있을게.</ko>
+				<ko time="0">아침을 조금 더 반갑게 만들어 드릴게요.</ko>
 			</emotion>
-			<choice next="">
-				<en>Goodbye</en>
-				<zh></zh>
-				<ko></ko>
-			</choice>
 		</dialog>
 		<dialog id="coffee_maker.reaction.root">
 			<text>
 				<en>Ding, the microwave. He treats lunch like a comeback performance. That finishing beep has the confidence of someone expecting an encore.</en>
 				<zh>微波炉Ding。他把热午饭当回归舞台，结束那声“叮”特别自信，感觉已经在等大家喊安可了。</zh>
-				<ko>전자레인지 Ding. 점심 데우는 걸 컴백 무대처럼 대하더라. 마지막 땡 소리는 벌써 앙코르를 기다리는 자신감이야.</ko>
+				<ko>전자레인지 Ding이요. 점심 데우는 걸 컴백 무대처럼 대하더라고요. 마지막 땡 소리엔 벌써 앙코르를 기다리는 자신감이 담겼죠.</ko>
 			</text>
 			<choice next="coffee_maker.reaction.0">
 				<en>What makes him so eager?</en>
@@ -212,12 +206,12 @@
 			<text>
 				<en>Every meal is apparently urgent. He gives a beep the sort of importance humans usually save for a royal announcement.</en>
 				<zh>每一顿都像紧急任务。热好一碗饭，那个提示音庄重得像要宣布登基。</zh>
-				<ko>매 끼니가 긴급한가 봐. 밥 한 그릇 다 되면 거의 즉위식 시작하듯이 알려.</ko>
+				<ko>매 끼니가 긴급한가 봐요. 밥 한 그릇 다 되면 거의 즉위식 시작하듯 알려요.</ko>
 			</text>
 			<emotion name="teasing_side_eye" asset="kpop_espra_teasing_side_eye">
 				<en time="5.2">save for a royal announcement.</en>
 				<zh time="0">像要宣布登基。</zh>
-				<ko time="0">즉위식 시작하듯이</ko>
+				<ko time="0">즉위식 시작하듯</ko>
 			</emotion>
 			<choice next="coffee_maker.reaction.00">
 				<en>Does lunch need that big an entrance?</en>
@@ -234,12 +228,12 @@
 			<text>
 				<en>He'd announce it with a beep. He gives every finished bowl the same grand sendoff.</en>
 				<zh>他听了大概也会叮一声。每一碗饭出场，都得有这么隆重的欢送。</zh>
-				<ko>알면 또 땡 하겠지. 완성된 그릇마다 아주 성대한 배웅을 해주거든.</ko>
+				<ko>알면 또 땡 하겠죠. 완성된 그릇마다 아주 성대한 배웅을 해 주거든요.</ko>
 			</text>
 			<emotion name="teasing_side_eye" asset="kpop_espra_teasing_side_eye">
 				<en time="2.0">He gives every finished bowl the same grand sendoff.</en>
 				<zh time="0">每一碗饭出场，都得有这么隆重的欢送。</zh>
-				<ko time="0">완성된 그릇마다 아주 성대한 배웅을 해주거든.</ko>
+				<ko time="0">완성된 그릇마다 아주 성대한 배웅을 해 주거든요.</ko>
 			</emotion>
 			<choice next="coffee_maker.reaction.00">
 				<en>Does lunch need that big an entrance?</en>
@@ -256,7 +250,7 @@
 			<text>
 				<en>Yesterday's rice, today's headline. Honestly, he knows how to make a comeback feel important.</en>
 				<zh>昨天的剩饭，今天的头条。他确实很会制造回归感。</zh>
-				<ko>어제 남은 밥이 오늘의 주인공. 컴백 분위기는 확실히 잘 만들지.</ko>
+				<ko>어제 남은 밥이 오늘의 주인공이네요. 컴백 분위기는 확실히 잘 만들죠.</ko>
 			</text>
 			<choice next="coffee_maker.reaction.000">
 				<en>Would you borrow that kind of confidence?</en>
@@ -273,12 +267,12 @@
 			<text>
 				<en>He makes leftovers feel like a major comeback. A bowl of rice gets a bigger finale than some contestants.</en>
 				<zh>他能让剩饭有种重磅回归的气势。一碗米饭，收尾比有些选手还隆重。</zh>
-				<ko>남은 밥을 대형 컴백처럼 느끼게 하니까. 어떤 참가자보다 밥 한 그릇 엔딩이 화려해.</ko>
+				<ko>남은 밥도 대형 컴백처럼 느껴지게 하니까요. 어떤 참가자보다 밥 한 그릇의 엔딩이 화려해요.</ko>
 			</text>
 			<emotion name="eye_roll" asset="kpop_espra_eye_roll">
 				<en time="0">A bowl of rice gets a bigger finale than some contestants.</en>
 				<zh time="0">一碗米饭，收尾比有些选手还隆重。</zh>
-				<ko time="0">어떤 참가자보다 밥 한 그릇 엔딩이 화려해.</ko>
+				<ko time="0">어떤 참가자보다 밥 한 그릇의 엔딩이 화려해요.</ko>
 			</emotion>
 			<choice next="coffee_maker.reaction.000">
 				<en>Would you borrow that kind of confidence?</en>
@@ -295,12 +289,12 @@
 			<text>
 				<en>For breakfast? Perhaps. Though I suspect my regulars would spill their coffee if I announced every cup that loudly.</en>
 				<zh>早餐的时候，也许吧。不过我每出一杯都那么大声，熟客可能会把咖啡洒了。</zh>
-				<ko>아침엔 괜찮겠네. 다만 커피 나올 때마다 크게 알리면 단골들이 잔을 쏟을지도.</ko>
+				<ko>아침엔 괜찮겠네요. 다만 커피가 나올 때마다 그렇게 크게 알리면 단골들이 잔을 쏟을지도 몰라요.</ko>
 			</text>
 			<emotion name="eye_roll" asset="kpop_espra_eye_roll">
 				<en time="2.5">Though I suspect my regulars would spill their coffee if I announced every cup that loudly.</en>
 				<zh time="0">熟客可能会把咖啡洒了。</zh>
-				<ko time="0">다만 커피 나올 때마다 크게 알리면 단골들이 잔을 쏟을지도.</ko>
+				<ko time="0">다만 커피가 나올 때마다 그렇게 크게 알리면 단골들이 잔을 쏟을지도 몰라요.</ko>
 			</emotion>
 			<choice next="coffee_maker.reaction.0000">
 				<en>I'd watch you two do breakfast together.</en>
@@ -317,7 +311,7 @@
 			<text>
 				<en>'Your food is ready!' Very direct. I prefer leaving my fans enough peace to taste something.</en>
 				<zh>“饭好了！”直接明了。我这边还是想让粉丝安静尝两口。</zh>
-				<ko>“밥 됐다!” 아주 명확하지. 내 팬들은 좀 조용히 맛을 즐겼으면 해.</ko>
+				<ko>“밥 됐다!” 아주 명확하죠. 제 팬들은 좀 조용히 맛을 즐겼으면 해요.</ko>
 			</text>
 			<choice next="coffee_maker.reaction.0000">
 				<en>I'd watch you two do breakfast together.</en>
@@ -334,39 +328,33 @@
 			<text>
 				<en>Coffee and hot breakfast. A very strong lineup. He can handle the announcements.</en>
 				<zh>咖啡配热早餐，阵容不错。报幕交给他。</zh>
-				<ko>커피에 따뜻한 아침밥. 좋은 조합이네. 안내 방송은 Ding한테 맡기고.</ko>
+				<ko>커피에 따뜻한 아침밥. 좋은 조합이네요. 안내 방송은 Ding한테 맡기죠.</ko>
 			</text>
 			<emotion name="camera_confidence" asset="kpop_espra_camera_confidence">
 				<en time="3.9">He can handle the announcements.</en>
 				<zh time="0">报幕交给他。</zh>
-				<ko time="0">안내 방송은 Ding한테 맡기고.</ko>
+				<ko time="0">안내 방송은 Ding한테 맡기죠.</ko>
 			</emotion>
-			<choice next="">
-				<en>Goodbye</en>
-				<zh></zh>
-				<ko></ko>
-			</choice>
 		</dialog>
 		<dialog id="coffee_maker.reaction.0001">
 			<text>
 				<en>Excellent taste. Do give Ding a little applause. He'll hear it as a standing ovation.</en>
 				<zh>有品位。 也给Ding鼓鼓掌吧。他大概会当成全场起立。</zh>
-				<ko>취향 좋네. Ding한테도 박수는 좀 쳐줘. 기립박수로 받아들일 거야.</ko>
+				<ko>취향 좋으시네요. Ding한테도 박수 좀 쳐 주세요. 기립박수로 받아들일 거예요.</ko>
 			</text>
 			<emotion name="smug" asset="kpop_espra_smug">
 				<en time="0">Excellent taste.</en>
 				<zh time="0">有品位。</zh>
-				<ko time="0">취향 좋네.</ko>
+				<ko time="0">취향 좋으시네요.</ko>
 			</emotion>
-			<choice next="">
-				<en>Goodbye</en>
-				<zh></zh>
-				<ko></ko>
-			</choice>
 		</dialog>
 	</dialogs>
 	<dialogs id="refrigerator" name="Chill" asset="chill" idle="" start="refrigerator.greeting">
 		<dialog id="refrigerator.greeting">
+			<start>
+				<en>Talk to Chill</en>
+				<ko>칠과 대화하기</ko>
+			</start>
 			<text>
 				<en>Welcome to Appliance 101, sweetheart. I'm Chill. Stay for a little chat and give me a chance to earn your vote.</en>
 				<zh>欢迎来到家电101，亲爱的。我是Chill。留下聊一会儿，给我一个争取你选票的机会吧。</zh>
@@ -702,15 +690,19 @@
 	</dialogs>
 	<dialogs id="microwave" name="Ding" asset="ding" idle="" start="microwave.greeting">
 		<dialog id="microwave.greeting">
+			<start>
+				<en>Talk to Ding</en>
+				<ko>딩과 대화하기</ko>
+			</start>
 			<text>
 				<en>Appliance 101. Ding. I've been ready! Give me a minute to earn your vote.</en>
 				<zh>家电101。我是Ding。我早准备好了！ 给我一分钟，让我争取你这一票。</zh>
-				<ko>가전 101. Ding이다. 난 진작 준비됐어! 1분만 줘. 네 한 표를 얻어볼게.</ko>
+				<ko>가전 101. Ding입니다. 전 진작 준비됐어요! 1분만 주세요. 그 한 표, 제가 따 볼게요.</ko>
 			</text>
 			<emotion name="anger" asset="ding_anger">
 				<en time="0">I've been ready!</en>
 				<zh time="0">我早准备好了！</zh>
-				<ko time="0">난 진작 준비됐어!</ko>
+				<ko time="0">전 진작 준비됐어요!</ko>
 			</emotion>
 			<choice next="microwave.one_pick.root">
 				<en>Okay, tell me what you do best and how it makes life in this home better.</en>
@@ -727,12 +719,12 @@
 			<text>
 				<en>Hot lunch. That's my strength. Yesterday's leftovers get warmed up, and suddenly everybody wants a second performance. Excellent comeback material.</en>
 				<zh>热午饭。我的拿手本事。昨天的剩饭热一热，大家突然又想看它表演了。很有回归潜力。</zh>
-				<ko>따뜻한 점심. 내 특기야. 어제 남은 밥을 데우면 다들 한 번 더 먹고 싶어 하지. 컴백 가능성 충분해.</ko>
+				<ko>따뜻한 점심. 제 특기죠. 어제 남은 밥을 데우면 다들 한 번 더 먹고 싶어 해요. 컴백 가능성 충분해요.</ko>
 			</text>
 			<emotion name="comeback_pride" asset="kpop_ding_comeback_pride">
 				<en time="0">Excellent comeback material.</en>
 				<zh time="0">很有回归潜力。</zh>
-				<ko time="0">컴백 가능성 충분해.</ko>
+				<ko time="0">컴백 가능성 충분해요.</ko>
 			</emotion>
 			<choice next="microwave.one_pick.0">
 				<en>Who gets the best comeback?</en>
@@ -749,7 +741,7 @@
 			<text>
 				<en>Yesterday's rice. Warm it properly and suddenly someone wants a whole bowl. Audience recovered.</en>
 				<zh>昨天的米饭。好好热过，突然就有人想吃一整碗。观众回来了。</zh>
-				<ko>어제 남은 밥. 알맞게 데우면 한 그릇 가득 먹고 싶어 해. 관객 복귀.</ko>
+				<ko>어제 남은 밥이요. 알맞게 데우면 한 그릇 가득 먹고 싶어 해요. 관객 복귀.</ko>
 			</text>
 			<emotion name="smug" asset="kpop_ding_smug">
 				<en time="0">Audience recovered.</en>
@@ -771,7 +763,7 @@
 			<text>
 				<en>A properly warmed meal. Yesterday's rice gets another chance, and suddenly someone wants a whole bowl. Strong reception.</en>
 				<zh>好好热一顿饭。昨天的米饭再给一次机会，大家就想吃一整碗。反响不错。</zh>
-				<ko>알맞게 데운 한 끼. 어제 남은 밥에 기회를 주면 한 그릇 더 찾지. 반응 좋아.</ko>
+				<ko>알맞게 데운 한 끼죠. 어제 남은 밥에 기회를 주면 한 그릇 더 찾아요. 반응 좋아요.</ko>
 			</text>
 			<choice next="microwave.one_pick.00">
 				<en>Does that make you proud?</en>
@@ -788,12 +780,12 @@
 			<text>
 				<en>Yes. That first happy bite is a good review. I announce the result with a beep. I believe in publicity.</en>
 				<zh>会。第一口吃得开心，就是好评。再叮一声，宣布结果。宣传也要跟上。</zh>
-				<ko>그렇지. 첫 입에 만족하면 좋은 후기야. 땡 하고 결과도 알려. 홍보도 중요해.</ko>
+				<ko>그렇죠. 첫 입에 만족하면 좋은 후기예요. 땡 하고 결과도 알려요. 홍보도 중요하죠.</ko>
 			</text>
 			<emotion name="stage_announcement" asset="kpop_ding_stage_announcement">
 				<en time="0">I announce the result with a beep.</en>
 				<zh time="0">再叮一声，宣布结果。</zh>
-				<ko time="0">땡 하고 결과도 알려.</ko>
+				<ko time="0">땡 하고 결과도 알려요.</ko>
 			</emotion>
 			<choice next="microwave.one_pick.000">
 				<en>That beep really is your signature, huh?</en>
@@ -810,7 +802,7 @@
 			<text>
 				<en>Sometimes. Usually it's a happy first bite. My beep makes sure everyone knows who handled the comeback.</en>
 				<zh>有时候。通常是第一口吃得很满意。我的提示音会提醒大家，这次回归是谁负责的。</zh>
-				<ko>가끔. 주로 첫 입 먹을 때 표정이 좋아져. 컴백 담당이 누군지는 내 알림음이 알려주고.</ko>
+				<ko>가끔요. 주로 첫 입 먹을 때 표정이 좋아져요. 컴백 담당이 누군지는 제 알림음이 알려 주고요.</ko>
 			</text>
 			<choice next="microwave.one_pick.000">
 				<en>That beep really is your signature, huh?</en>
@@ -827,7 +819,7 @@
 			<text>
 				<en>Absolutely. Food ready. Audience interested. One note. Everybody understands the concept.</en>
 				<zh>当然。饭好了，观众注意。一声，意思都明白。</zh>
-				<ko>당연하지. 음식 준비 완료. 관객 집중. 한 음이면 다 알아들어.</ko>
+				<ko>당연하죠. 음식 준비 완료. 관객 집중. 한 음이면 다 알아들어요.</ko>
 			</text>
 			<choice next="microwave.one_pick.0000">
 				<en>You've got my lunch vote.</en>
@@ -844,12 +836,12 @@
 			<text>
 				<en>Good! Join in at the beep. One note. Easy fan chant. We rehearse at lunch.</en>
 				<zh>好！ 跟着叮就行。一个音，口号很好学。午饭时间排练。</zh>
-				<ko>좋아! 땡 할 때 같이 해. 한 음이야. 응원법 간단해. 연습은 점심시간.</ko>
+				<ko>좋아요! 땡 할 때 같이 해요. 한 음이에요. 응원법 간단해요. 연습은 점심시간.</ko>
 			</text>
 			<emotion name="joy" asset="kpop_ding_joy">
 				<en time="0">Good!</en>
 				<zh time="0">好！</zh>
-				<ko time="0">좋아!</ko>
+				<ko time="0">좋아요!</ko>
 			</emotion>
 			<choice next="microwave.one_pick.0000">
 				<en>You've got my lunch vote.</en>
@@ -866,31 +858,31 @@
 			<text>
 				<en>Excellent. Bring the leftovers. Set the time properly. Let's have a comeback.</en>
 				<zh>很好。 带上剩饭，设置合适的时间。准备回归。</zh>
-				<ko>좋은 선택. 남은 음식 가져와. 시간은 알맞게 설정하고. 컴백 준비하자.</ko>
+				<ko>좋은 선택이에요. 남은 음식 가져오세요. 시간은 알맞게 설정하고요. 컴백 준비하죠.</ko>
 			</text>
 			<emotion name="joy" asset="kpop_ding_joy">
 				<en time="0">Excellent.</en>
 				<zh time="0">很好。</zh>
-				<ko time="0">좋은 선택.</ko>
+				<ko time="0">좋은 선택이에요.</ko>
 			</emotion>
 		</dialog>
 		<dialog id="microwave.one_pick.0001">
 			<text>
 				<en>Good. Someone understands a finale.</en>
 				<zh>好。终于有人懂收尾了。</zh>
-				<ko>좋아. 드디어 엔딩을 아는 관객이네.</ko>
+				<ko>좋아요. 드디어 엔딩을 아는 관객이네요.</ko>
 			</text>
 		</dialog>
 		<dialog id="microwave.reaction.root">
 			<text>
 				<en>Frame, the monitor, is so eager to please. Three welcome screens, still worried about the font. He's the group-project member with six files called FINAL.</en>
 				<zh>显示器Frame，太想让所有人满意了。三张欢迎画面，还在纠结字体。像小组作业里存了六个“最终版”的同学。</zh>
-				<ko>모니터 Frame. 다들 좋아해 줬으면 하나 봐. 환영 화면 세 개에 글꼴까지 고민해. 조별 과제 파일이 전부 “최종”인 친구 같아.</ko>
+				<ko>모니터 Frame이요. 다들 좋아해 줬으면 하나 봐요. 환영 화면이 세 개인데 글꼴까지 고민해요. 조별 과제 파일이 전부 “최종”인 친구 같아요.</ko>
 			</text>
 			<emotion name="skeptical" asset="kpop_ding_skeptical">
 				<en time="0">He's the group-project member with six files called FINAL.</en>
 				<zh time="0">像小组作业里存了六个“最终版”的同学。</zh>
-				<ko time="0">조별 과제 파일이 전부 “최종”인 친구 같아.</ko>
+				<ko time="0">조별 과제 파일이 전부 “최종”인 친구 같아요.</ko>
 			</emotion>
 			<choice next="microwave.reaction.0">
 				<en>What's holding him up?</en>
@@ -907,7 +899,7 @@
 			<text>
 				<en>He wants everyone to like the welcome screen. So he shows another version. Now we have seven finals.</en>
 				<zh>他想让大家都喜欢。于是再来一版。现在七个最终版了。</zh>
-				<ko>모두 마음에 들길 바라니까. 그래서 한 번 더 수정해. 이제 “진짜최종”까지 생겼어.</ko>
+				<ko>모두 마음에 들길 바라거든요. 그래서 한 번 더 수정했어요. 이제 최종본이 일곱 개예요.</ko>
 			</text>
 			<choice next="microwave.reaction.00">
 				<en>Would you help him choose?</en>
@@ -924,7 +916,7 @@
 			<text>
 				<en>Everyone. Very politely. He's gathering opinions faster than anyone can settle on a font.</en>
 				<zh>每个人都问。特别礼貌。收集意见的速度，比大家选字体还快。</zh>
-				<ko>전원에게. 아주 공손하게. 글꼴 하나 고르는 속도보다 의견 쌓이는 속도가 빨라.</ko>
+				<ko>전원에게요. 아주 공손하게요. 글꼴 하나 고르는 속도보다 의견 쌓이는 속도가 빨라요.</ko>
 			</text>
 			<choice next="microwave.reaction.00">
 				<en>Would you help him choose?</en>
@@ -941,7 +933,7 @@
 			<text>
 				<en>Yes. Big letters. Clear name. Done. He has asked whether 'done' could be a little warmer.</en>
 				<zh>会。字大，名字清楚，完成。他问“完成”能不能说得温柔一点。</zh>
-				<ko>그래. 큰 글씨. 잘 보이는 이름. 끝. 그랬더니 “끝”을 더 다정하게 말해달래.</ko>
+				<ko>그럼요. 큰 글씨. 잘 보이는 이름. 끝. 그랬더니 “끝”을 더 다정하게 말해 달래요.</ko>
 			</text>
 			<choice next="microwave.reaction.000">
 				<en>Could you make it friendlier?</en>
@@ -958,12 +950,12 @@
 			<text>
 				<en>Big letters. Clear name. Done. Apparently my feedback needs a friendlier tone.</en>
 				<zh>字大，名字清楚，完成。显然我的评价还得更亲切。</zh>
-				<ko>큰 글씨. 잘 보이는 이름. 끝. 내 피드백도 친절 버전이 필요하대.</ko>
+				<ko>큰 글씨. 잘 보이는 이름. 끝. 제 피드백도 친절 버전이 필요하대요.</ko>
 			</text>
 			<emotion name="mind_blown" asset="kpop_ding_mind_blown">
 				<en time="0">Apparently my feedback needs a friendlier tone.</en>
 				<zh time="0">显然我的评价还得更亲切。</zh>
-				<ko time="0">내 피드백도 친절 버전이 필요하대.</ko>
+				<ko time="0">제 피드백도 친절 버전이 필요하대요.</ko>
 			</emotion>
 			<choice next="microwave.reaction.000">
 				<en>Could you make it friendlier?</en>
@@ -980,12 +972,12 @@
 			<text>
 				<en>'Lovely big letters. Delightful clear name. Please finish.' That's my warm version.</en>
 				<zh>“真漂亮的大字，真可爱的名字。请定稿。”我的温柔版。</zh>
-				<ko>“참 예쁜 큰 글씨. 사랑스러운 이름. 이제 확정해.” 내 다정한 버전이야.</ko>
+				<ko>“참 예쁜 큰 글씨. 잘 보이는 이름. 이제 확정해.” 제 다정한 버전이에요.</ko>
 			</text>
 			<emotion name="skeptical" asset="kpop_ding_skeptical">
 				<en time="0">That's my warm version.</en>
 				<zh time="0">我的温柔版。</zh>
-				<ko time="0">내 다정한 버전이야.</ko>
+				<ko time="0">제 다정한 버전이에요.</ko>
 			</emotion>
 			<choice next="microwave.reaction.0000">
 				<en>I'll give him an encouraging vote.</en>
@@ -1002,12 +994,12 @@
 			<text>
 				<en>He is. Good screen, sweet guy. I'd like the fans to see it while they're still here.</en>
 				<zh>是。屏幕好，人也好。我希望粉丝还在现场时，就能看上他的画面。</zh>
-				<ko>그렇지. 좋은 화면이고 착한 친구야. 팬들이 집에 가기 전엔 봤으면 해.</ko>
+				<ko>그렇죠. 좋은 화면이고 착한 친구예요. 팬들이 집에 가기 전엔 봤으면 좋겠어요.</ko>
 			</text>
 			<emotion name="earnest_approval" asset="kpop_ding_earnest_approval">
 				<en time="0">Good screen, sweet guy.</en>
 				<zh time="0">屏幕好，人也好。</zh>
-				<ko time="0">좋은 화면이고 착한 친구야.</ko>
+				<ko time="0">좋은 화면이고 착한 친구예요.</ko>
 			</emotion>
 			<choice next="microwave.reaction.0000">
 				<en>I'll give him an encouraging vote.</en>
@@ -1024,19 +1016,23 @@
 			<text>
 				<en>Tell him which version you liked. One version. Be precise.</en>
 				<zh>告诉他喜欢哪一版。一版。说清楚。</zh>
-				<ko>어느 버전이 좋은지 말해줘. 하나만. 정확하게.</ko>
+				<ko>어느 버전이 좋은지 말해 주세요. 하나만요. 정확하게.</ko>
 			</text>
 		</dialog>
 		<dialog id="microwave.reaction.0001">
 			<text>
 				<en>Thank you. Final feedback. Final final.</en>
 				<zh>谢谢。最终评价。最终最终。</zh>
-				<ko>고마워. 최종 피드백. 진짜최종.</ko>
+				<ko>고마워요. 최종 피드백. 진짜 최종.</ko>
 			</text>
 		</dialog>
 	</dialogs>
 	<dialogs id="radio" name="Croon" asset="croon" idle="" start="radio.greeting">
 		<dialog id="radio.greeting">
+			<start>
+				<en>Talk to Croon</en>
+				<ko>크룬과 대화하기</ko>
+			</start>
 			<text>
 				<en>Hello, lovely listener. Croon here, live from Appliance 101. Stay a moment and let me earn your vote.</en>
 				<zh>听众朋友，你好。这里是家电101，我是Croon。留下听一会儿，让我争取你这一票吧。</zh>
@@ -1377,6 +1373,10 @@
 	</dialogs>
 	<dialogs id="monitor" name="Frame" asset="frame" idle="" start="monitor.greeting">
 		<dialog id="monitor.greeting">
+			<start>
+				<en>Talk to Frame</en>
+				<ko>프레임과 대화하기</ko>
+			</start>
 			<text>
 				<en>Hi! I'm Frame, here for Appliance 101. My first fan meeting! Could I have a moment to earn your vote?</en>
 				<zh>你好！我是家电101的Frame。第一次见粉丝！ 能给我一点时间，争取你这一票吗？</zh>
@@ -1717,6 +1717,10 @@
 	</dialogs>
 	<dialogs id="homepod" name="Echo" asset="echo" idle="" start="homepod.greeting">
 		<dialog id="homepod.greeting">
+			<start>
+				<en>Talk to Echo</en>
+				<ko>에코와 대화하기</ko>
+			</start>
 			<text>
 				<en>Welcome to Appliance 101. I'm Echo. Excellent taste, coming over here. Give me a chance to earn your vote.</en>
 				<zh>欢迎来到家电101，我是Echo。来找我，很有品位。 给我一个争取你选票的机会吧。</zh>
@@ -2067,6 +2071,10 @@
 	</dialogs>
 	<dialogs id="smart_lamp" name="Lux" asset="lux" idle="" start="smart_lamp.greeting">
 		<dialog id="smart_lamp.greeting">
+			<start>
+				<en>Talk to Lux</en>
+				<ko>럭스와 대화하기</ko>
+			</start>
 			<text>
 				<en>Welcome to Appliance 101. I'm Lux. Yes, that light suits you. Stay a moment and give me a chance to win your vote.</en>
 				<zh>欢迎来到家电101，我是Lux。这光线挺适合你。留下聊一会儿，给我一个赢得选票的机会吧。</zh>
@@ -2397,15 +2405,19 @@
 	</dialogs>
 	<dialogs id="fan" name="Gale" asset="gale" idle="" start="fan.greeting">
 		<dialog id="fan.greeting">
+			<start>
+				<en>Talk to Gale</en>
+				<ko>게일과 대화하기</ko>
+			</start>
 			<text>
 				<en>WHOOO! Appliance 101! I'm Gale! An actual fan! Hi! Give me a chance to win your vote!</en>
 				<zh>呼呼！家电101！我是Gale！真的有粉丝！你好呀！ 给我一个机会，争取你这一票吧！</zh>
-				<ko>후우! 가전 101! 난 Gale이야! 진짜 팬이다! 안녕! 네 한 표를 얻을 기회를 줘!</ko>
+				<ko>후우! 가전 101! 저 Gale이에요! 진짜 팬이다! 안녕하세요! 그 한 표, 제가 받을 기회를 주세요!</ko>
 			</text>
 			<emotion name="joy" asset="kpop_gale_joy">
 				<en time="0">An actual fan! Hi!</en>
 				<zh time="0">真的有粉丝！你好呀！</zh>
-				<ko time="0">진짜 팬이다! 안녕!</ko>
+				<ko time="0">진짜 팬이다! 안녕하세요!</ko>
 			</emotion>
 			<choice next="fan.one_pick.root">
 				<en>Okay, tell me what you do best and how it makes life in this home better.</en>
@@ -2422,7 +2434,7 @@
 			<text>
 				<en>I bring a breeze to a hot, stuffy afternoon! Someone settles on the sofa, the air reaches them, and they go 'Ahhh.' BEST review. I live for that bit!</en>
 				<zh>闷热的下午，我负责送来一阵风！有人靠在沙发上，风吹到了，就“啊～”地舒服一下。最佳好评！ 我就爱听这个！</zh>
-				<ko>덥고 답답한 오후에 바람을 보내! 소파에 기대 있다 바람이 닿으면 “아, 좋다~” 하잖아. 최고의 후기! 그 소리가 정말 좋아!</ko>
+				<ko>덥고 답답한 오후에 바람을 보내요! 소파에 기대 있다 바람이 닿으면 “아, 좋다~” 하잖아요. 최고의 후기! 전 그 소리가 정말 좋아요!</ko>
 			</text>
 			<emotion name="joy" asset="kpop_gale_joy">
 				<en time="0">BEST review.</en>
@@ -2444,12 +2456,12 @@
 			<text>
 				<en>YES! Happy person, lovely breeze. Then I get excited and want everybody to hear the happy person.</en>
 				<zh>对！人开心，风舒服。我一激动，就想让大家都听听这个开心的人！</zh>
-				<ko>응! 사람도 행복하고 바람도 좋고! 나까지 신나서 이 행복한 사람을 다들 들었으면 좋겠어!</ko>
+				<ko>맞아요! 사람도 행복하고 바람도 좋고! 저까지 신나서 다들 그 행복한 소리를 들었으면 좋겠어요!</ko>
 			</text>
 			<emotion name="party" asset="kpop_gale_party">
 				<en time="0">Then I get excited and want everybody to hear the happy person.</en>
 				<zh time="0">我一激动，就想让大家都听听这个开心的人！</zh>
-				<ko time="0">나까지 신나서 이 행복한 사람을 다들 들었으면 좋겠어!</ko>
+				<ko time="0">저까지 신나서 다들 그 행복한 소리를 들었으면 좋겠어요!</ko>
 			</emotion>
 			<choice next="fan.one_pick.00">
 				<en>Would you start cheering in their quiet moment?</en>
@@ -2466,12 +2478,12 @@
 			<text>
 				<en>So pleased! Happy person, lovely breeze. I want everybody to hear how comfortable they sound!</en>
 				<zh>特别喜欢！人开心，风舒服。想让大家都听见他有多舒服！</zh>
-				<ko>정말 좋아! 사람도 행복하고 바람도 좋고! 얼마나 편한지 다들 들었으면 좋겠어!</ko>
+				<ko>정말 좋아요! 사람도 행복하고 바람도 좋고! 얼마나 편한지 다들 들었으면 좋겠어요!</ko>
 			</text>
 			<emotion name="party" asset="kpop_gale_party">
 				<en time="0">I want everybody to hear how comfortable they sound!</en>
 				<zh time="0">想让大家都听见他有多舒服！</zh>
-				<ko time="0">얼마나 편한지 다들 들었으면 좋겠어!</ko>
+				<ko time="0">얼마나 편한지 다들 들었으면 좋겠어요!</ko>
 			</emotion>
 			<choice next="fan.one_pick.00">
 				<en>Would you start cheering in their quiet moment?</en>
@@ -2488,7 +2500,7 @@
 			<text>
 				<en>A little whooo. Very little. They're getting comfortable on the sofa. I'm practicing being excited quietly.</en>
 				<zh>小小呼一声。很小的。人家刚在沙发上舒服下来，我在练习安静地激动。</zh>
-				<ko>작은 후우. 아주 작게. 소파에서 편해졌으니까 조용히 신나는 연습 중이야.</ko>
+				<ko>작은 후우. 아주 작게요. 소파에서 편하게 쉬고 계시니까 조용히 신나는 연습 중이에요.</ko>
 			</text>
 			<choice next="fan.one_pick.000">
 				<en>Let's hear your quiet whooo.</en>
@@ -2505,12 +2517,12 @@
 			<text>
 				<en>Absolutely! Lovely breeze, comfy sofa. I'd be quietly delighted. A little whooo, for encouragement.</en>
 				<zh>当然！舒服的风，软软的沙发。我会安静地开心。小小呼一声，表示鼓励。</zh>
-				<ko>물론! 좋은 바람, 편한 소파. 조용히 좋아할게. 작은 후우로 응원하면서.</ko>
+				<ko>물론이죠! 좋은 바람, 편한 소파. 조용히 좋아할게요. 작은 후우로 응원하면서요.</ko>
 			</text>
 			<emotion name="quiet_encouragement" asset="kpop_gale_quiet_encouragement">
 				<en time="0">A little whooo, for encouragement.</en>
 				<zh time="0">小小呼一声，表示鼓励。</zh>
-				<ko time="0">작은 후우로 응원하면서.</ko>
+				<ko time="0">작은 후우로 응원하면서요.</ko>
 			</emotion>
 			<choice next="fan.one_pick.000">
 				<en>Let's hear your quiet whooo.</en>
@@ -2527,12 +2539,12 @@
 			<text>
 				<en>Whooo. See? A gentle one. Comfortable breeze, very restrained superstar. I'm doing so well!</en>
 				<zh>呼～看，很轻。舒服的风，很克制的明星。我表现太好了！</zh>
-				<ko>후우~ 봐, 살살 했어. 편안한 바람, 아주 절제된 스타. 나 너무 잘하고 있어!</ko>
+				<ko>후우~ 보세요, 살살 했죠? 편안한 바람, 아주 절제된 스타. 저 너무 잘하고 있어요!</ko>
 			</text>
 			<emotion name="joy" asset="kpop_gale_joy">
 				<en time="0">I'm doing so well!</en>
 				<zh time="0">我表现太好了！</zh>
-				<ko time="0">나 너무 잘하고 있어!</ko>
+				<ko time="0">저 너무 잘하고 있어요!</ko>
 			</emotion>
 			<choice next="fan.one_pick.0000">
 				<en>You've got my vote. Ahhh.</en>
@@ -2549,12 +2561,12 @@
 			<text>
 				<en>Aww! I'd take that as a compliment. Quiet fan meeting. I'll save the big WHOOO for afterward.</en>
 				<zh>哇，那我当好评收下了。安静见面会，大声的呼呼留到散场。</zh>
-				<ko>와! 칭찬으로 받을게. 조용한 팬미팅이네. 큰 후우는 끝나고 할게!</ko>
+				<ko>와! 칭찬으로 받을게요. 조용한 팬미팅이네요. 큰 후우는 끝나고 할게요!</ko>
 			</text>
 			<emotion name="touched" asset="kpop_gale_touched">
 				<en time="0">Aww! I'd take that as a compliment.</en>
 				<zh time="0">哇，那我当好评收下了。</zh>
-				<ko time="0">와! 칭찬으로 받을게.</ko>
+				<ko time="0">와! 칭찬으로 받을게요.</ko>
 			</emotion>
 			<choice next="fan.one_pick.0000">
 				<en>You've got my vote. Ahhh.</en>
@@ -2571,19 +2583,19 @@
 			<text>
 				<en>THAT'S THE ONE! Best fan chant ever.</en>
 				<zh>就是这声！ 最棒的应援口号！</zh>
-				<ko>바로 그거야! 최고의 응원법이야!</ko>
+				<ko>바로 그거예요! 최고의 응원법이에요!</ko>
 			</text>
 			<emotion name="joy" asset="kpop_gale_joy">
 				<en time="0">THAT'S THE ONE!</en>
 				<zh time="0">就是这声！</zh>
-				<ko time="0">바로 그거야!</ko>
+				<ko time="0">바로 그거예요!</ko>
 			</emotion>
 		</dialog>
 		<dialog id="fan.one_pick.0001">
 			<text>
 				<en>Perfect! I'll stay right here. WHOOO. A comfortable whooo.</en>
 				<zh>好！我待在这里。呼呼，舒服版的呼呼。</zh>
-				<ko>좋아! 난 여기 있을게. 후우! 편안한 버전의 후우.</ko>
+				<ko>좋아요! 전 여기 있을게요. 후우! 편안한 버전의 후우.</ko>
 			</text>
 			<emotion name="cozy_cheer" asset="kpop_gale_cozy_cheer">
 				<en time="0">WHOOO. A comfortable whooo.</en>
@@ -2595,12 +2607,12 @@
 			<text>
 				<en>Croon, the radio! He said he'd say two words to the fans. I'm still waiting for word two. He's giving word one a whole childhood.</en>
 				<zh>收音机Croon！说好跟粉丝说两句，我还在等第二句。他已经把第一句的童年都介绍完了。</zh>
-				<ko>라디오 Croon! 팬들한테 두 마디만 하겠댔어. 난 아직 두 번째를 기다려. 첫마디의 어린 시절까지 다 들었거든.</ko>
+				<ko>라디오 Croon이요! 팬들한테 두 마디만 하겠댔어요. 전 아직 두 번째를 기다려요. 첫마디의 어린 시절까지 다 들었거든요.</ko>
 			</text>
 			<emotion name="surprise" asset="kpop_gale_surprise">
 				<en time="0">He's giving word one a whole childhood.</en>
 				<zh time="0">他已经把第一句的童年都介绍完了。</zh>
-				<ko time="0">첫마디의 어린 시절까지 다 들었거든.</ko>
+				<ko time="0">첫마디의 어린 시절까지 다 들었거든요.</ko>
 			</emotion>
 			<choice next="fan.reaction.0">
 				<en>What was the first word?</en>
@@ -2617,7 +2629,7 @@
 			<text>
 				<en>'Well.' Then he remembered an old programme. 'Well' has really good backstory.</en>
 				<zh>“哎呀，说起来……”然后想起一个老节目。“说起来”的背景可丰富了。</zh>
-				<ko>“그러고 보니...” 그러다 옛날 프로그램이 생각났대. “그러고 보니”한테 사연이 아주 많아.</ko>
+				<ko>“그러고 보니…” 그러다 옛날 프로그램이 생각났대요. “그러고 보니”한테 사연이 아주 많아요.</ko>
 			</text>
 			<choice next="fan.reaction.00">
 				<en>Would you listen to the whole story?</en>
@@ -2634,7 +2646,7 @@
 			<text>
 				<en>I said 'Go, Croon!' He thought it was encouragement. Now 'Well' has a whole backstory.</en>
 				<zh>我说“加油，Croon！”他当成鼓励了。现在“说起来”有完整背景故事了。</zh>
-				<ko>“힘내, Croon!” 했더니 응원으로 들었어. 이제 “그러고 보니”의 배경 이야기가 완성됐어.</ko>
+				<ko>“힘내, Croon!” 했더니 응원인 줄 알았대요. 이제 “그러고 보니”에 배경 이야기가 생겼어요.</ko>
 			</text>
 			<choice next="fan.reaction.00">
 				<en>Would you listen to the whole story?</en>
@@ -2651,7 +2663,7 @@
 			<text>
 				<en>I try! I get distracted, come back, and somehow we're still in 'Well.' It's comforting, actually.</en>
 				<zh>我努力！走神一会儿，回来还在“说起来”。居然挺安心的。</zh>
-				<ko>노력해! 잠깐 한눈팔고 돌아오면 아직 “그러고 보니”야. 은근히 안심돼.</ko>
+				<ko>노력하죠! 잠깐 한눈팔고 돌아오면 아직 “그러고 보니”예요. 은근히 안심돼요.</ko>
 			</text>
 			<choice next="fan.reaction.000">
 				<en>You sound pretty fond of him.</en>
@@ -2668,7 +2680,7 @@
 			<text>
 				<en>I drift off for a second, come back, and 'Well' is still going. Like a very reliable landmark.</en>
 				<zh>我走神一下，回来“说起来”还在。像个很可靠的路标。</zh>
-				<ko>잠깐 딴생각하다 와도 “그러고 보니”가 있거든. 아주 믿음직한 이정표 같아.</ko>
+				<ko>잠깐 딴생각하다 와도 “그러고 보니”가 있거든요. 아주 믿음직한 이정표 같아요.</ko>
 			</text>
 			<choice next="fan.reaction.000">
 				<en>You sound pretty fond of him.</en>
@@ -2685,12 +2697,12 @@
 			<text>
 				<en>He always sounds happy I'm back. Even if I missed the beginning. Or the middle. Or another middle.</en>
 				<zh>我回来了，他总是很开心。就算我漏了开头、中间，还有另一个中间。</zh>
-				<ko>돌아오면 늘 반가워해 줘. 앞부분이랑 중간이랑 또 다른 중간을 놓쳐도.</ko>
+				<ko>돌아오면 늘 반가워해 줘요. 앞부분이랑 중간이랑 또 다른 중간을 놓쳐도요.</ko>
 			</text>
 			<emotion name="dizzy" asset="kpop_gale_dizzy">
 				<en time="0">Or another middle.</en>
 				<zh time="0">还有另一个中间。</zh>
-				<ko time="0">또 다른 중간을 놓쳐도.</ko>
+				<ko time="0">또 다른 중간을 놓쳐도요.</ko>
 			</emotion>
 			<choice next="fan.reaction.0000">
 				<en>I'll go say hi to Croon too.</en>
@@ -2707,12 +2719,12 @@
 			<text>
 				<en>'Croon! Hi!' Then I'd probably tell him I liked the story. Oops. He's rubbing off on me.</en>
 				<zh>“Croon！你好！”然后还想说喜欢他的故事。哎呀，被他传染了。</zh>
-				<ko>“Croon! 안녕!” 그러고 이야기가 좋았다고 말하고 싶어져. 앗, 나도 옮았나 봐.</ko>
+				<ko>“Croon! 안녕!” 그러고는 이야기가 좋았다고 말하고 싶어져요. 앗, 저도 옮았나 봐요.</ko>
 			</text>
 			<emotion name="touched" asset="kpop_gale_touched">
 				<en time="0">Oops. He's rubbing off on me.</en>
 				<zh time="0">哎呀，被他传染了。</zh>
-				<ko time="0">앗, 나도 옮았나 봐.</ko>
+				<ko time="0">앗, 저도 옮았나 봐요.</ko>
 			</emotion>
 			<choice next="fan.reaction.0000">
 				<en>I'll go say hi to Croon too.</en>
@@ -2729,24 +2741,28 @@
 			<text>
 				<en>Tell him I said hi! You may want to sit down first.</en>
 				<zh>帮我说声你好！可以先找个地方坐下。</zh>
-				<ko>내 인사도 전해줘! 먼저 앉을 곳부터 찾아도 좋아.</ko>
+				<ko>제 인사도 전해 주세요! 먼저 앉을 곳부터 찾아도 좋아요.</ko>
 			</text>
 		</dialog>
 		<dialog id="fan.reaction.0001">
 			<text>
 				<en>Aww! Mine goes WHOOO. His takes the scenic route.</en>
 				<zh>哇，谢谢！ 我这边是呼呼，他那边会带大家绕点风景。</zh>
-				<ko>와, 고마워! 난 후우! Croon은 경치 좋은 길로 데려가!</ko>
+				<ko>와, 고마워요! 저는 후우! Croon은 경치 좋은 길로 데려가요!</ko>
 			</text>
 			<emotion name="joy" asset="kpop_gale_joy">
 				<en time="0">Aww!</en>
 				<zh time="0">哇，谢谢！</zh>
-				<ko time="0">와, 고마워!</ko>
+				<ko time="0">와, 고마워요!</ko>
 			</emotion>
 		</dialog>
 	</dialogs>
 	<dialogs id="camera" name="Secret" asset="secret" idle="" start="camera.greeting">
 		<dialog id="camera.greeting">
+			<start>
+				<en>Talk to Secret</en>
+				<ko>시크릿과 대화하기</ko>
+			</start>
 			<text>
 				<en>Appliance 101. I'm Secret. Yes, a camera can have fans. Give me a chance to earn your vote.</en>
 				<zh>家电101，我是Secret。摄像头当然也能有粉丝。 给我一个争取你选票的机会吧。</zh>

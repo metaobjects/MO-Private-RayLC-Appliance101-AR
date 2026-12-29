@@ -34,19 +34,6 @@ public class TextRenderController : MonoBehaviour
     public void Restart()
     {
         HideText();
-        var gs = GetGlobalSettings();
-        switch (gs.TextLanguage.ToLowerInvariant())
-        {
-            case "en":
-                TextMeshPro.font = gs.EnFont;
-                break;
-            case "ko":
-                TextMeshPro.font = gs.KoFont;
-                break;
-            case "zh":
-                TextMeshPro.font = gs.ZhFont;
-                break;
-        }
     }
     public void HideText()
     {
