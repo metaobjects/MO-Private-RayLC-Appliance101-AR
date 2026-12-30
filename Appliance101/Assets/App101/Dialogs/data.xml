@@ -270,7 +270,7 @@
 				<ko>남은 밥도 대형 컴백처럼 느껴지게 하니까요. 어떤 참가자보다 밥 한 그릇의 엔딩이 화려해요.</ko>
 			</text>
 			<emotion name="eye_roll" asset="kpop_espra_eye_roll">
-				<en time="0">A bowl of rice gets a bigger finale than some contestants.</en>
+				<en time="3.1">A bowl of rice gets a bigger finale than some contestants.</en>
 				<zh time="0">一碗米饭，收尾比有些选手还隆重。</zh>
 				<ko time="0">어떤 참가자보다 밥 한 그릇의 엔딩이 화려해요.</ko>
 			</emotion>
@@ -383,7 +383,7 @@
 				<ko>집에 가져온 음식을 나중에도 먹을 수 있게 신선하게 보관해요. 지쳐 돌아와도 저녁거리가 있으면 마음이 놓이죠. 치즈 한 조각도 꽤 든든해요.</ko>
 			</text>
 			<emotion name="relief" asset="kpop_chill_relief">
-				<en time="0">Coming home tired feels easier when dinner still has possibilities.</en>
+				<en time="2.9">Coming home tired feels easier when dinner still has possibilities.</en>
 				<zh time="0">心里就踏实些</zh>
 				<ko time="0">마음이 놓이죠.</ko>
 			</emotion>
@@ -405,7 +405,7 @@
 				<ko>“다행이다, 이거 아직 있네.” 그 안도하는 목소리요. 치즈랑 재회하는 장면이 가끔 꽤 애틋해요.</ko>
 			</text>
 			<emotion name="quiet_amusement" asset="kpop_chill_quiet_amusement">
-				<en time="0">the cheese gets a very emotional welcome.</en>
+				<en time="5.4">the cheese gets a very emotional welcome.</en>
 				<zh time="0">都快迎出感情戏了。</zh>
 				<ko time="0">가끔 꽤 애틋해요.</ko>
 			</emotion>
@@ -461,7 +461,7 @@
 				<ko>아주요. 저녁 걱정이 줄었으니까요. 저를 향한 애정이 치즈를 바라보는 눈빛으로 전해지곤 해요.</ko>
 			</text>
 			<emotion name="quiet_amusement" asset="kpop_chill_quiet_amusement">
-				<en time="0">I receive a lot of affection through people looking at cheese.</en>
+				<en time="3.3">I receive a lot of affection through people looking at cheese.</en>
 				<zh time="0">人类对我的感情，经常得借看奶酪的眼神传达。</zh>
 				<ko time="0">저를 향한 애정이 치즈를 바라보는 눈빛으로 전해지곤 해요.</ko>
 			</emotion>
@@ -536,7 +536,7 @@
 				<ko>Gale은 정말 귀여워요. 팬 한 명한테 인사하다가 다른 팬을 보고, 어느새 커튼하고도 이야기해요. 정이 참 많죠.</ko>
 			</text>
 			<emotion name="joy" asset="kpop_chill_joy">
-				<en time="0">Such enthusiasm.</en>
+				<en time="8.0">Such enthusiasm.</en>
 				<zh time="0">真是浑身热情。</zh>
 				<ko time="0">정이 참 많죠.</ko>
 			</emotion>
@@ -648,7 +648,7 @@
 				<ko>누군가는 계획을 기억해야죠. Gale은 아직 커튼을 새 멤버로 환영하느라 바쁘니까요.</ko>
 			</text>
 			<emotion name="deadpan" asset="kpop_chill_deadpan">
-				<en time="0">while he welcomes the curtains to the group.</en>
+				<en time="2.4">while he welcomes the curtains to the group.</en>
 				<zh time="0">他还忙着欢迎窗帘入团呢。</zh>
 				<ko time="0">Gale은 아직 커튼을 새 멤버로 환영하느라 바쁘니까요.</ko>
 			</emotion>
@@ -670,7 +670,7 @@
 				<ko>고마워요. 커튼이 움직이기 전에 천천히 Gale한테 전할게요.</ko>
 			</text>
 			<emotion name="quiet_amusement" asset="kpop_chill_quiet_amusement">
-				<en time="0">Slowly, before anything flutters.</en>
+				<en time="2.6">Slowly, before anything flutters.</en>
 				<zh time="0">争取赶在窗帘动之前说完。</zh>
 				<ko time="0">커튼이 움직이기 전에</ko>
 			</emotion>
@@ -682,7 +682,7 @@
 				<ko>정말 좋아하겠어요. 그 소식에 적응할 시간이 좀 필요하겠네요.</ko>
 			</text>
 			<emotion name="surprise" asset="kpop_chill_surprise">
-				<en time="0">We may need a moment for that news to settle.</en>
+				<en time="2.6">We may need a moment for that news to settle.</en>
 				<zh time="0">这个消息，我们可能得消化一会儿。</zh>
 				<ko time="0">그 소식에 적응할 시간이 좀 필요하겠네요.</ko>
 			</emotion>
@@ -700,7 +700,7 @@
 				<ko>가전 101. Ding입니다. 전 진작 준비됐어요! 1분만 주세요. 그 한 표, 제가 따 볼게요.</ko>
 			</text>
 			<emotion name="anger" asset="ding_anger">
-				<en time="0">I've been ready!</en>
+				<en time="3.0">I've been ready!</en>
 				<zh time="0">我早准备好了！</zh>
 				<ko time="0">전 진작 준비됐어요!</ko>
 			</emotion>
@@ -722,7 +722,7 @@
 				<ko>따뜻한 점심. 제 특기죠. 어제 남은 밥을 데우면 다들 한 번 더 먹고 싶어 해요. 컴백 가능성 충분해요.</ko>
 			</text>
 			<emotion name="comeback_pride" asset="kpop_ding_comeback_pride">
-				<en time="0">Excellent comeback material.</en>
+				<en time="5.8">Excellent comeback material.</en>
 				<zh time="0">很有回归潜力。</zh>
 				<ko time="0">컴백 가능성 충분해요.</ko>
 			</emotion>
@@ -744,7 +744,7 @@
 				<ko>어제 남은 밥이요. 알맞게 데우면 한 그릇 가득 먹고 싶어 해요. 관객 복귀.</ko>
 			</text>
 			<emotion name="smug" asset="kpop_ding_smug">
-				<en time="0">Audience recovered.</en>
+				<en time="4.4">Audience recovered.</en>
 				<zh time="0">观众回来了。</zh>
 				<ko time="0">관객 복귀.</ko>
 			</emotion>
@@ -783,7 +783,7 @@
 				<ko>그렇죠. 첫 입에 만족하면 좋은 후기예요. 땡 하고 결과도 알려요. 홍보도 중요하죠.</ko>
 			</text>
 			<emotion name="stage_announcement" asset="kpop_ding_stage_announcement">
-				<en time="0">I announce the result with a beep.</en>
+				<en time="3.2">I announce the result with a beep.</en>
 				<zh time="0">再叮一声，宣布结果。</zh>
 				<ko time="0">땡 하고 결과도 알려요.</ko>
 			</emotion>
@@ -880,7 +880,7 @@
 				<ko>모니터 Frame이요. 다들 좋아해 줬으면 하나 봐요. 환영 화면이 세 개인데 글꼴까지 고민해요. 조별 과제 파일이 전부 “최종”인 친구 같아요.</ko>
 			</text>
 			<emotion name="skeptical" asset="kpop_ding_skeptical">
-				<en time="0">He's the group-project member with six files called FINAL.</en>
+				<en time="5.7">He's the group-project member with six files called FINAL.</en>
 				<zh time="0">像小组作业里存了六个“最终版”的同学。</zh>
 				<ko time="0">조별 과제 파일이 전부 “최종”인 친구 같아요.</ko>
 			</emotion>
@@ -953,7 +953,7 @@
 				<ko>큰 글씨. 잘 보이는 이름. 끝. 제 피드백도 친절 버전이 필요하대요.</ko>
 			</text>
 			<emotion name="mind_blown" asset="kpop_ding_mind_blown">
-				<en time="0">Apparently my feedback needs a friendlier tone.</en>
+				<en time="2.8">Apparently my feedback needs a friendlier tone.</en>
 				<zh time="0">显然我的评价还得更亲切。</zh>
 				<ko time="0">제 피드백도 친절 버전이 필요하대요.</ko>
 			</emotion>
@@ -975,7 +975,7 @@
 				<ko>“참 예쁜 큰 글씨. 잘 보이는 이름. 이제 확정해.” 제 다정한 버전이에요.</ko>
 			</text>
 			<emotion name="skeptical" asset="kpop_ding_skeptical">
-				<en time="0">That's my warm version.</en>
+				<en time="4.6">That's my warm version.</en>
 				<zh time="0">我的温柔版。</zh>
 				<ko time="0">제 다정한 버전이에요.</ko>
 			</emotion>
@@ -997,7 +997,7 @@
 				<ko>그렇죠. 좋은 화면이고 착한 친구예요. 팬들이 집에 가기 전엔 봤으면 좋겠어요.</ko>
 			</text>
 			<emotion name="earnest_approval" asset="kpop_ding_earnest_approval">
-				<en time="0">Good screen, sweet guy.</en>
+				<en time="1.0">Good screen, sweet guy.</en>
 				<zh time="0">屏幕好，人也好。</zh>
 				<ko time="0">좋은 화면이고 착한 친구예요.</ko>
 			</emotion>
@@ -1056,7 +1056,7 @@
 				<ko>조용한 집에 목소리를 더해주지요. 저녁 준비하며 듣는 이야기, 음악 한 곡. 누가 곁에 있는 것 같으면 방도 한결 정답거든요.</ko>
 			</text>
 			<emotion name="fondness" asset="kpop_croon_fondness">
-				<en time="0">Rooms feel friendlier with company.</en>
+				<en time="8.0">Rooms feel friendlier with company.</en>
 				<zh time="0">感觉就亲切多了。</zh>
 				<ko time="0">방도 한결 정답거든요.</ko>
 			</emotion>
@@ -1112,7 +1112,7 @@
 				<ko>그렇지요. 아는 노래가 나오면 감자 깎던 손이 멈춰요. 감자도 덩달아 쉬는 거죠.</ko>
 			</text>
 			<emotion name="dry_amusement" asset="kpop_croon_dry_amusement">
-				<en time="0">even the potato gets a rest.</en>
+				<en time="5.5">even the potato gets a rest.</en>
 				<zh time="0">连土豆都跟着休息一会儿。</zh>
 				<ko time="0">감자도 덩달아 쉬는 거죠.</ko>
 			</emotion>
@@ -1134,7 +1134,7 @@
 				<ko>익숙한 노래에 껍질 깎던 손이 멎을 때요. 그 잠깐의 고요에 옛 생각이 묻어나요.</ko>
 			</text>
 			<emotion name="nostalgic" asset="kpop_croon_nostalgic">
-				<en time="0">You can hear the remembering in the quiet.</en>
+				<en time="4.1">You can hear the remembering in the quiet.</en>
 				<zh time="0">安静那一会儿，像是在想起一些旧事。</zh>
 				<ko time="0">그 잠깐의 고요에 옛 생각이 묻어나요.</ko>
 			</emotion>
@@ -1156,7 +1156,7 @@
 				<ko>그럼요. 저녁은 잠시 기다리고, 익숙한 노래를 듣는 거죠. 작은 팬미팅이에요. 감자도 중간 휴식이고요.</ko>
 			</text>
 			<emotion name="joy" asset="kpop_croon_joy">
-				<en time="0">A lovely little fan meeting.</en>
+				<en time="4.4">A lovely little fan meeting.</en>
 				<zh time="0">一场小小的见面会。</zh>
 				<ko time="0">작은 팬미팅이에요.</ko>
 			</emotion>
@@ -1207,7 +1207,7 @@
 				<ko>어머나, 고마워요. 방송에서 한마디 해야겠네요. 짧게요. 노력해볼게요.</ko>
 			</text>
 			<emotion name="awkward" asset="kpop_croon_awkward">
-				<en time="0">I'll try.</en>
+				<en time="4.5">I'll try.</en>
 				<zh time="0">我尽量。</zh>
 				<ko time="0">노력해볼게요.</ko>
 			</emotion>
@@ -1219,7 +1219,7 @@
 				<ko>스마트 스피커 Echo는 소개가 참 깔끔해요. 다들 이야기에 한창인데 벌써 회의록을 보내놓는 젊은 동료 같지요.</ko>
 			</text>
 			<emotion name="dry_amusement" asset="kpop_croon_dry_amusement">
-				<en time="0">sending the meeting summary</en>
+				<en time="5.5">sending the meeting summary</en>
 				<zh time="0">就已经把会议纪要发出来的年轻同事。</zh>
 				<ko time="0">벌써 회의록을 보내놓는</ko>
 			</emotion>
@@ -1241,7 +1241,7 @@
 				<ko>그 친구는 깔끔한 마무리를 좋아하고, 저는 한 가지만 더 붙이고 싶지요. “마지막으로”의 뜻이 좀 달라요.</ko>
 			</text>
 			<emotion name="exhale" asset="kpop_croon_exhale">
-				<en time="0">We have rather different ideas about when 'finally' begins.</en>
+				<en time="3.8">We have rather different ideas about when 'finally' begins.</en>
 				<zh time="0">我们对“最后说一句”的理解有些差异。</zh>
 				<ko time="0">“마지막으로”의 뜻이 좀 달라요.</ko>
 			</emotion>
@@ -1314,7 +1314,7 @@
 				<ko>그럼요. 음악 덕분에 대화가 이어져요. 이야기 끝까지 있어주면 작은 앙코르를 받은 기분이죠.</ko>
 			</text>
 			<emotion name="fondness" asset="kpop_croon_fondness">
-				<en time="0">feels like a small encore.</en>
+				<en time="5.3">feels like a small encore.</en>
 				<zh time="0">感觉像给我加了一次安可。</zh>
 				<ko time="0">작은 앙코르를 받은 기분이죠.</ko>
 			</emotion>
@@ -1353,7 +1353,7 @@
 				<ko>좋아요. 청취자가 확장판을 요청했다고 Echo에게 전해주세요.</ko>
 			</text>
 			<emotion name="party" asset="kpop_croon_party">
-				<en time="0">the listener requested the extended edition.</en>
+				<en time="2.1">the listener requested the extended edition.</en>
 				<zh time="0">是听众要求加长版的。</zh>
 				<ko time="0">청취자가 확장판을 요청했다고</ko>
 			</emotion>
@@ -1365,7 +1365,7 @@
 				<ko>그럼요. 마지막으로 하나만 더... 아, 그 친구 말이 이런 뜻이었군요.</ko>
 			</text>
 			<emotion name="awkward" asset="kpop_croon_awkward">
-				<en time="0">Ah. I see what he means.</en>
+				<en time="3.4">Ah. I see what he means.</en>
 				<zh time="0">啊，我懂他的意思了。</zh>
 				<ko time="0">아, 그 친구 말이 이런 뜻이었군요.</ko>
 			</emotion>
@@ -1383,7 +1383,7 @@
 				<ko>안녕하세요! 가전 101의 Frame이에요. 첫 팬미팅이라서요! 잠깐 제 이야기 듣고 한 표 고민해 주실래요?</ko>
 			</text>
 			<emotion name="embarrassed" asset="kpop_frame_embarrassed">
-				<en time="0">My first fan meeting!</en>
+				<en time="3.9">My first fan meeting!</en>
 				<zh time="0">第一次见粉丝！</zh>
 				<ko time="0">첫 팬미팅이라서요!</ko>
 			</emotion>
@@ -1422,7 +1422,7 @@
 				<ko>왔다 갔다 바꾸지 않아도 작은 차이가 보여요. 그러다 “이걸로 하자”가 나오면 정말 좋거든요.</ko>
 			</text>
 			<emotion name="surprise" asset="kpop_frame_surprise">
-				<en time="0">Sometimes they finally say, 'That's the one.'</en>
+				<en time="3.5">Sometimes they finally say, 'That's the one.'</en>
 				<zh time="0">有时候终于听到“就这个了”。</zh>
 				<ko time="0">그러다 “이걸로 하자”가 나오면</ko>
 			</emotion>
@@ -1444,7 +1444,7 @@
 				<ko>같이 보면 차이를 찾기 쉬워요. 그러고 “이걸로 하자.” 제가 제일 좋아하는 후기예요.</ko>
 			</text>
 			<emotion name="surprise" asset="kpop_frame_surprise">
-				<en time="0">That's the one.</en>
+				<en time="5.0">That's the one.</en>
 				<zh time="0">“就这个了”。</zh>
 				<ko time="0">“이걸로 하자.”</ko>
 			</emotion>
@@ -1500,7 +1500,7 @@
 				<ko>고마워요. 도움이 될까 늘 걱정하거든요. 누가 차이를 발견하면 다시 쓸모 있어진 기분이에요.</ko>
 			</text>
 			<emotion name="relief" asset="kpop_frame_relief">
-				<en time="0">Then someone spots the difference, and I feel useful again.</en>
+				<en time="3.4">Then someone spots the difference, and I feel useful again.</en>
 				<zh time="0">有人终于看出差别，我就又觉得自己有用了。</zh>
 				<ko time="0">누가 차이를 발견하면 다시 쓸모 있어진 기분이에요.</ko>
 			</emotion>
@@ -1522,7 +1522,7 @@
 				<ko>찾던 차이를 발견했을 때요. 그 작은 “아!”가 좋아요. 기뻐하는 눈썹에 쉽게 정들어요.</ko>
 			</text>
 			<emotion name="joy" asset="kpop_frame_joy">
-				<en time="0">That little 'Oh!' is lovely.</en>
+				<en time="2.5">That little 'Oh!' is lovely.</en>
 				<zh time="0">那声“哦！”特别好。</zh>
 				<ko time="0">그 작은 “아!”가 좋아요.</ko>
 			</emotion>
@@ -1551,7 +1551,7 @@
 				<ko>와, 고마워요. 엄청 구체적인 팬클럽이네요. 기뻐요.</ko>
 			</text>
 			<emotion name="shy_pride" asset="kpop_frame_shy_pride">
-				<en time="0">Such a specific fan club. I'm delighted.</en>
+				<en time="2.4">Such a specific fan club. I'm delighted.</en>
 				<zh time="0">好具体的粉丝会。我好开心。</zh>
 				<ko time="0">엄청 구체적인 팬클럽이네요. 기뻐요.</ko>
 			</emotion>
@@ -1580,7 +1580,7 @@
 				<ko>환영 문구요. 처음엔 “안녕”이었는데 지금은 “후우!”가 세 군데 들어가요.</ko>
 			</text>
 			<emotion name="mind_blown" asset="kpop_frame_mind_blown">
-				<en time="0">Now it includes 'WHOOO!' in three places.</en>
+				<en time="3.6">Now it includes 'WHOOO!' in three places.</en>
 				<zh time="0">现在三个地方都有“呼呼！”了。</zh>
 				<ko time="0">지금은 “후우!”가 세 군데 들어가요.</ko>
 			</emotion>
@@ -1602,7 +1602,7 @@
 				<ko>정말 신나죠. 환영 문구에 “후우!”가 벌써 세 개예요. 어떻게 다 넣을지 생각 중이에요.</ko>
 			</text>
 			<emotion name="layout_worry" asset="kpop_frame_layout_worry">
-				<en time="0">I'm finding room.</en>
+				<en time="5.7">I'm finding room.</en>
 				<zh time="0">我在想怎么放得下。</zh>
 				<ko time="0">어떻게 다 넣을지 생각 중이에요.</ko>
 			</emotion>
@@ -1624,7 +1624,7 @@
 				<ko>하나만 쓰자고 했어요. 나머지 둘은 화음이래요. 글로 쓴 환영 문구에 화음까지요.</ko>
 			</text>
 			<emotion name="skeptical" asset="kpop_frame_skeptical">
-				<en time="0">For the written welcome message.</en>
+				<en time="4.4">For the written welcome message.</en>
 				<zh time="0">欢迎词的文字版，也要和声。</zh>
 				<ko time="0">글로 쓴 환영 문구에 화음까지요.</ko>
 			</emotion>
@@ -1646,7 +1646,7 @@
 				<ko>말해봤는데 나머지 둘이 화음이래요. 완전체에 애정이 깊은가 봐요.</ko>
 			</text>
 			<emotion name="skeptical" asset="kpop_frame_skeptical">
-				<en time="0">He seems attached to the full group.</en>
+				<en time="4.2">He seems attached to the full group.</en>
 				<zh time="0">看来他挺舍不得这个完整阵容。</zh>
 				<ko time="0">완전체에 애정이 깊은가 봐요.</ko>
 			</emotion>
@@ -1727,7 +1727,7 @@
 				<ko>가전 101에 오신 걸 환영해요. Echo입니다. 절 찾아오시다니, 취향 좋으시네요. 한 표를 얻을 기회를 주세요.</ko>
 			</text>
 			<emotion name="smug" asset="kpop_echo_smug">
-				<en time="0">Excellent taste, coming over here.</en>
+				<en time="3.0">Excellent taste, coming over here.</en>
 				<zh time="0">来找我，很有品位。</zh>
 				<ko time="0">절 찾아오시다니, 취향 좋으시네요.</ko>
 			</emotion>
@@ -1800,7 +1800,7 @@
 				<ko>물론이죠. 이 모임이 얼마나 과감해질지 알 수 있겠네요. 신청곡에는 속마음이 담기거든요.</ko>
 			</text>
 			<emotion name="surprise" asset="kpop_echo_surprise">
-				<en time="0">Requests can get very personal.</en>
+				<en time="4.6">Requests can get very personal.</en>
 				<zh time="0">点歌有时很暴露内心。</zh>
 				<ko time="0">신청곡에는 속마음이 담기거든요.</ko>
 			</emotion>
@@ -1822,7 +1822,7 @@
 				<ko>틀어드리죠. 서로 숨겨둔 최애곡을 아는 것만큼 친해지기 쉬운 일도 없어요.</ko>
 			</text>
 			<emotion name="deadpan" asset="kpop_echo_deadpan">
-				<en time="0">Nothing brings a room together quite like discovering everyone's embarrassing favorite.</en>
+				<en time="1.2">Nothing brings a room together quite like discovering everyone's embarrassing favorite.</en>
 				<zh time="0">可太能拉近距离了。</zh>
 				<ko time="0">서로 숨겨둔 최애곡을 아는 것만큼 친해지기 쉬운 일도 없어요.</ko>
 			</emotion>
@@ -1844,7 +1844,7 @@
 				<ko>음질은 확실하게요. 제 자존심은 잠깐 쉬어야겠네요. 다들 즐거울 테니까요.</ko>
 			</text>
 			<emotion name="awkward" asset="kpop_echo_awkward">
-				<en time="0">My pride might need a quieter moment.</en>
+				<en time="1.5">My pride might need a quieter moment.</en>
 				<zh time="0">我的自尊可能要安静一会儿。</zh>
 				<ko time="0">제 자존심은 잠깐 쉬어야겠네요.</ko>
 			</emotion>
@@ -1866,7 +1866,7 @@
 				<ko>효과 좋죠. 한 곡 신청했는데 다들 자기 음악 취향을 고백해요. 참여도가 훌륭하죠.</ko>
 			</text>
 			<emotion name="quiet_satisfaction" asset="kpop_echo_quiet_satisfaction">
-				<en time="0">Lovely crowd participation.</en>
+				<en time="5.2">Lovely crowd participation.</en>
 				<zh time="0">现场参与感很好。</zh>
 				<ko time="0">참여도가 훌륭하죠.</ko>
 			</emotion>
@@ -1888,7 +1888,7 @@
 				<ko>좋은 선택이에요. 이 팬미팅에 잘 어울리는 엔딩을 들려드릴게요.</ko>
 			</text>
 			<emotion name="dj_confidence" asset="kpop_echo_dj_confidence">
-				<en time="0">I'll give this fan meeting a very good ending.</en>
+				<en time="1.6">I'll give this fan meeting a very good ending.</en>
 				<zh time="0">我会给这场见面会一个好听的结尾。</zh>
 				<ko time="0">이 팬미팅에 잘 어울리는 엔딩을 들려드릴게요.</ko>
 			</emotion>
@@ -1900,7 +1900,7 @@
 				<ko>접수했어요. 취향 좋은 이 방에서 비밀 지켜드리죠.</ko>
 			</text>
 			<emotion name="discreet_acknowledgment" asset="kpop_echo_discreet_acknowledgment">
-				<en time="0">Your secret is safe with this extremely tasteful room.</en>
+				<en time="1.3">Your secret is safe with this extremely tasteful room.</en>
 				<zh time="0">秘密就留在这个品位极佳的房间里。</zh>
 				<ko time="0">취향 좋은 이 방에서 비밀 지켜드리죠.</ko>
 			</emotion>
@@ -1951,7 +1951,7 @@
 				<ko>있었죠. 다들 그 한마디에 대해 충분히 이야기한 뒤에요. 여운이 아주 긴 한마디더군요.</ko>
 			</text>
 			<emotion name="deadpan" asset="kpop_echo_deadpan">
-				<en time="0">A very long two words.</en>
+				<en time="4.5">A very long two words.</en>
 				<zh time="0">那句问候，余韵真长。</zh>
 				<ko time="0">여운이 아주 긴 한마디더군요.</ko>
 			</emotion>
@@ -1973,7 +1973,7 @@
 				<ko>“취향 좋으시네요.” 다정하고 정확하죠. 둘 다 칭찬받고요.</ko>
 			</text>
 			<emotion name="smug" asset="kpop_echo_smug">
-				<en time="0">and conveniently about both of us.</en>
+				<en time="3.4">and conveniently about both of us.</en>
 				<zh time="0">顺便夸到我们两个。</zh>
 				<ko time="0">둘 다 칭찬받고요.</ko>
 			</emotion>
@@ -1995,7 +1995,7 @@
 				<ko>“취향 좋으시네요.” 고민 중이에요. 간결해서 뒤에 음악을 넉넉히 넣을 수 있죠.</ko>
 			</text>
 			<emotion name="considering" asset="kpop_echo_considering">
-				<en time="0">I've been considering it.</en>
+				<en time="1.5">I've been considering it.</en>
 				<zh time="0">我在考虑。</zh>
 				<ko time="0">고민 중이에요.</ko>
 			</emotion>
@@ -2034,7 +2034,7 @@
 				<ko>“괜찮네, 자기.” 그러겠죠. 그러면 전 한동안 그렇게 불러줬다고 좋아하고 있겠네요.</ko>
 			</text>
 			<emotion name="flattered" asset="kpop_echo_flattered">
-				<en time="0">Then I'd spend the next minute pleased she'd said it to me.</en>
+				<en time="3.4">Then I'd spend the next minute pleased she'd said it to me.</en>
 				<zh time="0">接下来一分钟，我会因为她这么叫我而开心。</zh>
 				<ko time="0">그러면 전 한동안 그렇게 불러줬다고 좋아하고 있겠네요.</ko>
 			</emotion>
@@ -2081,7 +2081,7 @@
 				<ko>가전 101에 잘 왔어요. Lux예요. 이 빛이 잘 어울리네요. 잠깐 이야기하면서 한 표를 얻을 기회를 주세요.</ko>
 			</text>
 			<emotion name="entrance" asset="kpop_lux_entrance">
-				<en time="0">Yes, that light suits you.</en>
+				<en time="3.6">Yes, that light suits you.</en>
 				<zh time="0">这光线挺适合你。</zh>
 				<ko time="0">이 빛이 잘 어울리네요.</ko>
 			</emotion>
@@ -2103,7 +2103,7 @@
 				<ko>전 책 읽는 자리를 머물고 싶게 만들어요. 편안한 빛, 좋은 책, 그러다 한 장 더 읽게 되죠. 충성도 높은 관객이에요.</ko>
 			</text>
 			<emotion name="contentment" asset="kpop_lux_contentment">
-				<en time="0">suddenly someone wants to stay for another chapter.</en>
+				<en time="4.5">suddenly someone wants to stay for another chapter.</en>
 				<zh time="0">突然就想再读一章。</zh>
 				<ko time="0">그러다 한 장 더 읽게 되죠.</ko>
 			</emotion>
@@ -2142,7 +2142,7 @@
 				<ko>편안한 조명과 좋아하는 책이 있죠. 체중은 의자가 맡고, 분위기는 제가 맡아요.</ko>
 			</text>
 			<emotion name="deadpan" asset="kpop_lux_deadpan">
-				<en time="0">I set the mood.</en>
+				<en time="4.6">I set the mood.</en>
 				<zh time="0">我负责气氛。</zh>
 				<ko time="0">분위기는 제가 맡아요.</ko>
 			</emotion>
@@ -2220,7 +2220,7 @@
 				<ko>물론이죠. 한 페이지씩 넘어가는 조용한 박수. 저한테 아주 잘 어울려요.</ko>
 			</text>
 			<emotion name="cool_spotlight" asset="kpop_lux_cool_spotlight">
-				<en time="0">Quiet applause, one page at a time. It suits me beautifully.</en>
+				<en time="1.2">Quiet applause, one page at a time. It suits me beautifully.</en>
 				<zh time="0">安静的掌声，一页一页翻。很适合我。</zh>
 				<ko time="0">한 페이지씩 넘어가는 조용한 박수. 저한테 아주 잘 어울려요.</ko>
 			</emotion>
@@ -2242,7 +2242,7 @@
 				<ko>고마워요. 좋아하는 책을 가져오세요. 좋은 저녁 보내봐요.</ko>
 			</text>
 			<emotion name="warm_invitation" asset="kpop_lux_warm_invitation">
-				<en time="0">Let's make a lovely evening of it.</en>
+				<en time="2.8">Let's make a lovely evening of it.</en>
 				<zh time="0">我们好好过个晚上。</zh>
 				<ko time="0">좋은 저녁 보내봐요.</ko>
 			</emotion>
@@ -2312,7 +2312,7 @@
 				<ko>마음에 드는 걸 고를 때까지요. Secret은 횟수를 세고, 전 안목이라고 부르죠.</ko>
 			</text>
 			<emotion name="deadpan" asset="kpop_lux_deadpan">
-				<en time="0">I'd call it having standards.</en>
+				<en time="3.0">I'd call it having standards.</en>
 				<zh time="0">我会说这是有标准。</zh>
 				<ko time="0">전 안목이라고 부르죠.</ko>
 			</emotion>
@@ -2351,7 +2351,7 @@
 				<ko>그렇죠. 그 친구는 영상을 보관하고, 전 안목 있게 고르죠. 결국은 골라요.</ko>
 			</text>
 			<emotion name="eye_roll" asset="kpop_lux_eye_roll">
-				<en time="0">Eventually.</en>
+				<en time="4.5">Eventually.</en>
 				<zh time="0">最后总能选出来。</zh>
 				<ko time="0">결국은 골라요.</ko>
 			</emotion>
@@ -2373,7 +2373,7 @@
 				<ko>들어는 보죠. 다른 의견도 쓸모 있어요. 제 의견이랑 같을 때 특히요.</ko>
 			</text>
 			<emotion name="deadpan" asset="kpop_lux_deadpan">
-				<en time="0">Particularly once I've agreed with it.</en>
+				<en time="3.4">Particularly once I've agreed with it.</en>
 				<zh time="0">尤其是我也同意的时候。</zh>
 				<ko time="0">제 의견이랑 같을 때 특히요.</ko>
 			</emotion>
@@ -2415,7 +2415,7 @@
 				<ko>후우! 가전 101! 저 Gale이에요! 진짜 팬이다! 안녕하세요! 그 한 표, 제가 받을 기회를 주세요!</ko>
 			</text>
 			<emotion name="joy" asset="kpop_gale_joy">
-				<en time="0">An actual fan! Hi!</en>
+				<en time="3.3">An actual fan! Hi!</en>
 				<zh time="0">真的有粉丝！你好呀！</zh>
 				<ko time="0">진짜 팬이다! 안녕하세요!</ko>
 			</emotion>
@@ -2437,7 +2437,7 @@
 				<ko>덥고 답답한 오후에 바람을 보내요! 소파에 기대 있다 바람이 닿으면 “아, 좋다~” 하잖아요. 최고의 후기! 전 그 소리가 정말 좋아요!</ko>
 			</text>
 			<emotion name="joy" asset="kpop_gale_joy">
-				<en time="0">BEST review.</en>
+				<en time="6.8">BEST review.</en>
 				<zh time="0">最佳好评！</zh>
 				<ko time="0">최고의 후기!</ko>
 			</emotion>
@@ -2459,7 +2459,7 @@
 				<ko>맞아요! 사람도 행복하고 바람도 좋고! 저까지 신나서 다들 그 행복한 소리를 들었으면 좋겠어요!</ko>
 			</text>
 			<emotion name="party" asset="kpop_gale_party">
-				<en time="0">Then I get excited and want everybody to hear the happy person.</en>
+				<en time="3.4">Then I get excited and want everybody to hear the happy person.</en>
 				<zh time="0">我一激动，就想让大家都听听这个开心的人！</zh>
 				<ko time="0">저까지 신나서 다들 그 행복한 소리를 들었으면 좋겠어요!</ko>
 			</emotion>
@@ -2481,7 +2481,7 @@
 				<ko>정말 좋아요! 사람도 행복하고 바람도 좋고! 얼마나 편한지 다들 들었으면 좋겠어요!</ko>
 			</text>
 			<emotion name="party" asset="kpop_gale_party">
-				<en time="0">I want everybody to hear how comfortable they sound!</en>
+				<en time="4.2">I want everybody to hear how comfortable they sound!</en>
 				<zh time="0">想让大家都听见他有多舒服！</zh>
 				<ko time="0">얼마나 편한지 다들 들었으면 좋겠어요!</ko>
 			</emotion>
@@ -2520,7 +2520,7 @@
 				<ko>물론이죠! 좋은 바람, 편한 소파. 조용히 좋아할게요. 작은 후우로 응원하면서요.</ko>
 			</text>
 			<emotion name="quiet_encouragement" asset="kpop_gale_quiet_encouragement">
-				<en time="0">A little whooo, for encouragement.</en>
+				<en time="5.6">A little whooo, for encouragement.</en>
 				<zh time="0">小小呼一声，表示鼓励。</zh>
 				<ko time="0">작은 후우로 응원하면서요.</ko>
 			</emotion>
@@ -2542,7 +2542,7 @@
 				<ko>후우~ 보세요, 살살 했죠? 편안한 바람, 아주 절제된 스타. 저 너무 잘하고 있어요!</ko>
 			</text>
 			<emotion name="joy" asset="kpop_gale_joy">
-				<en time="0">I'm doing so well!</en>
+				<en time="7.0">I'm doing so well!</en>
 				<zh time="0">我表现太好了！</zh>
 				<ko time="0">저 너무 잘하고 있어요!</ko>
 			</emotion>
@@ -2598,7 +2598,7 @@
 				<ko>좋아요! 전 여기 있을게요. 후우! 편안한 버전의 후우.</ko>
 			</text>
 			<emotion name="cozy_cheer" asset="kpop_gale_cozy_cheer">
-				<en time="0">WHOOO. A comfortable whooo.</en>
+				<en time="2.8">WHOOO. A comfortable whooo.</en>
 				<zh time="0">呼呼，舒服版的呼呼。</zh>
 				<ko time="0">후우! 편안한 버전의 후우.</ko>
 			</emotion>
@@ -2610,7 +2610,7 @@
 				<ko>라디오 Croon이요! 팬들한테 두 마디만 하겠댔어요. 전 아직 두 번째를 기다려요. 첫마디의 어린 시절까지 다 들었거든요.</ko>
 			</text>
 			<emotion name="surprise" asset="kpop_gale_surprise">
-				<en time="0">He's giving word one a whole childhood.</en>
+				<en time="6.0">He's giving word one a whole childhood.</en>
 				<zh time="0">他已经把第一句的童年都介绍完了。</zh>
 				<ko time="0">첫마디의 어린 시절까지 다 들었거든요.</ko>
 			</emotion>
@@ -2700,7 +2700,7 @@
 				<ko>돌아오면 늘 반가워해 줘요. 앞부분이랑 중간이랑 또 다른 중간을 놓쳐도요.</ko>
 			</text>
 			<emotion name="dizzy" asset="kpop_gale_dizzy">
-				<en time="0">Or another middle.</en>
+				<en time="4.0">Or another middle.</en>
 				<zh time="0">还有另一个中间。</zh>
 				<ko time="0">또 다른 중간을 놓쳐도요.</ko>
 			</emotion>
@@ -2722,7 +2722,7 @@
 				<ko>“Croon! 안녕!” 그러고는 이야기가 좋았다고 말하고 싶어져요. 앗, 저도 옮았나 봐요.</ko>
 			</text>
 			<emotion name="touched" asset="kpop_gale_touched">
-				<en time="0">Oops. He's rubbing off on me.</en>
+				<en time="4.2">Oops. He's rubbing off on me.</en>
 				<zh time="0">哎呀，被他传染了。</zh>
 				<ko time="0">앗, 저도 옮았나 봐요.</ko>
 			</emotion>
@@ -2769,7 +2769,7 @@
 				<ko>가전 101. Secret입니다. 카메라도 팬은 생깁니다. 한 표를 얻을 기회를 주세요.</ko>
 			</text>
 			<emotion name="smug" asset="kpop_secret_smug">
-				<en time="0">Yes, a camera can have fans.</en>
+				<en time="2.8">Yes, a camera can have fans.</en>
 				<zh time="0">摄像头当然也能有粉丝。</zh>
 				<ko time="0">카메라도 팬은 생깁니다.</ko>
 			</emotion>
@@ -2791,7 +2791,7 @@
 				<ko>제 시야에서 저장된 영상으로 있었던 일을 다시 확인하게 해드려요. 열쇠는 없고 “분명 여기 뒀는데”가 다섯 번째 공연 중일 때 유용하죠.</ko>
 			</text>
 			<emotion name="repeated_excuse" asset="kpop_secret_repeated_excuse">
-				<en time="0">'I'm sure I put them here' reaches its fifth performance.</en>
+				<en time="5.7">'I'm sure I put them here' reaches its fifth performance.</en>
 				<zh time="0">“我肯定放这儿了”已经重复第五遍的时候。</zh>
 				<ko time="0">“분명 여기 뒀는데”가 다섯 번째 공연 중일 때</ko>
 			</emotion>
@@ -2847,7 +2847,7 @@
 				<ko>그렇죠. 온 방을 뒤질 필요가 줄어요. 의자엔 방문객이 생기고, 전 잠깐 감사받고요.</ko>
 			</text>
 			<emotion name="joy" asset="kpop_secret_joy">
-				<en time="0">I get a brief moment of appreciation.</en>
+				<en time="4.7">I get a brief moment of appreciation.</en>
 				<zh time="0">我也能短暂地被感谢一下。</zh>
 				<ko time="0">전 잠깐 감사받고요.</ko>
 			</emotion>
@@ -2869,7 +2869,7 @@
 				<ko>보통 “아, 저기!” 하고 맞는 곳을 찾아가죠. 수상 소감이 짧지만 받아들이겠습니다.</ko>
 			</text>
 			<emotion name="joy" asset="kpop_secret_joy">
-				<en time="0">A very short acceptance speech, but I'll take it.</en>
+				<en time="4.1">A very short acceptance speech, but I'll take it.</en>
 				<zh time="0">获奖感言很短，我也接受。</zh>
 				<ko time="0">수상 소감이 짧지만 받아들이겠습니다.</ko>
 			</emotion>
@@ -2891,7 +2891,7 @@
 				<ko>도움이 되면 좋죠. 칭찬도 조금 받으면 더 좋고요. 안도의 시선은 주로 의자가 받거든요.</ko>
 			</text>
 			<emotion name="smug" asset="kpop_secret_smug">
-				<en time="0">A little credit would be lovely.</en>
+				<en time="1.7">A little credit would be lovely.</en>
 				<zh time="0">顺便得到点表扬就更好了。</zh>
 				<ko time="0">칭찬도 조금 받으면 더 좋고요.</ko>
 			</emotion>
@@ -2961,7 +2961,7 @@
 				<ko>조명, 그다음 분위기, 그 분위기에 다른 조명이 필요할지. 전 제자리에서 많은 일을 겪죠.</ko>
 			</text>
 			<emotion name="light_fatigue" asset="kpop_secret_light_fatigue">
-				<en time="0">We have covered some ground from this fixed position.</en>
+				<en time="6.0">We have covered some ground from this fixed position.</en>
 				<zh time="0">我在原地，经历了很多。</zh>
 				<ko time="0">전 제자리에서 많은 일을 겪죠.</ko>
 			</emotion>
@@ -2983,7 +2983,7 @@
 				<ko>위치는 고정인데 인내심은 조명 선택지를 두루 여행 중이에요.</ko>
 			</text>
 			<emotion name="skeptical" asset="kpop_secret_skeptical">
-				<en time="0">My patience is getting a scenic tour of her lighting options.</en>
+				<en time="2.2">My patience is getting a scenic tour of her lighting options.</en>
 				<zh time="0">耐心倒是把她的灯光选项逛了个遍。</zh>
 				<ko time="0">인내심은 조명 선택지를 두루 여행 중이에요.</ko>
 			</emotion>
@@ -3005,7 +3005,7 @@
 				<ko>네. 얄미울 만큼요. “거봐요” 한마디에 평생 서둘러본 적 없는 자신감이 있어요.</ko>
 			</text>
 			<emotion name="skeptical" asset="kpop_secret_skeptical">
-				<en time="0">Annoyingly good.</en>
+				<en time="1.2">Annoyingly good.</en>
 				<zh time="0">好看得让人有点气。</zh>
 				<ko time="0">얄미울 만큼요.</ko>
 			</emotion>
@@ -3044,7 +3044,7 @@
 				<ko>했어요. 짧게요. 벌써 팬 페이지에 추천사로 쓸 생각이더군요.</ko>
 			</text>
 			<emotion name="deadpan" asset="kpop_secret_deadpan">
-				<en time="0">She's treating it as a quote for her fan page.</en>
+				<en time="2.3">She's treating it as a quote for her fan page.</en>
 				<zh time="0">她已经准备把它放进粉丝页当推荐语。</zh>
 				<ko time="0">벌써 팬 페이지에 추천사로 쓸 생각이더군요.</ko>
 			</emotion>
@@ -3066,7 +3066,7 @@
 				<ko>칭찬받을 만했어요. 전 짧게 말했는데 아주 오래 활용하네요.</ko>
 			</text>
 			<emotion name="deadpan" asset="kpop_secret_deadpan">
-				<en time="0">I kept it short. She's already getting plenty of mileage out of it.</en>
+				<en time="1.5">I kept it short. She's already getting plenty of mileage out of it.</en>
 				<zh time="0">我说得很短，她已经用了很久。</zh>
 				<ko time="0">전 짧게 말했는데 아주 오래 활용하네요.</ko>
 			</emotion>
@@ -3088,7 +3088,7 @@
 				<ko>그 순간도 예쁜 조명으로 남기고 싶어 할 거예요. 시간을 조금 주세요.</ko>
 			</text>
 			<emotion name="eye_roll" asset="kpop_secret_eye_roll">
-				<en time="0">Allow some time.</en>
+				<en time="2.8">Allow some time.</en>
 				<zh time="0">留点时间。</zh>
 				<ko time="0">시간을 조금 주세요.</ko>
 			</emotion>

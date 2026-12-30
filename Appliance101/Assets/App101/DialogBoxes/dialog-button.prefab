@@ -303,7 +303,7 @@ BoxCollider:
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 0.24, y: 0.03, z: 0.07}
-  m_Center: {x: 0, y: -0.002, z: 0}
+  m_Center: {x: 0, y: -0.005, z: 0}
 --- !u!4 &4167026830571875805 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -9166511701699535733, guid: 1fe7e3dcc7ce20047a9800d564cf3c2f, type: 3}

@@ -378,7 +378,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_fontSize
-      value: 34.35
+      value: 34.3
       objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
@@ -899,7 +899,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_fontSize
-      value: 34.35
+      value: 34.3
       objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
@@ -1031,7 +1031,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_fontSize
-      value: 34.35
+      value: 34.3
       objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
@@ -1246,9 +1246,7 @@ MonoBehaviour:
   Languages:
   - en
   - ko
-  FontAssets:
-  - {fileID: 11400000, guid: 93336360c078d6f4dbb3a6c6689fb405, type: 2}
-  - {fileID: 11400000, guid: 7c416553d33a94244ac57cfb5301b77c, type: 2}
+  CharacterListFolder: Assets\App101\Dialogs\
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -1447,6 +1445,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fingertip
       objectReference: {fileID: 0}
+    - target: {fileID: 392660549605112903, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.07976
@@ -1559,7 +1561,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_fontSize
-      value: 34.35
+      value: 34.3
       objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
@@ -1945,7 +1947,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_fontSize
-      value: 34.35
+      value: 34.3
       objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
@@ -2046,7 +2048,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_fontSize
-      value: 34.35
+      value: 34.3
       objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
@@ -2306,7 +2308,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_fontSize
-      value: 34.35
+      value: 34.3
       objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
@@ -2952,7 +2954,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_fontSize
-      value: 34.35
+      value: 34.3
       objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
@@ -3560,7 +3562,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_fontSize
-      value: 34.35
+      value: 34.3
       objectReference: {fileID: 0}
     - target: {fileID: 7230923090505196188, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_fontSize

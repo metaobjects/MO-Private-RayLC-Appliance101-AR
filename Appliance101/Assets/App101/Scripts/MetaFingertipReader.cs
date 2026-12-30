@@ -29,9 +29,19 @@ public class MetaFingertipReader : MonoBehaviour
             
             foreach(var bone in ovrSkeleton.Bones)
             {
-                if (collider.bounds.Contains(bone.Transform.position))
+                switch (bone.Id)
                 {
-                    return c;
+                    case OVRSkeleton.BoneId.XRHand_IndexTip:
+                    case OVRSkeleton.BoneId.XRHand_LittleTip:
+                    case OVRSkeleton.BoneId.XRHand_MiddleTip:
+                    case OVRSkeleton.BoneId.XRHand_RingTip:
+                    case OVRSkeleton.BoneId.XRHand_ThumbTip:
+                        // if (Random.Range(0, 10) == 0) DebugObject.position = bone.Transform.position;
+                        if (collider.bounds.Contains(bone.Transform.position))
+                        {
+                            return c;
+                        }
+                        break;
                 }
             }
         }
