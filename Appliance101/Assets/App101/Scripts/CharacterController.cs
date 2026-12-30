@@ -15,6 +15,9 @@ public class CharacterController : MonoBehaviour
 
     public CharacterSpriteController CharacterSprite;
 
+    public Transform DialogOffset;
+    public Transform SpriteOffset;
+
     public BoxSize MainDialog;
     public ButtonInteractor ButtonStart;
     public ButtonInteractor Button1;
@@ -44,6 +47,10 @@ public class CharacterController : MonoBehaviour
     private float ButtonStartHeight;
     private float ButtonWidth;
     private float ButtonHeight;
+
+    private Vector3 DialogOffsetPosition;
+    private Vector3 DialogOffsetRotation;
+    private Vector3 SpriteOffsetPosition;
 
     private bool Init;
 
@@ -90,6 +97,10 @@ public class CharacterController : MonoBehaviour
         ButtonStartHeight = ButtonStart.Button.Height;
         ButtonWidth = Button1.Button.Width;
         ButtonHeight = Button1.Button.Height;
+
+        DialogOffsetPosition = DialogOffset.localPosition;
+        DialogOffsetRotation = DialogOffset.localEulerAngles;
+        SpriteOffsetPosition = SpriteOffset.localPosition;
     }
 
     // Update is called once per frame
@@ -381,6 +392,10 @@ public class CharacterController : MonoBehaviour
 
         this.transform.position = qrPosition.position;
         this.transform.rotation = qrPosition.rotation;
+
+        DialogOffset.localPosition = DialogOffsetPosition + offsetDialog;
+        DialogOffset.localEulerAngles = DialogOffsetRotation + rotateDialog;
+        SpriteOffset.localPosition = SpriteOffsetPosition + offsetSprite;
 
         StartCoroutine(Appear());
     }

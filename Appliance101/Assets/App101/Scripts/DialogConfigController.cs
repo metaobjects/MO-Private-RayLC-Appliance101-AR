@@ -23,6 +23,8 @@ public class DialogConfigController : MonoBehaviour
 
     private bool IsInit;
 
+    private CharacterGraphics CharacterGraphics;
+    private HashSet<string> CharacterGraphicsTested;
 
     public class Dialogs
     {
@@ -80,6 +82,11 @@ public class DialogConfigController : MonoBehaviour
         if (IsInit) return;
         IsInit = true;
 
+#if UNITY_EDITOR
+        CharacterGraphics = FindAnyObjectByType<CharacterGraphics>();
+        CharacterGraphicsTested = new HashSet<string>();
+#endif
+
         CharacterList = new Dictionary<string, HashSet<char>>();
         foreach(var lang in Languages)
         {
@@ -109,6 +116,8 @@ public class DialogConfigController : MonoBehaviour
 
             AllCharacters.Add(dialogs.CharacterID, dialogs);
 
+            CheckGraphic(dialogs.CharacterIdleAsset);
+
             var dialogNodes = dialogsNode.SelectNodes("dialog");
             foreach (XmlNode dialogNode in dialogNodes)
             {
@@ -136,6 +145,8 @@ public class DialogConfigController : MonoBehaviour
                         Triggers = new Dictionary<string, EmotionTrigger>()
                     };
                     dialog.Emotions.Add(emotion);
+
+                    CheckGraphic(emotion.EmotionAsset);
 
                     foreach (var lang in Languages)
                     {
@@ -216,5 +227,14 @@ public class DialogConfigController : MonoBehaviour
     {
         Init();
         return AllCharacters[characterID];
+    }
+
+    private void CheckGraphic(string graphicName)
+    {
+#if UNITY_EDITOR
+        if (CharacterGraphicsTested.Contains(graphicName)) return;
+        CharacterGraphicsTested.Add(graphicName);
+        CharacterGraphics.GetVideo(graphicName); 
+#endif
     }
 }

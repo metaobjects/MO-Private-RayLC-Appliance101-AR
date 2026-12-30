@@ -349,7 +349,7 @@
 			</emotion>
 		</dialog>
 	</dialogs>
-	<dialogs id="refrigerator" name="Chill" asset="chill" idle="" start="refrigerator.greeting">
+	<dialogs id="refrigerator" name="Chill" asset="chill" idle="kpop_chill_minimax_idle" start="refrigerator.greeting">
 		<dialog id="refrigerator.greeting">
 			<start>
 				<en>Talk to Chill</en>
@@ -688,7 +688,7 @@
 			</emotion>
 		</dialog>
 	</dialogs>
-	<dialogs id="microwave" name="Ding" asset="ding" idle="" start="microwave.greeting">
+	<dialogs id="microwave" name="Ding" asset="ding" idle="kpop_ding_minimax_idle" start="microwave.greeting">
 		<dialog id="microwave.greeting">
 			<start>
 				<en>Talk to Ding</en>
@@ -1027,7 +1027,7 @@
 			</text>
 		</dialog>
 	</dialogs>
-	<dialogs id="radio" name="Croon" asset="croon" idle="" start="radio.greeting">
+	<dialogs id="radio" name="Croon" asset="croon" idle="kpop_croon_minimax_idle" start="radio.greeting">
 		<dialog id="radio.greeting">
 			<start>
 				<en>Talk to Croon</en>
@@ -1371,7 +1371,7 @@
 			</emotion>
 		</dialog>
 	</dialogs>
-	<dialogs id="monitor" name="Frame" asset="frame" idle="" start="monitor.greeting">
+	<dialogs id="monitor" name="Frame" asset="frame" idle="kpop_frame_minimax_idle" start="monitor.greeting">
 		<dialog id="monitor.greeting">
 			<start>
 				<en>Talk to Frame</en>
@@ -1715,7 +1715,7 @@
 			</text>
 		</dialog>
 	</dialogs>
-	<dialogs id="homepod" name="Echo" asset="echo" idle="" start="homepod.greeting">
+	<dialogs id="homepod" name="Echo" asset="echo" idle="kpop_echo_layered_idle" start="homepod.greeting">
 		<dialog id="homepod.greeting">
 			<start>
 				<en>Talk to Echo</en>
@@ -2069,7 +2069,7 @@
 			</text>
 		</dialog>
 	</dialogs>
-	<dialogs id="smart_lamp" name="Lux" asset="lux" idle="" start="smart_lamp.greeting">
+	<dialogs id="smart_lamp" name="Lux" asset="lux" idle="kpop_lux_layered_idle" start="smart_lamp.greeting">
 		<dialog id="smart_lamp.greeting">
 			<start>
 				<en>Talk to Lux</en>
@@ -2403,7 +2403,7 @@
 			</text>
 		</dialog>
 	</dialogs>
-	<dialogs id="fan" name="Gale" asset="gale" idle="" start="fan.greeting">
+	<dialogs id="fan" name="Gale" asset="gale" idle="kpop_gale_minimax_idle" start="fan.greeting">
 		<dialog id="fan.greeting">
 			<start>
 				<en>Talk to Gale</en>
@@ -2757,7 +2757,7 @@
 			</emotion>
 		</dialog>
 	</dialogs>
-	<dialogs id="camera" name="Secret" asset="secret" idle="" start="camera.greeting">
+	<dialogs id="camera" name="Secret" asset="secret" idle="kpop_secret_minimax_idle" start="camera.greeting">
 		<dialog id="camera.greeting">
 			<start>
 				<en>Talk to Secret</en>

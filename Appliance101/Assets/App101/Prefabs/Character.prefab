@@ -358,6 +358,8 @@ MonoBehaviour:
   AnimationSpeed: 2
   DefaultTextSpeed: 0.01
   CharacterSprite: {fileID: 4777226684129139072}
+  DialogOffset: {fileID: 7356560895714589383}
+  SpriteOffset: {fileID: 7504673869975672548}
   MainDialog: {fileID: 926429819091551335}
   ButtonStart: {fileID: 7215603431324074176}
   Button1: {fileID: 3481675422499499434}
@@ -1009,7 +1011,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1064090262995602406, guid: 519ec9056e7cbe64b941ba736a7ce028, type: 3}
       propertyPath: m_fontSize
-      value: 34.35
+      value: 34.3
       objectReference: {fileID: 0}
     - target: {fileID: 1064090262995602406, guid: 519ec9056e7cbe64b941ba736a7ce028, type: 3}
       propertyPath: m_fontSizeMax

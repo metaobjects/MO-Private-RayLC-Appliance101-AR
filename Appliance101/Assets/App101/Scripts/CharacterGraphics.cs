@@ -27,6 +27,14 @@ public class CharacterGraphics : MonoBehaviour
             }
         }
 
+        if (!StillGraphicIndex.ContainsKey(name))
+        {
+#if UNITY_EDITOR
+            Debug.LogError($"{name} graphic not found");
+#endif
+            return null;
+        }
+
         return StillGraphicIndex[name];
     }
     public VideoClip GetVideo(string name)
@@ -38,6 +46,14 @@ public class CharacterGraphics : MonoBehaviour
             {
                 MotionGraphicIndex.Add(movie.name, movie);
             }
+        }
+
+        if (!MotionGraphicIndex.ContainsKey(name))
+        {
+#if UNITY_EDITOR
+            Debug.LogError($"{name} graphic not found");
+#endif
+            return null;
         }
 
         return MotionGraphicIndex[name];

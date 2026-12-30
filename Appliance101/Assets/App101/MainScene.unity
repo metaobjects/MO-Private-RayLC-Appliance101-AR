@@ -775,7 +775,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b8f4fed8c6d3c1e4f80fb6c39f077a80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QRCodeObjectPlacer
-  TestQrCode: http://test.com/#appliance;name=coffee_maker;pos=0,0,0;rot=0,0,0;spr=0,0,0
+  TestQrCode: '#appliance;name=monitor;p=0,0,0;r=0,0,0;s=0,0,0'
   UseTestQrCode: 0
 --- !u!4 &445627751
 Transform:
@@ -1070,6 +1070,72 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+--- !u!1001 &656758829
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1519408720}
+    m_Modifications:
+    - target: {fileID: 392660549605112903, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_Name
+      value: Fingertip
+      objectReference: {fileID: 0}
+    - target: {fileID: 392660549605112903, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.07976
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.27196
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.87514
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+--- !u!4 &656758830 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+  m_PrefabInstance: {fileID: 656758829}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &704979701
 GameObject:
   m_ObjectHideFlags: 0
@@ -2724,6 +2790,52 @@ Transform:
   m_Children: []
   m_Father: {fileID: 909439625}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1519408718
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1519408720}
+  - component: {fileID: 1519408719}
+  m_Layer: 0
+  m_Name: SceneSleepRestart
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1519408719
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519408718}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bde5613a2d035d94cbf6b011a76ee765, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SleepSceneRestart
+  HeadsetInactiveTime: 10
+--- !u!4 &1519408720
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519408718}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 656758830}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1688229504
 GameObject:
   m_ObjectHideFlags: 0
@@ -3613,6 +3725,7 @@ SceneRoots:
   - {fileID: 451130613}
   - {fileID: 445627751}
   - {fileID: 1474476054}
+  - {fileID: 1519408720}
   - {fileID: 5696390216111951515}
   - {fileID: 1264229347}
   - {fileID: 971757353}

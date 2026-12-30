@@ -71,13 +71,13 @@ public class QRCodeObjectPlacer : MonoBehaviour
                 case "name":
                     name = paramValue;
                     break;
-                case "pos":
+                case "p":
                     pos = ParseVector3(paramValue);
                     break;
-                case "rot":
+                case "r":
                     rot = ParseVector3(paramValue);
                     break;
-                case "spr":
+                case "s":
                     spr = ParseVector3(paramValue);
                     break;
             }
