@@ -202,6 +202,7 @@ public class CharacterController : MonoBehaviour
 
         var startDialog = CharacterData.DialogData[CharacterData.StartDialogID];
 
+        yield return null;
         ButtonStart.TextEn.SetText(startDialog.Start[Languages.En]);
         ButtonStart.TextKo.SetText(startDialog.Start[Languages.Ko]);
         yield return null;
@@ -261,6 +262,7 @@ public class CharacterController : MonoBehaviour
         var dialog = CharacterData.DialogData[CurrentDialogID];
         CurrentDialog = dialog;
 
+        yield return null;
         MainTextEn.SetText(dialog.Text[Languages.En]);
         MainTextKo.SetText(dialog.Text[Languages.Ko]);
         yield return null;
@@ -309,6 +311,8 @@ public class CharacterController : MonoBehaviour
                 var textEn = buttonTextsEn[c];
                 var textKo = buttonTextsKo[c];
                 var choice = dialog.Choices[c];
+
+                yield return null;
                 textEn.SetText(choice.Text[Languages.En]);
                 textKo.SetText(choice.Text[Languages.Ko]);
                 yield return null;

@@ -2,6 +2,8 @@ using Assets.App101.Scripts.Shared;
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.IO;
+using System.Linq;
 using System.Xml;
 using TMPro;
 using UnityEngine;
@@ -13,9 +15,11 @@ public class DialogConfigController : MonoBehaviour
 
     public string[] Languages;
 
-    public TMP_FontAsset[] FontAssets;
+    public string CharacterListFolder = @"Assets\App101\Dialogs\";
 
     private Dictionary<string, Dialogs> AllCharacters;
+
+    private Dictionary<string, HashSet<char>> CharacterList;
 
     private bool IsInit;
 
@@ -75,6 +79,12 @@ public class DialogConfigController : MonoBehaviour
     {
         if (IsInit) return;
         IsInit = true;
+
+        CharacterList = new Dictionary<string, HashSet<char>>();
+        foreach(var lang in Languages)
+        {
+            CharacterList.Add(lang, new HashSet<char>());
+        }
 
         AllCharacters = new Dictionary<string, Dialogs>();
 
@@ -164,6 +174,15 @@ public class DialogConfigController : MonoBehaviour
                 }
             }
         }
+
+#if UNITY_EDITOR
+        foreach(var chars in CharacterList)
+        {
+            var filename = Path.Combine(CharacterListFolder, chars.Key + ".txt");
+            Debug.Log("Created file " + filename);
+            File.WriteAllText(filename, string.Join("", chars.Value));
+        }
+#endif
     }
 
     private void ReadLanguageNodes(IDictionary<string, string> dictionary, XmlNode containingNode, string tagName)
@@ -181,8 +200,15 @@ public class DialogConfigController : MonoBehaviour
         {
             var lang = Languages[l];
             var langNode = parentNode.SelectSingleNode(lang);
-            dictionary.Add(lang, langNode.InnerText);
-            // FontAssets[l].TryAddCharacters(langNode.InnerText);
+            var txt = langNode.InnerText;
+            dictionary.Add(lang, txt);
+#if UNITY_EDITOR
+            var hs = CharacterList[lang];
+            foreach(var c in txt)
+            {
+                if (!hs.Contains(c)) hs.Add(c);
+            }
+#endif
         }
     }
 
