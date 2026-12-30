@@ -1,4 +1,5 @@
 using Assets.App101.Scripts.Shared;
+using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -49,6 +50,8 @@ public class CharacterController : MonoBehaviour
     private float ButtonWidth;
     private float ButtonHeight;
 
+    private bool Init;
+
     private enum States
     {
         Waiting,
@@ -62,6 +65,9 @@ public class CharacterController : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        if (Init) return;
+        Init = true;
+
         DialogConfigController = FindAnyObjectByType<DialogConfigController>();
         AudioClips = FindAnyObjectByType<AudioClips>();
         CharacterGraphics = FindAnyObjectByType<CharacterGraphics>();
@@ -317,5 +323,16 @@ public class CharacterController : MonoBehaviour
         }
 
         StartCoroutine(ShowCurrentDialog());
+    }
+
+    public void QrCode(Transform qrPosition, Vector3 offsetDialog, Vector3 rotateDialog, Vector3 offsetSprite)
+    {
+        if (State != States.Waiting) return;
+        Start();
+
+        this.transform.position = qrPosition.position;
+        this.transform.rotation = qrPosition.rotation;
+
+        StartCoroutine(Appear());
     }
 }
