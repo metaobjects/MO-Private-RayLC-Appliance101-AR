@@ -359,17 +359,11 @@ MonoBehaviour:
   DefaultTextSpeed: 0.01
   CharacterSprite: {fileID: 4777226684129139072}
   MainDialog: {fileID: 926429819091551335}
-  ButtonStart: {fileID: 1075467975324555429}
-  Button1: {fileID: 6530017296480761295}
-  Button2: {fileID: 2188011332525900429}
+  ButtonStart: {fileID: 7215603431324074176}
+  Button1: {fileID: 3481675422499499434}
+  Button2: {fileID: 8400143274837433064}
   MainTextEn: {fileID: 7870434090106863539}
   MainTextKo: {fileID: 1867105212619888402}
-  ButtonStartTextEn: {fileID: 2058592088577940712}
-  ButtonStartTextKo: {fileID: 3196183287914538093}
-  Button1TextEn: {fileID: 5251772037633749378}
-  Button1TextKo: {fileID: 8658314916380051719}
-  Button2TextEn: {fileID: 873735999709316800}
-  Button2TextKo: {fileID: 4389508932600905285}
 --- !u!1 &6677071064951374465
 GameObject:
   m_ObjectHideFlags: 0
@@ -647,44 +641,22 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
+--- !u!114 &3481675422499499434 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3490509386056284028, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
+  m_PrefabInstance: {fileID: 9467424668080854}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3100f80274357ce48b4c4e50d80e87e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonInteractor
 --- !u!4 &4518615728831908971 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4509505662765733565, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
   m_PrefabInstance: {fileID: 9467424668080854}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &5251772037633749378 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5243219406774496084, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
-  m_PrefabInstance: {fileID: 9467424668080854}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc68e3c9d4c75df4d85d2a0344c61219, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TextRenderController
---- !u!114 &6530017296480761295 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6538921753335508761, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
-  m_PrefabInstance: {fileID: 9467424668080854}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ddb0b6b91ebcdcf459eaa6ccc0385167, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BoxSize
---- !u!114 &8658314916380051719 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8649480947983176657, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
-  m_PrefabInstance: {fileID: 9467424668080854}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc68e3c9d4c75df4d85d2a0344c61219, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TextRenderController
 --- !u!1001 &4963962974782844308
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -746,39 +718,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
---- !u!114 &873735999709316800 stripped
+--- !u!114 &8400143274837433064 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5243219406774496084, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
+  m_CorrespondingSourceObject: {fileID: 3490509386056284028, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
   m_PrefabInstance: {fileID: 4963962974782844308}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc68e3c9d4c75df4d85d2a0344c61219, type: 3}
+  m_Script: {fileID: 11500000, guid: 3100f80274357ce48b4c4e50d80e87e0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TextRenderController
---- !u!114 &2188011332525900429 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6538921753335508761, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
-  m_PrefabInstance: {fileID: 4963962974782844308}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ddb0b6b91ebcdcf459eaa6ccc0385167, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BoxSize
---- !u!114 &4389508932600905285 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8649480947983176657, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
-  m_PrefabInstance: {fileID: 4963962974782844308}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc68e3c9d4c75df4d85d2a0344c61219, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TextRenderController
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonInteractor
 --- !u!4 &8824646808683477801 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4509505662765733565, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
@@ -1025,39 +975,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
---- !u!114 &1075467975324555429 stripped
+--- !u!114 &7215603431324074176 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6538921753335508761, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
+  m_CorrespondingSourceObject: {fileID: 3490509386056284028, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
   m_PrefabInstance: {fileID: 6075987963184183228}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ddb0b6b91ebcdcf459eaa6ccc0385167, type: 3}
+  m_Script: {fileID: 11500000, guid: 3100f80274357ce48b4c4e50d80e87e0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BoxSize
---- !u!114 &2058592088577940712 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5243219406774496084, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
-  m_PrefabInstance: {fileID: 6075987963184183228}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc68e3c9d4c75df4d85d2a0344c61219, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TextRenderController
---- !u!114 &3196183287914538093 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8649480947983176657, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}
-  m_PrefabInstance: {fileID: 6075987963184183228}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc68e3c9d4c75df4d85d2a0344c61219, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TextRenderController
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonInteractor
 --- !u!4 &7694054022149824769 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4509505662765733565, guid: 61a6d27f6b79f044b91233a7eb64ae10, type: 3}

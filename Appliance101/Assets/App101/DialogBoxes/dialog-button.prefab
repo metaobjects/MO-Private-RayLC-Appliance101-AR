@@ -80,7 +80,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -9166511701699535733, guid: 1fe7e3dcc7ce20047a9800d564cf3c2f, type: 3}
       propertyPath: m_LocalScale.y
-      value: 2
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1fe7e3dcc7ce20047a9800d564cf3c2f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -265,7 +265,7 @@ MonoBehaviour:
   MinHeight: 0.015
   _Width: 0.24
   _Height: 0.07
-  _Depth: 2
+  _Depth: 4
   _AlwaysUpdate: 0
 --- !u!114 &3490509386056284028
 MonoBehaviour:
@@ -279,6 +279,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3100f80274357ce48b4c4e50d80e87e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonInteractor
+  TextEn: {fileID: 5243219406774496084}
+  TextKo: {fileID: 8649480947983176657}
+  Button: {fileID: 6538921753335508761}
+  Collider: {fileID: 6766515993667621453}
 --- !u!65 &6766515993667621453
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -298,8 +302,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.24, y: 0.02, z: 0.07}
-  m_Center: {x: 0, y: -0.005, z: 0}
+  m_Size: {x: 0.24, y: 0.03, z: 0.07}
+  m_Center: {x: 0, y: -0.002, z: 0}
 --- !u!4 &4167026830571875805 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -9166511701699535733, guid: 1fe7e3dcc7ce20047a9800d564cf3c2f, type: 3}
@@ -418,7 +422,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2636149946567454826, guid: 519ec9056e7cbe64b941ba736a7ce028, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0.0069
+      value: 0.015
       objectReference: {fileID: 0}
     - target: {fileID: 2636149946567454826, guid: 519ec9056e7cbe64b941ba736a7ce028, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -566,7 +570,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2636149946567454826, guid: 519ec9056e7cbe64b941ba736a7ce028, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0.0069
+      value: 0.015
       objectReference: {fileID: 0}
     - target: {fileID: 2636149946567454826, guid: 519ec9056e7cbe64b941ba736a7ce028, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x

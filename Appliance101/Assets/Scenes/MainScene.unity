@@ -364,13 +364,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2349558121411859934, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
+      objectReference: {fileID: 0}
     - target: {fileID: 3261471459313920024, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_Name
       value: Character fan
       objectReference: {fileID: 0}
+    - target: {fileID: 3470861836932894710, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 34.35
+      objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
       value: smart_lamp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7230923090505196188, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -869,13 +885,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2349558121411859934, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
+      objectReference: {fileID: 0}
     - target: {fileID: 3261471459313920024, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_Name
       value: Character homepod
       objectReference: {fileID: 0}
+    - target: {fileID: 3470861836932894710, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 34.35
+      objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
       value: homepod
+      objectReference: {fileID: 0}
+    - target: {fileID: 7230923090505196188, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -985,13 +1017,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2349558121411859934, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
+      objectReference: {fileID: 0}
     - target: {fileID: 3261471459313920024, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_Name
       value: Character smart_lamp
       objectReference: {fileID: 0}
+    - target: {fileID: 3470861836932894710, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 34.35
+      objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
       value: smart_lamp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7230923090505196188, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1198,6 +1246,9 @@ MonoBehaviour:
   Languages:
   - en
   - ko
+  FontAssets:
+  - {fileID: 11400000, guid: 93336360c078d6f4dbb3a6c6689fb405, type: 2}
+  - {fileID: 11400000, guid: 7c416553d33a94244ac57cfb5301b77c, type: 2}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -1384,6 +1435,68 @@ Transform:
   - {fileID: 1512433106}
   m_Father: {fileID: 410599876}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &940351051
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1474476054}
+    m_Modifications:
+    - target: {fileID: 392660549605112903, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_Name
+      value: Fingertip
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.07976
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.27196
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.87514
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+--- !u!4 &940351052 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
+  m_PrefabInstance: {fileID: 940351051}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &971757353
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1432,13 +1545,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2349558121411859934, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
+      objectReference: {fileID: 0}
     - target: {fileID: 3261471459313920024, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_Name
       value: Character microwave
       objectReference: {fileID: 0}
+    - target: {fileID: 3470861836932894710, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 34.35
+      objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
       value: microwave
+      objectReference: {fileID: 0}
+    - target: {fileID: 7230923090505196188, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1802,13 +1931,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2349558121411859934, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
+      objectReference: {fileID: 0}
     - target: {fileID: 3261471459313920024, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_Name
       value: Character camera
       objectReference: {fileID: 0}
+    - target: {fileID: 3470861836932894710, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 34.35
+      objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
       value: camera
+      objectReference: {fileID: 0}
+    - target: {fileID: 7230923090505196188, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1887,13 +2032,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2349558121411859934, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
+      objectReference: {fileID: 0}
     - target: {fileID: 3261471459313920024, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_Name
       value: Character refrigerator
       objectReference: {fileID: 0}
+    - target: {fileID: 3470861836932894710, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 34.35
+      objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
       value: refrigerator
+      objectReference: {fileID: 0}
+    - target: {fileID: 7230923090505196188, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2131,13 +2292,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2349558121411859934, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
+      objectReference: {fileID: 0}
     - target: {fileID: 3261471459313920024, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_Name
       value: Character monitor
       objectReference: {fileID: 0}
+    - target: {fileID: 3470861836932894710, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 34.35
+      objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
       value: monitor
+      objectReference: {fileID: 0}
+    - target: {fileID: 7230923090505196188, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2168,68 +2345,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
---- !u!1001 &1461781152
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1474476054}
-    m_Modifications:
-    - target: {fileID: 392660549605112903, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
-      propertyPath: m_Name
-      value: Fingertip
-      objectReference: {fileID: 0}
-    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
---- !u!4 &1461781153 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 5243871659995534626, guid: 11aa0cfd331ec204da43469b2d8b747a, type: 3}
-  m_PrefabInstance: {fileID: 1461781152}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1474476052
 GameObject:
   m_ObjectHideFlags: 0
@@ -2263,6 +2378,7 @@ MonoBehaviour:
   ovrSkeletonLeft: {fileID: 156220609}
   ovrHandRight: {fileID: 1849593754}
   ovrSkeletonRight: {fileID: 1849593753}
+  DebugObject: {fileID: 940351052}
 --- !u!4 &1474476054
 Transform:
   m_ObjectHideFlags: 0
@@ -2276,7 +2392,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1461781153}
+  - {fileID: 940351052}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1484161404
@@ -2822,13 +2938,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2349558121411859934, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
+      objectReference: {fileID: 0}
     - target: {fileID: 3261471459313920024, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_Name
       value: Character radio
       objectReference: {fileID: 0}
+    - target: {fileID: 3470861836932894710, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 34.35
+      objectReference: {fileID: 0}
     - target: {fileID: 6582927874466548381, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: CharacterID
       value: radio
+      objectReference: {fileID: 0}
+    - target: {fileID: 7230923090505196188, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3414,9 +3546,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2349558121411859934, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
+      objectReference: {fileID: 0}
     - target: {fileID: 3261471459313920024, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
       propertyPath: m_Name
       value: Character coffee_maker
+      objectReference: {fileID: 0}
+    - target: {fileID: 3470861836932894710, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 6203470579352879420, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 34.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 7230923090505196188, guid: a6b9ae508654f09439ee7f15d65273c9, type: 3}
+      propertyPath: m_fontSize
+      value: 26.45
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

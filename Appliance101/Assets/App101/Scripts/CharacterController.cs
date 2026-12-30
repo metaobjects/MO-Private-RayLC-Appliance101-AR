@@ -16,18 +16,12 @@ public class CharacterController : MonoBehaviour
     public CharacterSpriteController CharacterSprite;
 
     public BoxSize MainDialog;
-    public BoxSize ButtonStart;
-    public BoxSize Button1;
-    public BoxSize Button2;
+    public ButtonInteractor ButtonStart;
+    public ButtonInteractor Button1;
+    public ButtonInteractor Button2;
 
     public TextRenderController MainTextEn;
     public TextRenderController MainTextKo;
-    public TextRenderController ButtonStartTextEn;
-    public TextRenderController ButtonStartTextKo;
-    public TextRenderController Button1TextEn;
-    public TextRenderController Button1TextKo;
-    public TextRenderController Button2TextEn;
-    public TextRenderController Button2TextKo;
 
 
     private States State = States.Waiting;
@@ -35,6 +29,7 @@ public class CharacterController : MonoBehaviour
     private string CurrentDialogID;
     private DialogConfigController.Dialog CurrentDialog;
 
+    private MetaFingertipReader MetaFingertipReader;
     private DialogConfigController DialogConfigController;
     private AudioClips AudioClips;
     private CharacterGraphics CharacterGraphics;
@@ -59,7 +54,8 @@ public class CharacterController : MonoBehaviour
         Start,
         OpeningDialog,
         ChangingDialog,
-        WaitingForResponse
+        WaitingForResponse,
+        Finished,
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -68,6 +64,7 @@ public class CharacterController : MonoBehaviour
         if (Init) return;
         Init = true;
 
+        MetaFingertipReader = FindAnyObjectByType<MetaFingertipReader>();
         DialogConfigController = FindAnyObjectByType<DialogConfigController>();
         AudioClips = FindAnyObjectByType<AudioClips>();
         CharacterGraphics = FindAnyObjectByType<CharacterGraphics>();
@@ -81,18 +78,18 @@ public class CharacterController : MonoBehaviour
         ButtonStart.gameObject.SetActive(false);
         Button1.gameObject.SetActive(false);
         Button2.gameObject.SetActive(false);
-        Button1TextEn.HideText();
-        Button1TextKo.HideText();
-        Button2TextEn.HideText();
-        Button2TextKo.HideText();
+        Button1.TextEn.HideText();
+        Button1.TextKo.HideText();
+        Button2.TextEn.HideText();
+        Button2.TextKo.HideText();
 
         SpriteSize = CharacterSprite.transform.localScale;
         DialogWidth = MainDialog.Width;
         DialogHeight = MainDialog.Height;
-        ButtonStartWidth = ButtonStart.Width;
-        ButtonStartHeight = ButtonStart.Height;
-        ButtonWidth = Button1.Width;
-        ButtonHeight = Button1.Height;
+        ButtonStartWidth = ButtonStart.Button.Width;
+        ButtonStartHeight = ButtonStart.Button.Height;
+        ButtonWidth = Button1.Button.Width;
+        ButtonHeight = Button1.Button.Height;
     }
 
     // Update is called once per frame
@@ -127,6 +124,48 @@ public class CharacterController : MonoBehaviour
             }
         }
 #endif
+
+        switch (State)
+        {
+            case States.Start:
+                var buttonPress = MetaFingertipReader.CheckColliders(ButtonStart.Collider);
+                if (ButtonStart.IsHover)
+                {
+                    if (buttonPress != 0)
+                    {
+                        ButtonStart.HoverOut();
+                        StartCoroutine(OpenDialogAndStart());
+                    }
+                }
+                else
+                {
+                    if (buttonPress == 0)
+                    {
+                        ButtonStart.HoverOver();
+                    }
+                }
+                break;
+
+            case States.WaitingForResponse:
+                var buttonPresses = MetaFingertipReader.CheckColliders(Button1.Collider, Button2.Collider);
+                if (buttonPresses < 0)
+                {
+                    if (Button1.IsHover | Button2.IsHover)
+                    {
+                        var choice = Button1.IsHover ? 0 : 1;
+                        CurrentDialogID = CurrentDialog.Choices[choice].NextDialogID;
+                        StartCoroutine(OpenNextDialog());
+                        Button1.HoverOut();
+                        Button2.HoverOut();
+                    }
+                }
+                else
+                {
+                    if (buttonPresses == 0) Button1.HoverOver();
+                    if (buttonPresses == 1) Button2.HoverOver();
+                }
+                break;
+        }
     }
 
     private IEnumerator Appear()
@@ -155,18 +194,19 @@ public class CharacterController : MonoBehaviour
         ButtonStart.gameObject.SetActive(true);
         while (t < 1)
         {
-            ButtonStart.Width = ButtonStartWidth * t;
+            ButtonStart.Button.Width = ButtonStartWidth * t;
             t += Time.deltaTime * AnimationSpeed * 2;
             yield return null;
         }
-        ButtonStart.Width = ButtonStartWidth;
+        ButtonStart.Button.Width = ButtonStartWidth;
 
         var startDialog = CharacterData.DialogData[CharacterData.StartDialogID];
 
-        ButtonStartTextEn.SetText(startDialog.Start[Languages.En]);
-        ButtonStartTextKo.SetText(startDialog.Start[Languages.Ko]);
-        ButtonStartTextEn.AnimateInText(DefaultTextSpeed);
-        ButtonStartTextKo.AnimateInText(DefaultTextSpeed);
+        ButtonStart.TextEn.SetText(startDialog.Start[Languages.En]);
+        ButtonStart.TextKo.SetText(startDialog.Start[Languages.Ko]);
+        yield return null;
+        ButtonStart.TextEn.AnimateInText(DefaultTextSpeed);
+        ButtonStart.TextKo.AnimateInText(DefaultTextSpeed);
 
         State = States.Start;
     }
@@ -176,11 +216,11 @@ public class CharacterController : MonoBehaviour
         State = States.OpeningDialog;
 
         var t = 1f;
-        ButtonStartTextEn.HideText();
-        ButtonStartTextKo.HideText();
+        ButtonStart.TextEn.HideText();
+        ButtonStart.TextKo.HideText();
         while (t > 0)
         {
-            ButtonStart.Width = ButtonStartWidth * t;
+            ButtonStart.Button.Width = ButtonStartWidth * t;
             t -= Time.deltaTime * AnimationSpeed * 2;
             yield return null;
         }
@@ -212,6 +252,7 @@ public class CharacterController : MonoBehaviour
     private IEnumerator ShowCurrentDialog()
     {
         State = States.ChangingDialog;
+        var activeChoices = 0;
 
 #if UNITY_EDITOR
         Debug.Log($"Showing dialog {CurrentDialogID}");
@@ -222,6 +263,7 @@ public class CharacterController : MonoBehaviour
 
         MainTextEn.SetText(dialog.Text[Languages.En]);
         MainTextKo.SetText(dialog.Text[Languages.Ko]);
+        yield return null;
 
         var audio = AudioClips.GetAudioByName(CurrentDialogID, GlobalSettings.AudioLanguage);
         if (audio != null)
@@ -235,7 +277,7 @@ public class CharacterController : MonoBehaviour
                 var textTriggerKo = emotion.Triggers[Languages.Ko];
                 var audioTrigger = emotion.Triggers[GlobalSettings.AudioLanguage];
 
-                if(audioTrigger.Time > 0)
+                if (audioTrigger.Time > 0)
                 {
                     CharacterSprite.Play(CharacterGraphics.GetStill(CharacterData.CharacterIdleAsset));
                 }
@@ -258,8 +300,8 @@ public class CharacterController : MonoBehaviour
             yield return new WaitForSeconds(audio.length);
 
             var buttons = new[] { Button1, Button2 };
-            var buttonTextsEn = new[] { Button1TextEn, Button2TextEn };
-            var buttonTextsKo = new[] { Button1TextKo, Button2TextKo };
+            var buttonTextsEn = new[] { Button1.TextEn, Button2.TextEn };
+            var buttonTextsKo = new[] { Button1.TextKo, Button2.TextKo };
 
             for (var c = 0; c < dialog.Choices.Count && c < buttons.Length; c++)
             {
@@ -269,19 +311,22 @@ public class CharacterController : MonoBehaviour
                 var choice = dialog.Choices[c];
                 textEn.SetText(choice.Text[Languages.En]);
                 textKo.SetText(choice.Text[Languages.Ko]);
+                yield return null;
 
                 var t = 0f;
                 button.gameObject.SetActive(true);
-                button.Width = 0;
+                button.Button.Width = 0;
                 while (t < 1)
                 {
-                    button.Width = ButtonWidth * t;
+                    button.Button.Width = ButtonWidth * t;
                     t += Time.deltaTime * AnimationSpeed * 2;
                     yield return null;
                 }
+                button.Button.Width = ButtonWidth;
 
                 textEn.AnimateInText(DefaultTextSpeed);
                 textKo.AnimateInText(DefaultTextSpeed);
+                activeChoices++;
             }
         }
         else
@@ -291,14 +336,14 @@ public class CharacterController : MonoBehaviour
 
         yield return null;
 
-        State = States.WaitingForResponse;
+        State = activeChoices > 0 ? States.WaitingForResponse : States.Finished;
     }
 
     private IEnumerator OpenNextDialog()
     {
         State = States.OpeningDialog;
         var buttons = new[] { Button1, Button2 };
-        var buttonTexts = new[] { Button1TextEn, Button2TextEn, Button1TextKo, Button2TextKo };
+        var buttonTexts = new[] { Button1.TextEn, Button2.TextEn, Button1.TextKo, Button2.TextKo };
 
         foreach (var text in buttonTexts)
         {
@@ -306,13 +351,13 @@ public class CharacterController : MonoBehaviour
         }
 
         var t = 1f;
-        ButtonStartTextEn.HideText();
-        ButtonStartTextKo.HideText();
+        ButtonStart.TextEn.HideText();
+        ButtonStart.TextKo.HideText();
         while (t > 0)
         {
             foreach (var button in buttons)
             {
-                button.Width = ButtonWidth * t;
+                button.Button.Width = ButtonWidth * t;
             }
             t -= Time.deltaTime * AnimationSpeed * 2;
             yield return null;

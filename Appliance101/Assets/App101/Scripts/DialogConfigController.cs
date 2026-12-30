@@ -1,7 +1,9 @@
+using Assets.App101.Scripts.Shared;
 using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Xml;
+using TMPro;
 using UnityEngine;
 using static DialogConfigController;
 
@@ -10,6 +12,8 @@ public class DialogConfigController : MonoBehaviour
     public TextAsset XmlData;
 
     public string[] Languages;
+
+    public TMP_FontAsset[] FontAssets;
 
     private Dictionary<string, Dialogs> AllCharacters;
 
@@ -65,7 +69,6 @@ public class DialogConfigController : MonoBehaviour
     void Start()
     {
         Init();
-        Debug.Log(AllCharacters);
     }
 
     public void Init()
@@ -174,15 +177,18 @@ public class DialogConfigController : MonoBehaviour
 
     private void ReadLanguageNodes(IDictionary<string, string> dictionary, XmlNode parentNode)
     {
-        foreach (var lang in Languages)
+        for (var l=0; l<Languages.Length; l++ )
         {
+            var lang = Languages[l];
             var langNode = parentNode.SelectSingleNode(lang);
             dictionary.Add(lang, langNode.InnerText);
+            // FontAssets[l].TryAddCharacters(langNode.InnerText);
         }
     }
 
     public Dialogs GetCaracter(string characterID)
     {
+        Init();
         return AllCharacters[characterID];
     }
 }

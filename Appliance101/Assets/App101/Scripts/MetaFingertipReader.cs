@@ -8,7 +8,9 @@ public class MetaFingertipReader : MonoBehaviour
     [SerializeField] private OVRHand ovrHandRight;
     [SerializeField] private OVRSkeleton ovrSkeletonRight;
 
-    public int CheckColliders(Collider[] colliders)
+    public Transform DebugObject;
+
+    public int CheckColliders(params Collider[] colliders)
     {
         var output = CheckColliders(colliders, ovrHandRight, ovrSkeletonRight);
         if (output > -1) return output;
@@ -23,22 +25,13 @@ public class MetaFingertipReader : MonoBehaviour
         {
             var collider = colliders[c];
 
-            if (Vector3.Distance(collider.transform.position, ovrHand.transform.position) > 0.3f) continue;
+            if (Vector3.Distance(collider.transform.position, ovrHand.transform.position) > 0.4f) continue;
             
             foreach(var bone in ovrSkeleton.Bones)
             {
-                switch (bone.Id)
+                if (collider.bounds.Contains(bone.Transform.position))
                 {
-                    case OVRSkeleton.BoneId.Hand_IndexTip:
-                    case OVRSkeleton.BoneId.Hand_MiddleTip:
-                    case OVRSkeleton.BoneId.Hand_PinkyTip:
-                    case OVRSkeleton.BoneId.Hand_RingTip:
-                    case OVRSkeleton.BoneId.Hand_ThumbTip:
-                        if (collider.bounds.Contains(bone.Transform.position))
-                        {
-                            return c;
-                        }
-                        break;
+                    return c;
                 }
             }
         }
