@@ -37,6 +37,7 @@ public class TextRenderController : MonoBehaviour
     }
     public void HideText()
     {
+        StopAllCoroutines();
         TextMeshPro.maxVisibleCharacters = 0;
     }
 

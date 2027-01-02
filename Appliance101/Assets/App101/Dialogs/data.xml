@@ -699,7 +699,7 @@
 				<zh>家电101。我是Ding。我早准备好了！ 给我一分钟，让我争取你这一票。</zh>
 				<ko>가전 101. Ding입니다. 전 진작 준비됐어요! 1분만 주세요. 그 한 표, 제가 따 볼게요.</ko>
 			</text>
-			<emotion name="anger" asset="ding_anger">
+			<emotion name="anger" asset="kpop_ding_anger">
 				<en time="3.0">I've been ready!</en>
 				<zh time="0">我早准备好了！</zh>
 				<ko time="0">전 진작 준비됐어요!</ko>

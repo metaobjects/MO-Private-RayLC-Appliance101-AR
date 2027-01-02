@@ -144,8 +144,11 @@ public class CharacterController : MonoBehaviour
                 {
                     if (buttonPress != 0)
                     {
+                        if (ButtonStart.IsActive)
+                        {
+                            StartCoroutine(OpenDialogAndStart());
+                        }
                         ButtonStart.HoverOut();
-                        StartCoroutine(OpenDialogAndStart());
                     }
                 }
                 else
@@ -161,12 +164,24 @@ public class CharacterController : MonoBehaviour
                 var buttonPresses = MetaFingertipReader.CheckColliders(Button1.Collider, Button2.Collider);
                 if (buttonPresses < 0)
                 {
-                    if (Button1.IsHover | Button2.IsHover)
+                    if (Button1.IsHover)
                     {
-                        var choice = Button1.IsHover ? 0 : 1;
-                        CurrentDialogID = CurrentDialog.Choices[choice].NextDialogID;
-                        StartCoroutine(OpenNextDialog());
+                        if (Button1.IsActive)
+                        {
+                            CurrentDialogID = CurrentDialog.Choices[0].NextDialogID;
+                            StartCoroutine(OpenNextDialog());
+                            Button2.HoverOut();
+                        }
                         Button1.HoverOut();
+                    }
+                    else if (Button2.IsHover)
+                    {
+                        if (Button2.IsActive)
+                        {
+                            CurrentDialogID = CurrentDialog.Choices[1].NextDialogID;
+                            StartCoroutine(OpenNextDialog());
+                            Button1.HoverOut();
+                        }
                         Button2.HoverOut();
                     }
                 }
